@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:51:49+00:00",
+ "updated": "2026-11-29T03:46:49+00:00",
  "failed": [
   "column"
  ],
@@ -1789,13 +1789,36 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "“A bit of a message” – McLaren’s theory on Mercedes’ frightening pace in Qatar",
+     "desc": "Although it was already clear heading into the race weekend that the Lusail International Circuit would suit Mercedes, several Formula 1 rivals have still been impressed by the…",
+     "link": "https://www.motorsport.com/f1/news/mercedes-sends-a-bit-of-a-message-to-f1-rivals-with-frightening-qatar-pace/10878874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2eZxe53Y/s6/george-russell-mercedes-2.jpg",
+     "date": "2026-11-29T01:50:51+00:00",
+     "author": "",
+     "id": "154389fc57",
+     "lead": [
+      "Although it was already clear heading into the race weekend that the Lusail International Circuit would suit Mercedes, several Formula 1 rivals have still been impressed by the extent of its dominance.",
+      "Kimi Antonelli completed a clean sweep of the free practice sessions, before George Russell secured pole position in qualifying. McLaren , its closest challenger, was already almost half a second behind.",
+      "McLaren team principal Andrea Stella sees it as a warning of what Mercedes is capable of when it manages to extract the full potential from the extensive upgrade package introduced in Malaysia."
+     ],
+     "leadKo": [
+      "Although it was already clear heading into the race weekend that the Lusail International Circuit would suit Mercedes, several Formula 1 rivals have still been impressed by the extent of its dominance.",
+      "Kimi Antonelli completed a clean sweep of the free practice sessions, before George Russell secured pole position in qualifying. McLaren , its closest challenger, was already almost half a second behind.",
+      "McLaren team principal Andrea Stella sees it as a warning of what Mercedes is capable of when it manages to extract the full potential from the extensive upgrade package introduced in Malaysia."
+     ],
+     "titleKo": "",
+     "descKo": ""
+    },
+    {
      "title": "Ferrari floored by poor Qatar GP pace: \"We're closer to Racing Bulls than to Red Bull\"",
      "desc": "Ferrari is chasing answers why its pace over the Qatar Grand Prix weekend has been so poor, effectively fighting Racing Bulls in the Formula 1 midfield. Charles Leclerc qualified…",
      "link": "https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/YK15VXB0/s6/charles-leclerc-ferrari.jpg",
+     "image": "https://cdn-1.motorsport.com/images/amp/YXyKeVd6/s6/charles-leclerc-ferrari-2.jpg",
      "date": "2026-11-28T21:54:18+00:00",
      "author": "",
      "id": "391322813c",
+     "titleKo": "페라리, 카타르 GP에서의 부진한 페이스에 충격: \"우리는 레드불보다 레이싱 불스에 더 가깝다\"",
+     "descKo": "페라리가 카타르 그랑프리 주말 동안 페이스가 왜 이렇게 저조했는지, 포뮬러원 미드필드에서 레이싱 불스와 효과적으로 경쟁할 수 있었는지에 대한 답을 찾고 있습니다. 샤를 르클레르는…",
      "lead": [
       "Ferrari is chasing answers why its pace over the Qatar Grand Prix weekend has been so poor, effectively fighting Racing Bulls in the Formula 1 midfield.",
       "Charles Leclerc qualified seventh, a full second off polesitter George Russell in the dominant Mercedes , with Lewis Hamilton splitting the Racing Bulls cars of Arvid Lindblad and Liam Lawson in ninth.",
@@ -1805,18 +1828,18 @@
       "페라리가 카타르 그랑프리 주말 동안 속도가 매우 저조했던 이유에 대한 답을 찾고 있습니다. 페라리는 포뮬러원 미드필드에서 레이싱 불스와 치열한 경쟁을 벌이고 있습니다.",
       "샤를 르클레르는 퀄리파잉에서 7위를 차지했으며, 메르세데스의 조지 러셀이 폴 포지션을 차지한 것과 비교해 1초 차이가 났습니다. 루이스 해밀턴은 9위로 아르비드 린드블라드와 리암 로슨의 레이싱 불스 머신 사이에 끼었습니다.",
       "카타르의 구불구불하고 다운포스가 높은 루사일 서킷은 페라리에 훨씬 더 잘 맞을 것으로 예상되었지만, 연습 주행 첫 번째 랩부터 페라리는 그다지 위협적이지 않았습니다."
-     ],
-     "titleKo": "페라리, 카타르 GP에서의 부진한 페이스에 충격: \"우리는 레드불보다 레이싱 불스에 더 가깝다\"",
-     "descKo": "페라리가 카타르 그랑프리 주말 동안 페이스가 왜 이렇게 저조했는지, 포뮬러원 미드필드에서 레이싱 불스와 효과적으로 경쟁할 수 있었는지에 대한 답을 찾고 있습니다. 샤를 르클레르는…"
+     ]
     },
     {
      "title": "F1 2026 qualifying head-to-head: Qatar GP",
      "desc": "After every Formula 1 qualifying session, Motorsport.com publishes each team's qualifying record in terms of team-mate battles. This record is based exclusively on qualifying…",
      "link": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-qatar-gp/10878850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/YP74peG2/s6/george-russell-mercedes-andrea.jpg",
+     "image": "https://cdn-1.motorsport.com/images/amp/YP74peG2/s6/george-russell-mercedes-andrea-2.jpg",
      "date": "2026-11-28T21:36:44+00:00",
      "author": "",
      "id": "6f9e048a17",
+     "titleKo": "F1 2026 퀄리파잉 세션 비교: 카타르 GP",
+     "descKo": "모든 포뮬러원(F1) 퀄리파잉 세션이 끝난 후, Motorsport.com은 팀 동료 간의 경쟁 측면에서 각 팀의 퀄리파잉 기록을 게시합니다. 이 기록은 전적으로 퀄리파잉 세션에 기반합니다...",
      "lead": [
       "After every Formula 1 qualifying session, Motorsport.com publishes each team's qualifying record in terms of team-mate battles.",
       "This record is based exclusively on qualifying results so that grid penalties don't alter the statistics.",
@@ -1826,9 +1849,7 @@
       "모든 포뮬러원(F1) 퀄리파잉 세션이 끝난 후, Motorsport.com은 팀 동료 간의 경쟁 측면에서 각 팀의 퀄리파잉 기록을 게시합니다.",
       "이 기록은 예선 결과만을 기준으로 하므로 그리드 페널티가 통계에 영향을 미치지 않습니다.",
       "기술적 문제나 사고로 인해 드라이버가 대표 랩타임을 기록할 수 없는 경우, 해당 사실이 표에 명시됩니다."
-     ],
-     "titleKo": "F1 2026 퀄리파잉 세션 비교: 카타르 GP",
-     "descKo": "모든 포뮬러원(F1) 퀄리파잉 세션이 끝난 후, Motorsport.com은 팀 동료 간의 경쟁 측면에서 각 팀의 퀄리파잉 기록을 게시합니다. 이 기록은 전적으로 퀄리파잉 세션에 기반합니다..."
+     ]
     },
     {
      "title": "FIA president faces criticism as question to George Russell and Lando Norris goes viral",
@@ -1838,6 +1859,8 @@
      "date": "2026-11-28T21:17:39+00:00",
      "author": "",
      "id": "8315749c99",
+     "titleKo": "조지 러셀과 랜도 노리스에게 던진 질문이 화제가 되면서 FIA 회장이 비판에 직면하다",
+     "descKo": "FIA 회장 모하메드 벤 술라옘이 메르세데스의 조지 러셀과 맥라렌의 랜도 노리스에게 카타르 방문이 더 위험한지 물어보는 모습이 포착된 후 비난을 받고 있습니다…",
      "lead": [
       "FIA president Mohammed Ben Sulayem has come under fire after he was spotted asking Mercedes' George Russell and McLaren's Lando Norris whether Qatar was more dangerous to visit than Mexico or Brazil.",
       "The exchange took place at the Losail International Circuit on Saturday evening, shortly after qualifying for the Qatar Grand Prix, in which Russell claimed pole position for Mercedes , Kimi Antonelli took second and Norris secured third for McLaren .",
@@ -1847,18 +1870,18 @@
       "FIA 회장 모하메드 벤 술라옘이 메르세데스의 조지 러셀과 맥라렌의 랜도 노리스에게 카타르가 멕시코나 브라질보다 방문하기 더 위험한지 물어보는 모습이 포착된 후 비난을 받고 있습니다.",
       "이 교환은 토요일 저녁 로사일 인터내셔널 서킷에서 카타르 그랑프리 예선 직후에 이루어졌습니다. 러셀은 메르세데스 소속으로 폴 포지션을 차지했고, 키미 안토넬리는 2위를, 노리스는 맥라렌 소속으로 3위를 차지했습니다.",
       "두 사람 사이에 서서 벤 술라옘은 그들에게 다음과 같이 질문했습니다. \"여기 있는 것과 멕시코나 브라질에 있는 것 중 어느 쪽이 더 위험한가요?\""
-     ],
-     "titleKo": "조지 러셀과 랜도 노리스에게 던진 질문이 화제가 되면서 FIA 회장이 비판에 직면하다",
-     "descKo": "FIA 회장 모하메드 벤 술라옘이 메르세데스의 조지 러셀과 맥라렌의 랜도 노리스에게 카타르 방문이 더 위험한지 물어보는 모습이 포착된 후 비난을 받고 있습니다…"
+     ]
     },
     {
      "title": "Max Verstappen pinpoints Mercedes’ key strength in Qatar: “If I try that, I’ll spin straight away!”",
      "desc": "Max Verstappen feels Red Bull simply cannot match Mercedes in terms of performance around the Lusail International Circuit, having qualified in sixth place for the Formula 1 Qatar…",
      "link": "https://www.motorsport.com/f1/news/max-verstappen-pinpoints-mercedes-key-strength-in-qatar-if-i-try-that-ill-spin-straight-away/10878830/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/68VwpjV2/s6/max-verstappen-red-bull-racing.jpg",
+     "image": "https://cdn-1.motorsport.com/images/amp/68VwpjV2/s6/max-verstappen-red-bull-racing-2.jpg",
      "date": "2026-11-28T21:09:17+00:00",
      "author": "",
      "id": "d7ef15ce33",
+     "titleKo": "맥스 페르스타펜, 카타르에서 메르세데스의 핵심 강점을 짚어내다: \"내가 그렇게 하면 바로 스핀할 거야!\"",
+     "descKo": "맥스 페르스타펜은 레드불이 루사일 인터내셔널 서킷에서 성능 면에서 메르세데스와 단순 비교할 수 없다고 생각합니다. 그는 포뮬러원 카타르 그랑프리에서 6위를 차지했습니다...",
      "lead": [
       "Max Verstappen feels Red Bull simply cannot match Mercedes in terms of performance around the Lusail International Circuit, having qualified in sixth place for the Formula 1 Qatar Grand Prix.",
       "After four victories in the past six grands prix for Verstappen, Mercedes is once again the dominant force in Qatar. The extent of its advantage is somewhat reminiscent of the start of this season, although it does not come as much of a surprise to the Dutchman.",
@@ -1868,9 +1891,7 @@
       "맥스 페르스타펜은 레드불이 루사일 인터내셔널 서킷에서 성능 측면에서 메르세데스와 단순하게 경쟁할 수 없다고 생각하며, 포뮬러원 카타르 그랑프리에서 6위를 차지했습니다.",
       "페르스타펜이 지난 6번의 그랑프리에서 4번의 우승을 차지한 후, 메르세데스가 카타르에서 다시 한번 우위를 점하고 있습니다. 메르세데스의 우세 정도는 이번 시즌 초반을 다소 연상시키지만, 네덜란드인 드라이버에게는 그다지 놀라운 일이 아닙니다.",
       "페르스타펜에 따르면, 그 이유는 두 가지입니다. 레드불은 여전히 고속 코너에서 약점을 보이고 있으며, 메르세데스의 말레이시아 업그레이드가 가져온 효과는 이제야 카타르 서킷에서 드러나고 있기 때문입니다."
-     ],
-     "titleKo": "맥스 페르스타펜, 카타르에서 메르세데스의 핵심 강점을 짚어내다: \"내가 그렇게 하면 바로 스핀할 거야!\"",
-     "descKo": "맥스 페르스타펜은 레드불이 루사일 인터내셔널 서킷에서 성능 면에서 메르세데스와 단순 비교할 수 없다고 생각합니다. 그는 포뮬러원 카타르 그랑프리에서 6위를 차지했습니다..."
+     ]
     },
     {
      "title": "Lewis Hamilton casts doubt on F1 Qatar GP overtaking potential: \"Line of cars\"",
@@ -1880,6 +1901,8 @@
      "date": "2026-11-28T21:00:56+00:00",
      "author": "",
      "id": "aa0793b163",
+     "titleKo": "루이스 해밀턴, F1 카타르 GP 추월 가능성에 의구심 제기: \"차량 행렬\"",
+     "descKo": "7회 포뮬러원 챔피언인 루이스 해밀턴은 카타르 그랑프리가 \"차량 행렬\"이 될 것으로 예상하며, 로사일 인터내셔널 서킷이 \"정말 흥미로운 트랙은 아니다...",
      "lead": [
       "Seven-time Formula 1 champion Lewis Hamilton expects the Qatar Grand Prix to be \"a line of cars\", saying the Losail International Circuit is \"not really the most exciting track when it comes to racing\".",
       "Mercedes driver George Russell secured pole position and will be joined on the front row by his team-mate Kimi Antonelli. McLaren's Lando Norris and Oscar Piastri will start from third and fourth on the grid and Red Bull's Isack Hadjar and Max Verstappen will line up fifth and sixth.",
@@ -1889,9 +1912,7 @@
       "7회 포뮬러원 챔피언인 루이스 해밀턴은 카타르 그랑프리가 \"차량 행렬\"이 될 것으로 예상하며, 로사일 인터내셔널 서킷이 \"레이싱에 있어서는 그다지 흥미로운 트랙이 아니다\"라고 말했습니다.",
       "메르세데스 소속 드라이버 조지 러셀이 폴 포지션을 차지했으며, 팀 동료인 키미 안토넬리가 프런트 로우에서 함께 출발하게 됩니다. 맥라렌의 랜도 노리스와 오스카 피아스트리가 그리드 3위와 4위에서 출발하며, 레드불의 이삭 하자르와 막스 페르스타펜이 5위와 6위에 자리할 예정입니다.",
       "마라넬로 팀에게 또 한 번 힘든 예선 세션이 펼쳐진 후, 해밀턴은 일요일 레이스를 그리드 9위에서 시작하게 됩니다. 팀 동료인 샤를 르클레르는 7위로 출발합니다."
-     ],
-     "titleKo": "루이스 해밀턴, F1 카타르 GP 추월 가능성에 의구심 제기: \"차량 행렬\"",
-     "descKo": "7회 포뮬러원 챔피언인 루이스 해밀턴은 카타르 그랑프리가 \"차량 행렬\"이 될 것으로 예상하며, 로사일 인터내셔널 서킷이 \"정말 흥미로운 트랙은 아니다..."
+     ]
     },
     {
      "title": "Lando Norris 'shocked' by dominant Mercedes at F1's Qatar GP",
@@ -1901,6 +1922,8 @@
      "date": "2026-11-28T20:56:26+00:00",
      "author": "",
      "id": "12fdf1ed88",
+     "titleKo": "F1 카타르 GP에서 메르세데스의 압도적인 성적에 '충격을 받은' 랜도 노리스",
+     "descKo": "랜도 노리스는 메르세데스가 카타르 그랑프리에서 보여준 페이스에 '충격을 받았다'며, 이는 맥라렌이 2027년 포뮬러원(F1)에서 어느 수준에 도달해야 하는지에 대한 '좋은 지표'가 된다고 덧붙였습니다.",
      "lead": [
       "Lando Norris has been left ‘shocked’ by Mercedes ’ pace at the Qatar Grand Prix, adding it gives McLaren a “good indication” for the level it needs to be at in the 2027 Formula 1 season.",
       "The Silver Arrows has taken 1-2 in every session up until qualifying ahead of Sunday’s race, with George Russell on pole and he will be alongside world champion team-mate Kimi Antonelli on the front row.",
@@ -1910,9 +1933,7 @@
       "란도 노리스는 메르세데스가 카타르 그랑프리에서 보여준 속도에 '충격을 받았다'며, 이는 맥라렌이 2027년 포뮬러원 시즌에 도달해야 할 수준에 대한 '좋은 지표'가 된다고 덧붙였습니다.",
       "실버 애로우는 일요일 레이스에 앞서 예선까지 모든 세션에서 1-2위를 차지했으며, 조지 러셀이 폴 포지션을 차지했고 월드 챔피언 팀 동료인 키미 안토넬리와 함께 프런트 로우에 서게 됩니다.",
       "두 드라이버의 차이는 0.128초였으며, 3위를 차지한 노리스와의 차이는 3/10초였습니다. 노리스의 폴 포지션과의 차이는 0.480초로, 이는 실제로 메르세데스가 이전 세션에서 보유했던 우위보다 적은 수치였습니다."
-     ],
-     "titleKo": "F1 카타르 GP에서 메르세데스의 압도적인 성적에 '충격을 받은' 랜도 노리스",
-     "descKo": "랜도 노리스는 메르세데스가 카타르 그랑프리에서 보여준 페이스에 '충격을 받았다'며, 이는 맥라렌이 2027년 포뮬러원(F1)에서 어느 수준에 도달해야 하는지에 대한 '좋은 지표'가 된다고 덧붙였습니다."
+     ]
     },
     {
      "title": "George Russell sets a low bar after Qatar pole with joke response: \"Keep it out the wall\"",
@@ -1922,6 +1943,8 @@
      "date": "2026-11-28T20:39:09+00:00",
      "author": "",
      "id": "a6425d7cb8",
+     "titleKo": "조지 러셀, 카타르 폴 포지션 획득 후 농담 섞인 답변으로 낮은 기준 제시: \"벽에 부딪히지 마세요\"",
+     "descKo": "조지 러셀은 지난 한 달 동안 토요일 레이스에서의 자신의 스피드에 아무런 문제가 없음을 입증했습니다. 프론트 로우에서의 성적을 일요일 경주에서 우승 트로피로 바꾸는 것은...",
      "lead": [
       "George Russell has spent the last month proving there is nothing wrong with his Saturday speed. Turning those front-row performances into clean Sunday trophies has been an entirely different story.",
       "After trailing team-mate Kimi Antonelli through all three practice sessions at the Losail International Circuit, Russell flipped the script when qualifying began Saturday night - topping Q1, Q2, and Q3 with a 1m21.695s to beat the newly crowned World Champion by 0.128 seconds. It sealed Mercedes ’ first front-row lockout since May’s Canadian Grand Prix and handed Russell his sixth pole of 2026 (13th career), ending an eight-week wait since Baku.",
@@ -1931,9 +1954,7 @@
       "조지 러셀은 지난 한 달 동안 토요일 속도에 문제가 없음을 입증하는 데 시간을 보냈습니다. 그런 프런트 로우 성적을 일요일에 깔끔한 트로피로 바꾸는 것은 전혀 다른 이야기였습니다.",
       "러셀은 로사일 인터내셔널 서킷에서 열린 3번의 연습 세션 내내 팀 동료인 키미 안토넬리를 뒤쫓았지만, 토요일 밤 퀄리파잉 세션이 시작되자 상황을 뒤집었습니다. 그는 1분 21초 695의 기록으로 Q1, Q2, Q3를 모두 석권하며 새로 등극한 월드 챔피언을 0.128초 차이로 제쳤습니다. 이로써 메르세데스는 5월 캐나다 그랑프리 이후 처음으로 프런트 로우를 독점했으며, 러셀은 2026년 6번째(통산 13번째) 폴 포지션을 차지하며 바쿠 이후 8주 만에 기다림을 끝냈습니다.",
       "메르세데스가 3위를 차지한 랜도 노리스(+0.480초)보다 거의 0.5초 앞섰음에도 불구하고, 러셀은 세션 후 기대치를 확고히 유지했습니다."
-     ],
-     "titleKo": "조지 러셀, 카타르 폴 포지션 획득 후 농담 섞인 답변으로 낮은 기준 제시: \"벽에 부딪히지 마세요\"",
-     "descKo": "조지 러셀은 지난 한 달 동안 토요일 레이스에서의 자신의 스피드에 아무런 문제가 없음을 입증했습니다. 프론트 로우에서의 성적을 일요일 경주에서 우승 트로피로 바꾸는 것은..."
+     ]
     },
     {
      "title": "Rafael Camara handed grid drop for impeding Gabriel Bortoleto in Qatar F1 qualifying",
@@ -1943,6 +1964,8 @@
      "date": "2026-11-28T20:26:35+00:00",
      "author": "",
      "id": "639ed6ac69",
+     "titleKo": "라파엘 카마라, 카타르 F1 예선에서 가브리엘 보르톨레토를 방해한 혐의로 그리드 강등 조치",
+     "descKo": "하스의 루키 라파엘 카마라가 포뮬러원 카타르 그랑프리 예선에서 동료 브라질인 가브리엘 보르톨레토의 주행을 방해한 혐의로 그리드 3칸 페널티를 받았습니다.",
      "lead": [
       "Haas rookie Rafael Camara has received a three-place grid drop for impeding fellow Brazilian Gabriel Bortoleto in qualifying at Formula 1's Qatar Grand Prix.",
       "Approaching the Lusail circuit's final corner on his first Q2 run, Audi's Bortoleto suddenly came across Haas driver Camara, who had already finished his lap and was slowly cruising back to the pits.",
@@ -1952,30 +1975,7 @@
       "하스의 루키 라파엘 카마라가 포뮬러원 카타르 그랑프리 예선에서 동료 브라질인 가브리엘 보르톨레토의 주행을 방해한 혐의로 그리드 3칸 페널티를 받았습니다.",
       "첫 번째 Q2 주행에서 루사일 서킷의 마지막 코너에 접근하던 아우디의 보르톨레토는 이미 랩을 마친 후 천천히 피트로 돌아가던 하스의 카마라를 갑자기 마주쳤습니다.",
       "보르톨레토는 후진해야 했고, 결승선을 통과하면서 무전으로 \"이봐, 하스는 대체 뭐하는 거야?\"라고 소리쳤습니다. 이후 스튜어드들은 이 사건이 명백한 방해 행위라고 판단했습니다. 도하에서 단 세 번째 그랑프리 주말에 출전하는 카마라는 따라서 그리드 3위 페널티를 받아 일요일 스타팅 그리드에서 15위에서 18위로 밀려나게 되었습니다."
-     ],
-     "titleKo": "라파엘 카마라, 카타르 F1 예선에서 가브리엘 보르톨레토를 방해한 혐의로 그리드 강등 조치",
-     "descKo": "하스의 루키 라파엘 카마라가 포뮬러원 카타르 그랑프리 예선에서 동료 브라질인 가브리엘 보르톨레토의 주행을 방해한 혐의로 그리드 3칸 페널티를 받았습니다."
-    },
-    {
-     "title": "Kimi Antonelli explains Qatar GP qualifying frustration: \"It definitely had an impact, I wanted to be last on track\"",
-     "desc": "World champion Kimi Antonelli says Mercedes going against his wishes in Qatar Grand Prix qualifying \"definitely had an impact\" as he was defeated by Formula 1 team-mate George…",
-     "link": "https://www.motorsport.com/f1/news/kimi-antonelli-explains-qatar-f1-frustration-it-definitely-had-an-impact-i-wanted-to-be-last-on-tra/10878778/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/2GdK9VQY/s6/andrea-kimi-antonelli-mercedes.jpg",
-     "date": "2026-11-28T20:18:44+00:00",
-     "author": "",
-     "id": "138877499f",
-     "lead": [
-      "World champion Kimi Antonelli says Mercedes going against his wishes in Qatar Grand Prix qualifying \"definitely had an impact\" as he was defeated by Formula 1 team-mate George Russell .",
-      "Russell took his sixth pole of the season in Doha, making the difference with team-mate Antonelli in Lusail's second sector as he crossed the line with a 0.128s advantage.",
-      "Antonelli was particularly upset with Mercedes because he was sent out first in the queue for the decisive Q3 run, having expressly asked the team to send him out last instead, giving him the best possible track conditions."
-     ],
-     "leadKo": [
-      "월드 챔피언 키미 안토넬리(Kimi Antonelli)는 카타르 그랑프리 예선에서 메르세데스가 자신의 뜻과 반대로 행동한 것이 \"분명히 영향을 미쳤다\"며 포뮬러원 팀 동료인 조지 러셀(George Russell)에게 패배했다고 말했습니다.",
-      "러셀은 도하에서 시즌 6번째 폴 포지션을 차지했으며, 루사일의 두 번째 섹터에서 팀 동료인 안토넬리를 제치고 0.128초 차이로 결승선을 통과했습니다.",
-      "안토넬리는 특히 메르세데스에 화가 났습니다. 안토넬리는 결정적인 Q3 주행에서 가장 먼저 트랙에 나가도록 지시받았기 때문입니다. 안토넬리는 팀에 가장 나중에 트랙에 나가서 가능한 한 최고의 트랙 조건을 누릴 수 있도록 해달라고 명시적으로 요청했었습니다."
-     ],
-     "titleKo": "키미 안토넬리, 카타르 GP 예선전에서의 좌절감에 대해 설명: \"분명히 영향을 미쳤습니다. 트랙에서 마지막이 되고 싶었습니다.\"",
-     "descKo": "월드 챔피언 키미 안토넬리가 카타르 그랑프리 예선에서 메르세데스가 자신의 뜻에 반하는 결정을 내린 것이 \"분명히 영향을 미쳤다\"며 포뮬러원 팀 동료인 조지..."
+     ]
     }
    ]
   },
@@ -1991,6 +1991,8 @@
      "date": "2026-11-28T22:41:18+00:00",
      "author": "Ben Anderson",
      "id": "27663bde5f",
+     "titleKo": "두 번의 페널티 이후의 F1 2026 카타르 GP 스타팅 그리드",
+     "descKo": "지난 라스베이거스 F1 레이스에서 충돌한 두 드라이버 모두 카타르 GP에서 그리드 페널티를 받게 됩니다.",
      "lead": [
       "Two drivers who clashed during the previous Formula 1 race in Las Vegas both have grid penalties for the Qatar Grand Prix.",
       "Cadillac's Sergio Perez carries a five-place grid drop for clattering into Rafael Camara's Haas while battling for position on the Las Vegas Strip, but the fact Perez qualified 22nd and last in Qatar renders his penalty inconsequential.",
@@ -2000,9 +2002,7 @@
       "지난 라스베이거스 포뮬러원(F1) 레이스에서 충돌한 두 드라이버 모두 카타르 그랑프리에서 그리드 페널티를 받게 되었습니다.",
       "캐딜락의 세르지오 페레스는 라스베이거스 스트립에서 포지션을 놓고 경쟁하던 중 라파엘 카마라의 하스와 충돌한 탓에 그리드 5위 하락 페널티를 받았습니다. 하지만 페레스가 카타르에서 22위이자 마지막 순위로 퀄리파잉을 마쳤다는 사실을 고려하면 이 페널티는 별다른 의미가 없습니다.",
       "카마라는 로사일 서킷에서 15번째로 빠른 랩타임을 기록했지만, Q2의 마지막 코너에서 가브리엘 보르톨레토의 아우디를 방해한 탓에 그리드 3칸 페널티를 받았습니다."
-     ],
-     "titleKo": "두 번의 페널티 이후의 F1 2026 카타르 GP 스타팅 그리드",
-     "descKo": "지난 라스베이거스 F1 레이스에서 충돌한 두 드라이버 모두 카타르 GP에서 그리드 페널티를 받게 됩니다."
+     ]
     },
     {
      "title": "Winners and losers from F1 2026 Qatar Grand Prix qualifying",
@@ -2012,6 +2012,8 @@
      "date": "2026-11-28T21:38:57+00:00",
      "author": "Ben Anderson",
      "id": "0dee379304",
+     "titleKo": "F1 2026 카타르 그랑프리 퀄리파잉 세션의 승자와 패자",
+     "descKo": "조지 러셀이 폴 포지션을 차지한 카타르 예선전의 승자와 패자",
      "lead": [
       "Kimi Antonelli was favourite for pole in Qatar after sweeping the practice sessions, but it was George Russell who came out on top for Mercedes - with Antonelli making his frustration clear.",
       "The drivers did their best not to line up two by two in a repeat of the practice sessions, and there were plenty of surprises down the grid.",
@@ -2021,9 +2023,7 @@
       "키미 안토넬리는 연습 세션을 석권한 후 카타르에서 폴 포지션을 차지할 유력한 후보였지만, 메르세데스의 조지 러셀이 우승을 차지했고 안토넬리는 자신의 실망감을 분명히 드러냈습니다.",
       "드라이버들은 연습 세션에서와 같이 두 명씩 나란히 서지 않기 위해 최선을 다했으며, 그리드에는 많은 이변이 있었습니다.",
       "그렇다면 카타르 예선에서 승자와 패자로 꼽힌 팀은 어디일까요?"
-     ],
-     "titleKo": "F1 2026 카타르 그랑프리 퀄리파잉 세션의 승자와 패자",
-     "descKo": "조지 러셀이 폴 포지션을 차지한 카타르 예선전의 승자와 패자"
+     ]
     },
     {
      "title": "The repeat weakness bigger than Antonelli’s Mercedes gripe",
@@ -2033,6 +2033,8 @@
      "date": "2026-11-28T21:34:02+00:00",
      "author": "Scott Mitchell-Malm",
      "id": "5fcefebf94",
+     "titleKo": "안토넬리의 메르세데스 불만보다 더 큰 반복적인 약점",
+     "descKo": "키미 안토넬리는 카타르 GP 예선에서 메르세데스에 대해 불만을 느꼈지만, 같은 약점이 반복되면서 큰 대가를 치러야 했습니다.",
      "lead": [
       "Kimi Antonelli was frustrated that Mercedes rejected a request he made for his final run in qualifying at the Qatar Grand Prix - but what proved more costly was a repeat weakness he has had the entire event.",
       "World champion Antonelli was the faster Mercedes driver in all three practice sessions but team-mate George Russell turned the tables to be quicker in all three qualifying segments and claim pole.",
@@ -2042,9 +2044,7 @@
       "키미 안토넬리는 카타르 그랑프리 예선 마지막 주행에서 자신이 요청한 것을 메르세데스가 거부한 것에 대해 불만을 표했습니다. 하지만 더 큰 타격을 준 것은 이번 대회 내내 반복된 약점 때문이었습니다.",
       "월드 챔피언 안토넬리는 세 번의 연습 주행 세션에서 모두 가장 빠른 메르세데스 드라이버였지만, 팀 동료인 조지 러셀이 세 번의 퀄리파잉 세션에서 모두 더 빠른 기록을 내며 판세를 뒤집고 폴 포지션을 차지했습니다.",
       "이 서킷에서 메르세데스의 우세는 주말 초반부터 두 팀 간의 정면 대결을 예고했으며, Q3에서 런플랜 변경 요청이 받아들여지지 않은 것에 대한 불만을 팀에 돌아가서까지 기다리지 않고 표출한 안토넬리의 명백한 불만은 놓친 것에 대한 명백한 불만을 분명히 드러냈습니다."
-     ],
-     "titleKo": "안토넬리의 메르세데스 불만보다 더 큰 반복적인 약점",
-     "descKo": "키미 안토넬리는 카타르 GP 예선에서 메르세데스에 대해 불만을 느꼈지만, 같은 약점이 반복되면서 큰 대가를 치러야 했습니다."
+     ]
     },
     {
      "title": "Leclerc's 2027 warning for Ferrari amid dire Qatar GP pace struggle",
@@ -2054,6 +2054,8 @@
      "date": "2026-11-28T21:14:30+00:00",
      "author": "Jon Noble",
      "id": "87da086c4a",
+     "titleKo": "르클레르, 카타르 GP에서 심각한 페이스 난항 속에서 페라리에 2027년 경고",
+     "descKo": "샤를 르클레르는 페라리의 카타르에서의 고전이 매끄러운 F1 트랙 표면에서의 근본적인 약점 때문이라고 말합니다.",
      "lead": [
       "Charles Leclerc says Ferrari’s struggles in Qatar are the consequence of a weakness the team faces on smooth Formula 1 track surfaces - which it must get on top of if it wants to fight for the world championship next year.",
       "After a run of events where the battle at the front has been super tight, the Lusail weekend has thrown up several surprises – including an ultra-dominant performance from Mercedes and a major struggle from Ferrari.",
@@ -2063,9 +2065,7 @@
       "샤를 르클레르는 페라리가 카타르에서 어려움을 겪은 것은 팀이 매끄러운 포뮬러원 트랙 노면에서 직면하는 약점 때문이며, 내년 월드 챔피언십에서 경쟁하려면 이 문제를 해결해야 한다고 말합니다.",
       "선두 경쟁이 매우 치열했던 여러 경기 이후, 루사일 주말에는 메르세데스의 압도적인 성적과 페라리의 큰 어려움 등 여러 가지 놀라운 일이 있었습니다.",
       "르클레르는 그리드에서 7위 이상을 차지하지 못했고, 폴 포지션을 차지한 조지 러셀에 비해 1.2초 이상 뒤처졌으며, 루이스 해밀턴은 9위를 차지하며 0.2초 더 뒤처졌습니다."
-     ],
-     "titleKo": "르클레르, 카타르 GP에서 심각한 페이스 난항 속에서 페라리에 2027년 경고",
-     "descKo": "샤를 르클레르는 페라리의 카타르에서의 고전이 매끄러운 F1 트랙 표면에서의 근본적인 약점 때문이라고 말합니다."
+     ]
     },
     {
      "title": "Russell beats unhappy Antonelli to take Qatar GP pole",
@@ -2075,6 +2075,8 @@
      "date": "2026-11-28T19:17:08+00:00",
      "author": "Ben Anderson",
      "id": "b4b1b117cd",
+     "titleKo": "러셀, 불만스러운 안토넬리를 제치고 카타르 GP 폴 포지션 차지",
+     "descKo": "조지 러셀이 메르세데스 팀 동료인 키미 안토넬리를 제치고 카타르 GP에서 폴 포지션을 차지했습니다.",
      "lead": [
       "George Russell overcame the strong practice form of his Mercedes Formula 1 team-mate Kimi Antonelli to take pole position for the Qatar Grand Prix.",
       "Antonelli topped all the practice sessions, but Russell led the way in all three segments of qualifying, taking the top spot by 0.128 seconds.",
@@ -2084,9 +2086,7 @@
       "조지 러셀이 메르세데스 포뮬러원 팀 동료인 키미 안토넬리의 강력한 연습 주행 성적을 극복하고 카타르 그랑프리에서 폴 포지션을 차지했습니다.",
       "안토넬리는 모든 연습 세션에서 1위를 차지했지만, 러셀은 퀄리파잉의 세 세그먼트 모두에서 선두를 달리며 0.128초 차이로 1위를 차지했습니다.",
       "안토넬리는 Q3 최종 주행에서 첫 번째 메르세데스 드라이버가 된 것에 불만을 품었고, 이에 따라 레이스 엔지니어인 피터 보니нгтон과 다소 격앙된 무선 대화를 나눴습니다. 이 대화에서 안토넬리는 러셀의 차량 앞에서가 아니라 뒤에서 최종 주행을 할 수 있는 선택권이 있어야 했다고 암시하는 듯했습니다."
-     ],
-     "titleKo": "러셀, 불만스러운 안토넬리를 제치고 카타르 GP 폴 포지션 차지",
-     "descKo": "조지 러셀이 메르세데스 팀 동료인 키미 안토넬리를 제치고 카타르 GP에서 폴 포지션을 차지했습니다."
+     ]
     },
     {
      "title": "F1 2026 Qatar Grand Prix qualifying results",
@@ -2096,6 +2096,8 @@
      "date": "2026-11-28T19:06:38+00:00",
      "author": "The Race Team",
      "id": "e2034f39b0",
+     "titleKo": "F1 2026 카타르 그랑프리 퀄리파잉 결과",
+     "descKo": "F1 2026 카타르 GP 3개 퀄리파잉 세션의 모든 결과",
      "lead": [
       "George Russell claimed pole position as Mercedes dominated Qatar Grand Prix qualifying for its first one-two since the Canadian Grand Prix in May.",
       "Here are the full results from all three parts of qualifying:",
@@ -2105,9 +2107,7 @@
       "조지 러셀이 폴 포지션을 차지하면서 메르세데스가 카타르 그랑프리 예선에서 우위를 점하며 5월 캐나다 그랑프리 이후 첫 1-2위를 차지했습니다.",
       "다음은 퀄리파잉 세션 3개 파트 전체의 결과입니다.",
       "1 조지 러셀(Mercedes) 1분21.695초 2 키미 안토넬리(Mercedes) +0.128초 3 랜도 노리스(McLaren) +0.480초 4 오스카 피아스트리(McLaren) +0.550초 5 이삭 하자르(Red Bull) +0.596초 6 막스 페르스타펜(Red Bull) +0.637초 7 샤를 르클레르(Ferrari) +1.260초 8 아르비드 린드블라드(Racing Bulls) +1.337초 9 루이스 해밀턴(Ferrari) +1.413초 10 리암 로슨(Racing Bulls) +1.439초"
-     ],
-     "titleKo": "F1 2026 카타르 그랑프리 퀄리파잉 결과",
-     "descKo": "F1 2026 카타르 GP 3개 퀄리파잉 세션의 모든 결과"
+     ]
     },
     {
      "title": "Antonelli and Mercedes sweep Qatar GP practice",
