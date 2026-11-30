@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:49:36+00:00",
+ "updated": "2026-11-30T03:30:47+00:00",
  "failed": [],
  "tabs": {
   "report": {
@@ -11,28 +11,32 @@
      "id": "f2c371f519",
      "wikiTitle": "2026 Qatar Grand Prix",
      "title": "2026 Qatar Grand Prix",
-     "titleKo": "2026 카타르 그랑프리",
-     "desc": "The 2026 Qatar Grand Prix (officially known as the Formula 1 Qatar Airways Qatar Grand Prix 2026) was a Formula One motor race that was held on 29 November 2026 at the Lusail…",
-     "descKo": "2026년 카타르 그랑프리(공식 명칭: Formula 1 Qatar Airways Qatar Grand Prix 2026)는 2026년 11월 29일 카타르 루사일의 루사일 인터내셔널 서킷에서 열린 포뮬러 1 자동차 경주였습니다. 그것은 2026 포뮬러 원 월드 챔피언십의 22번째이자 두 번째 라운드였습니다. 조지…",
+     "titleKo": "2026년 카타르 그랑프리",
+     "desc": "The 2026 Qatar Grand Prix (officially known as the Formula 1 Qatar Airways Qatar Grand Prix 2026) was a Formula One motor race held on 29 November 2026 at the Lusail International…",
+     "descKo": "2026년 카타르 그랑프리(공식 명칭: 2026년 포뮬러원 카타르 항공 카타르 그랑프리)는 2026년 11월 29일 카타르 루사일의 루사일 인터내셔널 서킷에서 열린 포뮬러원 모터 레이스였습니다. 이 경기는 2026년 포뮬러 원 월드 챔피언십의 22번째이자 두 번째로 마지막에서 두 번째 경주였습니다.",
      "link": "https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix",
      "historyUrl": "https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix?action=history",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Lusail_International_Circuit_2023.svg/1280px-Lusail_International_Circuit_2023.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageFile": "Lusail_International_Circuit_2023.svg",
-     "date": "2026-11-29T20:33:03Z",
+     "date": "2026-11-30T02:58:47Z",
      "raceDate": "2026-11-29",
      "author": "위키백과 편집자들",
-     "revid": 1388732155,
+     "revid": 1388788968,
      "license": "CC BY-SA 4.0",
      "body": [
       {
        "h": "",
        "level": 1,
        "p": [
-        "The 2026 Qatar Grand Prix (officially known as the Formula 1 Qatar Airways Qatar Grand Prix 2026) was a Formula One motor race that was held on 29 November 2026 at the Lusail International Circuit in Lusail, Qatar. It was the twenty-second and penultimate round of the 2026 Formula One World Championship. George Russell (Mercedes) took pole position for the event."
+        "The 2026 Qatar Grand Prix (officially known as the Formula 1 Qatar Airways Qatar Grand Prix 2026) was a Formula One motor race held on 29 November 2026 at the Lusail International Circuit in Lusail, Qatar. It was the twenty-second and penultimate round of the 2026 Formula One World Championship.",
+        "Kimi Antonelli (Mercedes) took his tenth Grand Prix victory of the season, finishing 31.476 seconds ahead of teammate George Russell, with Oscar Piastri (McLaren) completing the podium. Russell started from pole position and led the early stages, but sustained floor damage after running over debris on lap two. A prolonged second pit stop, during which Mercedes attempted to remove debris lodged beneath his car, allowed Antonelli to take the lead. The result was Mercedes' fourth one-two finish of the season.",
+        "Max Verstappen (Red Bull) secured second place in the Drivers' Championship by finishing fourth. Ferrari also secured second place in the Constructors' Championship, with Lewis Hamilton and Charles Leclerc finishing sixth and seventh respectively."
        ],
        "hKo": "",
        "pKo": [
-        "2026년 카타르 그랑프리(공식 명칭: Formula 1 Qatar Airways Qatar Grand Prix 2026)는 2026년 11월 29일 카타르 루사일의 루사일 인터내셔널 서킷에서 열린 포뮬러 1 자동차 경주였습니다. 그것은 2026 포뮬러 원 월드 챔피언십의 22번째이자 두 번째 라운드였습니다. 조지 러셀(메르세데스)이 이번 이벤트에서 폴 포지션을 취했습니다."
+        "2026년 카타르 그랑프리(공식 명칭: 2026년 포뮬러원 카타르 항공 카타르 그랑프리)는 2026년 11월 29일 카타르 루사일의 루사일 인터내셔널 서킷에서 열린 포뮬러원 모터 레이스였습니다. 이 경기는 2026년 포뮬러 원 월드 챔피언십의 22번째이자 두 번째로 마지막에서 두 번째 경주였습니다.",
+        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
+        "막스 페르스타펜(레드불)은 4위를 차지하며 드라이버 챔피언십 2위를 확정지었습니다. 또한 페라리는 컨스트럭터 챔피언십에서 2위를 차지했으며, 루이스 해밀턴과 샤를 르클레르는 각각 6위와 7위를 차지했습니다."
        ]
       },
       {
@@ -65,11 +69,11 @@
        "h": "Championship standings before the race",
        "level": 3,
        "p": [
-        "Going into the weekend, Kimi Antonelli, who clinched the title at the Mexico City Grand Prix, leads the Drivers' Championship with 402 points, 98 points ahead of Max Verstappen in second and 135 ahead of Lewis Hamilton in third. Mercedes, who won the Constructors' Championship at the São Paulo Grand Prix, are ahead of Ferrari, who are second with 517 points and Red Bull, who are third with 440 points."
+        "Going into the weekend, Kimi Antonelli, who had clinched the title at the Mexico City Grand Prix, led the Drivers' Championship with 402 points, 98 points ahead of Max Verstappen in second and 135 ahead of Lewis Hamilton in third. Mercedes, who had won the Constructors' Championship at the São Paulo Grand Prix, were ahead of Ferrari, who were second with 517 points and Red Bull, who were third with 440 points."
        ],
        "hKo": "경기 전 챔피언십 순위",
        "pKo": [
-        "멕시코시티 그랑프리에서 우승을 차지한 키미 안토넬리가 이번 주말을 앞두고 드라이버 챔피언십에서 402점으로 선두를 달리고 있으며, 2위인 맥스 페르스타펜보다 98점, 3위인 루이스 해밀턴보다 135점 앞서 있습니다. 상파울루 그랑프리에서 컨스트럭터 챔피언십을 차지한 메르세데스는 517점으로 2위를 차지한 페라리와 440점으로 3위를 차지한 레드불을 앞서고 있습니다."
+        "멕시코시티 그랑프리에서 우승을 차지한 키미 안토넬리는 이번 주말을 앞두고 402점으로 드라이버 챔피언십 선두를 달리고 있으며, 2위인 맥스 페르스타펜보다 98점, 3위인 루이스 해밀턴보다 135점 앞서 있습니다. 상파울루 그랑프리에서 컨스트럭터 챔피언십을 차지한 메르세데스는 517점으로 2위를 차지한 페라리와 440점으로 3위를 차지한 레드불을 앞섰습니다."
        ]
       },
       {
@@ -157,6 +161,62 @@
        "hKo": "결승",
        "pKo": [
         "경주는 2026년 11월 29일 19:00 현지 시간(UTC+3)에 열렸으며 57랩 동안 진행되었습니다."
+       ]
+      },
+      {
+       "h": "Opening laps",
+       "level": 4,
+       "p": [
+        "George Russell (Mercedes) retained the lead from pole position, followed by teammate Kimi Antonelli. Oscar Piastri (McLaren) moved into third, while teammate Lando Norris lost three places to Piastri and the Red Bull drivers Isack Hadjar and Max Verstappen. Lewis Hamilton passed Ferrari teammate Charles Leclerc. Further back, Arvid Lindblad went off while racing Racing Bulls teammate Liam Lawson, crossing the gravel and striking a trackside marker before rejoining at the rear of the field.",
+        "Antonelli challenged Russell on lap four, with Russell defending through the opening corners before Mercedes team principal Toto Wolff instructed both drivers to stop fighting. The pair subsequently extended their advantage over Piastri. Hadjar, whose front wing was damaged, allowed Verstappen through and then lost fifth place to Norris on lap 11."
+       ],
+       "hKo": "시작 랩",
+       "pKo": [
+        "조지 러셀(Mercedes)이 폴 포지션에서 선두를 유지했고, 팀 동료 키미 안토넬리가 뒤를 이었습니다. 오스카 피아스트리(맥라렌)가 3위로 올라선 반면, 팀 동료인 랜도 노리스는 피아스트리와 레드불 드라이버인 이삭 하지아르, 막스 페르스타펜에게 3위를 내주었습니다. 루이스 해밀턴이 페라리 팀 동료인 샤를 르클레르를 추월했습니다. 더 뒤쪽에서는 아르비드 린드블라드가 레이싱 불스 팀 동료인 리암 로슨과 경쟁하다가 트랙을 이탈하여 자갈밭을 가로지르고 트랙 사이드 마커를 들이받은 후 다시 후미로 복귀했습니다.",
+        "안토넬리가 4랩에서 러셀에게 도전했고, 러셀은 첫 번째 코너에서 방어했습니다. 그러자 메르세데스 팀 대표 토토 볼프가 두 드라이버에게 경쟁을 중단하라고 지시했습니다. 이후 두 사람은 피아스트리에 대한 우위를 더욱 확대했습니다. 프론트 윙이 손상된 하자르는 페르스타펜을 추월하도록 허용한 후 11랩에서 노리스에게 5위를 내주었습니다."
+       ]
+      },
+      {
+       "h": "First pit stops",
+       "level": 4,
+       "p": [
+        "A virtual safety car was deployed on lap 11 to allow debris from Lindblad's excursion to be cleared. Russell, Antonelli, Piastri, Verstappen, Norris and Hadjar stopped for hard tyres. Mercedes serviced its cars consecutively, forcing Antonelli to wait behind Russell; he rejoined ahead of Piastri but lost time to his teammate and encountered traffic. Pirelli had imposed a maximum of 27 laps on each tyre set because of the loads and wear at the circuit, requiring at least two stops over the 57-lap race. Hadjar's stop also included a front-wing replacement.",
+        "Neither Ferrari stopped during the virtual safety car period. Leclerc passed Hamilton when racing resumed, as Hamilton struggled with information displayed on his steering wheel, and the pair briefly occupied the first two positions. Russell passed Hamilton on lap 13 and Leclerc on lap 14 to regain the lead. Leclerc stopped at the end of lap 15, but a problem during a wheel change delayed him. Hamilton stopped one lap later and emerged ahead of his teammate, while Antonelli returned to second as the cars ahead completed their stops."
+       ],
+       "hKo": "첫 번째 피트 스톱",
+       "pKo": [
+        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
+        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
+       ]
+      },
+      {
+       "h": "Lead change and closing laps",
+       "level": 4,
+       "p": [
+        "Russell's advantage over Antonelli had reached approximately nine seconds, but his car was carrying floor damage and trapped debris from an impact on lap two. Antonelli reduced the gap to five seconds by lap 24 and was within a second by lap 30. Mercedes informed Antonelli that Russell would require additional time at his next stop while the mechanics attempted to remove the obstruction.",
+        "Russell made his second stop at the end of lap 34. The attempt to clear the debris extended his stationary time to around ten seconds, but the obstruction could not be fully removed. Antonelli stopped on the following lap and emerged approximately eight seconds ahead of Russell. Norris briefly led before making his second stop at the end of lap 38 and returning in fifth. Both McLaren drivers used medium tyres for their final stints, having retained only one set of hard tyres each for the race. Norris subsequently closed on Verstappen, who was on hard tyres, but could not take fourth place.",
+        "Antonelli extended his lead and set the fastest lap, a 1:25.407, on lap 37. Leclerc closed on Hamilton in the final laps, but Ferrari instructed its drivers to maintain their positions.",
+        "Antonelli finished 31.476 seconds ahead of Russell, with Piastri completing the podium a further 1.541 seconds behind. Verstappen and Norris finished fourth and fifth, followed by Hamilton, Leclerc, Hadjar, Lawson and Gabriel Bortoleto (Audi). Lindblad and the Aston Martin drivers Lance Stroll and Fernando Alonso retired. The result secured Verstappen second place in the Drivers' Championship and Ferrari second in the Constructors' Championship, with one round remaining."
+       ],
+       "hKo": "변화 주도 및 마무리 단계",
+       "pKo": [
+        "러셀이 안토넬리보다 약 9초 앞서 있었지만, 그의 차량은 2랩에서 충돌로 인해 바닥이 손상되고 이물질이 끼어 있었습니다. 안토넬리는 24랩까지 격차를 5초로 줄였고, 30랩까지는 1초 이내로 좁혔습니다. 메르세데스는 안토넬리에게 러셀이 다음 피트 스톱에서 추가 시간이 필요할 것이며, 그동안 정비사들이 장애물을 제거할 것이라고 알렸습니다.",
+        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
+        "안토넬리는 선두 자리를 더욱 굳혔으며, 37번째 랩에서 1분 25초 407의 최단 랩타임을 기록했습니다. 르클레르는 마지막 몇 바퀴에서 해밀턴과의 간격을 좁혔지만, 페라리는 드라이버들에게 포지션을 유지하라고 지시했습니다.",
+        "안토넬리는 러셀보다 31.476초 앞서 결승선을 통과했으며, 피아스트리는 1.541초 뒤처진 채 포디움을 완성했습니다. 페르스타펜과 노리스가 4위와 5위를 차지했으며, 그 뒤를 해밀턴, 르클레르, 하자르, 로슨, 가브리엘 보르톨레토(아우디)가 이었습니다. 린드블라드와 애스턴 마틴 소속 드라이버인 랜스 스트롤과 페르난도 알론소는 리타이어했습니다. 이 결과로 페르스타펜은 드라이버 챔피언십에서 2위를, 페라리는 컨스트럭터 챔피언십에서 2위를 차지했으며, 이제 한 라운드가 남았습니다."
+       ]
+      },
+      {
+       "h": "Post-race",
+       "level": 4,
+       "p": [
+        "Antonelli's victory was his tenth of the season and completed Mercedes' fourth one-two finish of the year. He had offered over the radio to let Russell win in order to support his teammate's championship position, but Mercedes declined because of the gap between them. Antonelli explained afterwards that he had repeated the offer so that he could prepare to exchange positions if instructed. Russell said that he would not have accepted the offer and criticised the amount of debris left on the circuit after the opening lap.",
+        "Mercedes initially believed that polystyrene had become trapped beneath Russell's car. Trackside engineering director Andrew Shovlin later clarified that improved footage showed a front-wing component from another car lodged underneath it. The team had been unable to remove the component during the stop without risking further loss of position."
+       ],
+       "hKo": "결승 후",
+       "pKo": [
+        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
+        "메르세데스는 처음에 폴리스티렌이 러셀의 차량 아래에 끼었다고 생각했습니다. 이후 트랙사이드 엔지니어링 디렉터인 앤드루 쇼블린(Andrew Shovlin)은 개선된 영상에서 다른 차량의 프론트 윙 부품이 러셀의 차량 아래에 끼어 있는 것이 확인되었다고 밝혔습니다. 팀은 추가적인 순위 하락을 감수하지 않고는 피트 스톱 중에 해당 부품을 제거할 수 없었습니다."
        ]
       },
       {
@@ -601,17 +661,17 @@
      "id": "77d758cc35",
      "wikiTitle": "2026 Mexico City Grand Prix",
      "title": "2026 Mexico City Grand Prix",
-     "titleKo": "2026 멕시코시티 그랑프리",
+     "titleKo": "2026년 멕시코시티 그랑프리",
      "desc": "The 2026 Mexico City Grand Prix (officially known as the Formula 1 Gran Premio de la Ciudad de México 2026) was a Formula One motor race that was held on 1 November 2026 at the…",
      "descKo": "2026년 멕시코시티 그랑프리(공식 명칭: Formula 1 Gran Premio de la Ciudad de México 2026)는 2026년 11월 1일 멕시코 멕시코시티의 Autódromo Hermanos Rodríguez에서 열린 Formula One 자동차 경주였습니다. 2026년 포뮬러 원 월드 챔피언십의…",
      "link": "https://en.wikipedia.org/wiki/2026_Mexico_City_Grand_Prix",
      "historyUrl": "https://en.wikipedia.org/wiki/2026_Mexico_City_Grand_Prix?action=history",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez_2015.svg/1280px-Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez_2015.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageFile": "Autódromo_Hermanos_Rodríguez_2015.svg",
-     "date": "2026-11-29T14:58:24Z",
+     "date": "2026-11-29T23:44:03Z",
      "raceDate": "2026-11-01",
      "author": "위키백과 편집자들",
-     "revid": 1388695581,
+     "revid": 1388759289,
      "license": "CC BY-SA 4.0",
      "body": [
       {
@@ -1819,6 +1879,48 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Mercedes boss Toto Wolff reveals his heavy-lifting routine and zero-supplement diet",
+     "desc": "Surviving the modern Formula 1 calendar requires elite physical endurance, and that requirement extends beyond the drivers in the cockpit to those operating the pitwall. For…",
+     "link": "https://www.motorsport.com/f1/news/mercedes-boss-toto-wolff-reveals-his-heavy-lifting-routine-and-zero-supplement-diet/10874994/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/6Vy7LdVY/s6/toto-wolff-mercedes-a10874994-b705-2.jpg",
+     "date": "2026-11-29T23:31:08+00:00",
+     "author": "",
+     "id": "6e6a22e090",
+     "lead": [
+      "Surviving the modern Formula 1 calendar requires elite physical endurance, and that requirement extends beyond the drivers in the cockpit to those operating the pitwall. For 54-year-old Mercedes team principal Toto Wolff , managing the jet lag of a 24-race season involves heavy weightlifting and a surprisingly old-school approach to sports nutrition.",
+      "In a recent interview with the German publication BILD , Wolff detailed his physical regimen. He revealed that he trains three to four times a week, often heading straight to the gym after a long-haul flight regardless of the local time zone.",
+      "\"Susie and I push each other there, even if the motivation is different,\" Wolff explained, referencing his wife, F1 Academy managing director Susie Wolff . \"While she goes to the gym to think about things, for me it's the opposite. I need this to switch off.\""
+     ],
+     "leadKo": [
+      "현대 포뮬러원(Formula 1) 일정을 소화하려면 최고의 체력이 필요한데, 이러한 요구 사항은 조종석에 있는 드라이버뿐만 아니라 피트월에서 일하는 사람들까지 포함됩니다. 54세의 메르세데스 팀 대표 토토 볼프(Toto Wolff)에게 24번의 레이스로 구성된 시즌에서 시차를 관리하는 일은 고중량 웨이트 트레이닝과 놀랍게도 구식의 스포츠 영양 접근법을 수반합니다.",
+      "최근 독일 매체 BILD와의 인터뷰에서 볼프는 자신의 운동 루틴에 대해 상세히 설명했습니다. 그는 현지 시간대에 관계없이 장거리 비행 후 종종 바로 헬스장으로 향하며 일주일에 3~4회 운동한다고 밝혔습니다.",
+      "울프는 자신의 아내이자 F1 아카데미 전무인 수지 울프를 언급하며 \"수지와 저는 동기가 다르더라도 서로를 독려합니다\"라고 설명했습니다. \"아내는 생각을 정리하기 위해 헬스장에 가지만, 저는 반대예요. 저는 머리를 비우기 위해 운동이 필요합니다.\""
+     ],
+     "titleKo": "메르세데스 수장 토토 볼프, 자신의 고강도 운동 루틴과 보충제 제로 다이어트 공개",
+     "descKo": "현대 포뮬러원(F1) 일정을 소화하려면 최고의 체력이 요구되며, 이러한 요구 사항은 조종석에 앉은 드라이버뿐만 아니라 피트월에서 작업하는 사람들에게도 적용됩니다. 왜냐하면..."
+    },
+    {
+     "title": "What was the \"crazy\" steering wheel issue that cost Lewis Hamilton up to eight seconds in Qatar GP?",
+     "desc": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied.…",
+     "link": "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-crazy-steering-wheel-issue-that-cost-him-up-to-eight-seconds-in-qatar-gp/10879272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/6lmAeKL0/s6/lewis-hamilton-ferrari.jpg",
+     "date": "2026-11-29T22:10:28+00:00",
+     "author": "",
+     "id": "3f0d73182a",
+     "lead": [
+      "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied.",
+      "Hamilton and Leclerc crossed the finish line in sixth and seventh at the Lusail International Circuit, with the latter being asked to hold position in the closing stages, primarily to prevent another battle between the two team-mates.",
+      "Prior to that, neither Ferrari driver had been spared misfortune. Leclerc had a pitstop go completely wrong, while Hamilton lost a considerable amount of time when the virtual safety car period ended. The seven-time world champion saw his team-mate come flying past on the start-finish straight and complained over the team radio about an issue with the steering wheel of his SF-26."
+     ],
+     "leadKo": [
+      "페라리는 올해 카타르에서 열린 포뮬러원(F1) 컨스트럭터스 챔피언십에서 2위를 차지했지만, 레이스 자체는 마라넬로에 본사를 둔 이 팀에게 큰 만족감을 주지 못했습니다.",
+      "해밀턴과 르클레르는 루사일 인터내셔널 서킷에서 6위와 7위로 결승선을 통과했으며, 후자는 주로 두 팀 동료 간의 또 다른 접전을 방지하기 위해 막바지 단계에서 포지션을 유지하도록 요청받았습니다.",
+      "그 전에는 페라리 드라이버 두 명 모두 불운을 겪었습니다. 르클레르는 피트 스톱이 완전히 잘못되었고, 해밀턴은 가상 세이프티 카 기간이 끝났을 때 상당한 시간을 낭비했습니다. 7회 월드 챔피언은 팀 동료가 스타트/피니시 직선 구간을 빠르게 지나가는 것을 보고 팀 라디오를 통해 자신의 SF-26 스티어링 휠에 문제가 있다고 불평했습니다."
+     ],
+     "titleKo": "카타르 GP에서 루이스 해밀턴이 최대 8초를 손해 본 '이상한' 스티어링 휠 문제는 무엇이었나요?",
+     "descKo": "페라리는 올해 카타르에서 열린 포뮬러원(F1) 컨스트럭터 챔피언십에서 2위를 차지했지만, 레이스 자체로는 마라넬로에 본사를 둔 이 팀이 만족할 만한 이유가 많지 않았습니다.…"
+    },
+    {
      "title": "\"I have to pay for many pizzas\" – How McLaren's team boss lost a Max Verstappen-Lando Norris bet",
      "desc": "Although McLaren has gained points on Red Bull in the battle for third place in the Formula 1 constructors' championship and heads into the season finale in Abu Dhabi level on…",
      "link": "https://www.motorsport.com/f1/news/i-have-to-pay-for-many-pizzas-how-mclarens-team-boss-lost-a-max-verstappen-lando-norris-bet/10879251/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1826,6 +1928,8 @@
      "date": "2026-11-29T21:03:27+00:00",
      "author": "",
      "id": "c8a33d2d47",
+     "titleKo": "\"나는 많은 피자 값을 지불해야 한다\" - McLaren의 팀 상사가 Max Verstappen-Lando Norris 내기에서 패한 방법",
+     "descKo": "McLaren은 Formula 1 컨스트럭터 챔피언십 3위 경쟁에서 Red Bull을 상대로 포인트를 얻었고 다음 달 아부다비 레벨에서 시즌 피날레를 향하고 있습니다.",
      "lead": [
       "Although McLaren has gained points on Red Bull in the battle for third place in the Formula 1 constructors' championship and heads into the season finale in Abu Dhabi level on points, the weekend in Qatar could have gone even better.",
       "Red Bull was vulnerable due to damage to both cars, but Max Verstappen nevertheless managed to hold on to fourth place. Lando Norris closed the gap twice, but was never able to mount a serious overtaking attempt.",
@@ -1835,9 +1939,7 @@
       "McLaren은 Formula 1 컨스트럭터 챔피언십 3위 경쟁에서 Red Bull의 포인트를 획득하고 포인트로 아부다비 레벨의 시즌 피날레에 진출했지만, 카타르에서의 주말은 훨씬 더 좋았을 수도 있습니다.",
       "Red Bull은 두 차량 모두의 손상으로 인해 취약했지만 Max Verstappen은 그럼에도 불구하고 4위를 유지했습니다. Lando Norris는 두 번이나 격차를 좁혔지만 심각한 추월 시도를 하지 못했습니다.",
       "Verstappen은 Motorsport.com이 그에게 어떻게 McLarens 중 하나를 그 뒤에 유지할 수 있었는지 물었을 때 경주 후 이유에 대해 매우 분명했습니다. \"Lando가 가까워졌다가 다시 멀어졌습니다. 그래서 비용이 드는 또 다른 하드 타이어 세트가 없었기 때문이라고 생각합니다. \"라고 Dutchman은 말했습니다."
-     ],
-     "titleKo": "\"나는 많은 피자 값을 지불해야 한다\" - McLaren의 팀 상사가 Max Verstappen-Lando Norris 내기에서 패한 방법",
-     "descKo": "McLaren은 Formula 1 컨스트럭터 챔피언십 3위 경쟁에서 Red Bull을 상대로 포인트를 얻었고 다음 달 아부다비 레벨에서 시즌 피날레를 향하고 있습니다."
+     ]
     },
     {
      "title": "Toto Wolff: Mercedes needed a \"chainsaw\" to help George Russell with Qatar GP damage",
@@ -1847,6 +1949,8 @@
      "date": "2026-11-29T20:51:09+00:00",
      "author": "",
      "id": "9d78ccd978",
+     "titleKo": "토토 울프: 메르세데스는 카타르 GP 손상으로 조지 러셀을 돕기 위해 \"전기톱\"이 필요했습니다.",
+     "descKo": "Racing Bulls 드라이버 Liam Lawson과 Arvid Lindblad 간의 첫 번째 랩 경쟁은 카타르 그랑프리 결과에 전혀 예상치 못한 영향을 미쳤습니다. 조지 러셀…",
      "lead": [
       "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix.",
       "George Russell converted pole position into the race lead – then, at the start of the second lap, encountered a debris field which included Linblad’s front-wing endplate as well as various pieces of polystyrene advertising hoardings. The endplate fragment became lodged in the void between the leading edge of the floor, the underside of the nose cone, and the floor stay that prevents the ‘bib’ from flexing.",
@@ -1856,9 +1960,7 @@
       "Racing Bulls 드라이버 Liam Lawson과 Arvid Lindblad 간의 첫 번째 랩 경쟁은 카타르 그랑프리 결과에 전혀 예상치 못한 영향을 미쳤습니다.",
       "George Russell은 폴 위치를 레이스 선두로 전환했습니다. 두 번째 랩이 시작될 때 Linblad의 앞날개 엔드플레이트와 다양한 폴리스티렌 광고물이 포함된 잔해 밭을 만났습니다. 끝판 조각은 바닥 앞쪽 가장자리, 노즈콘 아래쪽, '턱받이'가 구부러지는 것을 방지하는 바닥 스테이 사이의 빈 공간에 박혀 있었습니다.",
       "러셀은 11번 랩의 가상 안전 차량 조건에서 메르세데스가 피트스톱 중 차량을 두 배로 쌓아 팀 동료인 안토넬리보다 8초 이상의 여유를 얻었습니다. 그러나 손상이 러셀의 차량 성능에 미치는 영향은 안토넬리가 빠르게 따라잡았고, 메르세데스가 잔해물을 제거하려고 시도하면서 러셀의 최종 정지가 연장되자 선두를 차지했습니다."
-     ],
-     "titleKo": "토토 울프: 메르세데스는 카타르 GP 손상으로 조지 러셀을 돕기 위해 \"전기톱\"이 필요했습니다.",
-     "descKo": "Racing Bulls 드라이버 Liam Lawson과 Arvid Lindblad 간의 첫 번째 랩 경쟁은 카타르 그랑프리 결과에 전혀 예상치 못한 영향을 미쳤습니다. 조지 러셀…"
+     ]
     },
     {
      "title": "Red Bull reveals the extent of Max Verstappen's damage in F1 Qatar Grand Prix",
@@ -1868,6 +1970,8 @@
      "date": "2026-11-29T20:16:07+00:00",
      "author": "",
      "id": "eebbdd38d4",
+     "titleKo": "Red Bull은 F1 카타르 그랑프리에서 Max Verstappen의 손상 정도를 공개합니다.",
+     "descKo": "Max Verstappen은 Formula 1 카타르 그랑프리에서 4위를 차지했지만 Lusail International에서 레이스 내내 상당한 피해를 입었다고 밝혔습니다.",
      "lead": [
       "Max Verstappen managed to secure fourth in Formula 1's Qatar Grand Prix, but revealed that he had been carrying significant damage throughout the race at the Lusail International Circuit.",
       "\"The problem already started on lap one. I had Isack going off in front of me and he punctured basically half of my car. So half of my front wing was delaminated and I had holes in my sidepod as well,\" Verstappen told media, including Motorsport.com, post-race.",
@@ -1877,9 +1981,7 @@
       "Max Verstappen은 Formula 1 카타르 그랑프리에서 4위를 차지했지만 Lusail International Circuit에서 경주하는 동안 상당한 피해를 입었다고 밝혔습니다.",
       "\"문제는 이미 첫 번째 랩에서 시작되었습니다. 내 앞에서 Isack이 돌진했고 그는 기본적으로 내 차의 절반에 구멍을 냈습니다. 그래서 내 앞 날개의 절반이 벗겨졌고 사이드포드에도 구멍이 생겼습니다.\"라고 Verstappen은 경주 후 Motorsport.com을 포함한 언론에 말했습니다.",
       "\"그 [Isack]이 걷어차낸 자갈 때문에 발생했습니다. 그래서 나머지 레이스 동안 제 속도가 손상되었습니다. 공기 효율적인 트랙에서는 어떤 종류의 절단이나 구멍도 감당할 수 없습니다."
-     ],
-     "titleKo": "Red Bull은 F1 카타르 그랑프리에서 Max Verstappen의 손상 정도를 공개합니다.",
-     "descKo": "Max Verstappen은 Formula 1 카타르 그랑프리에서 4위를 차지했지만 Lusail International에서 레이스 내내 상당한 피해를 입었다고 밝혔습니다."
+     ]
     },
     {
      "title": "Winners and losers from F1's lacklustre Qatar Grand Prix",
@@ -1889,6 +1991,8 @@
      "date": "2026-11-29T19:56:07+00:00",
      "author": "",
      "id": "9ddd5b6bf5",
+     "titleKo": "F1의 부진한 카타르 그랑프리의 승자와 패자",
+     "descKo": "라스베이거스가 대박을 치고 일주일 뒤, 도하의 카타르 그랑프리와의 대조는 이보다 더 클 수 없었다. 2026년판은 Lusail이…",
      "lead": [
       "One week after Las Vegas' overtaking bonanza, the contrast with Doha's Qatar Grand Prix could hardly be any bigger. The 2026 edition provided yet more evidence that the Lusail circuit, while great for bikes, is not a proper F1 grand prix venue. With a distinct lack of overtaking opportunities, the main excitement came from the amount of gravel and other debris that was strewn onto the racing lines, causing damage to a number of cars.",
       "George Russell saw his race unravel after collecting Arvid Lindblad's front wing endplate on lap 2, which has little to do with the circuit itself, but a number of other drivers, including Max Verstappen and Lando Norris, reported aero damage from hitting stones of gravel.",
@@ -1898,9 +2002,7 @@
       "라스베이거스가 대박을 치고 일주일 뒤, 도하의 카타르 그랑프리와의 대조는 이보다 더 클 수 없었다. 2026년 에디션은 루사일 서킷이 자전거에는 적합하지만 적절한 F1 그랑프리 장소가 아니라는 더 많은 증거를 제공했습니다. 추월 기회가 뚜렷하게 부족했던 상황에서 가장 큰 흥미는 레이싱 라인에 흩뿌려진 자갈과 기타 잔해의 양에서 비롯되어 많은 자동차에 손상을 입혔습니다.",
       "George Russell은 랩 2에서 Arvid Lindblad의 프론트 윙 엔드플레이트를 수집한 후 자신의 레이스가 풀리는 것을 보았습니다. 이는 서킷 자체와 거의 관련이 없지만 Max Verstappen 및 Lando Norris를 포함한 다른 많은 드라이버는 자갈 돌에 부딪혀 에어로 손상을 보고했습니다.",
       "더 많은 거리 트랙을 통합하려는 F1의 움직임은 보편적으로 사랑받지 못하지만, 이번 주말의 절차는 도하 거리의 잠재적 서킷에 Lusail을 유지한다는 광고가 아닙니다."
-     ],
-     "titleKo": "F1의 부진한 카타르 그랑프리의 승자와 패자",
-     "descKo": "라스베이거스가 대박을 치고 일주일 뒤, 도하의 카타르 그랑프리와의 대조는 이보다 더 클 수 없었다. 2026년판은 Lusail이…"
+     ]
     },
     {
      "title": "Max Verstappen reveals Red Bull damage at Qatar GP: 'Half my car was full of holes'",
@@ -1910,6 +2012,8 @@
      "date": "2026-11-29T19:07:03+00:00",
      "author": "",
      "id": "ece1c829be",
+     "titleKo": "Max Verstappen은 카타르 GP에서 Red Bull의 피해를 폭로했습니다: '내 차의 절반은 구멍으로 가득 차 있었습니다'",
+     "descKo": "4회 포뮬러 1 챔피언인 Max Verstappen은 Red Bull 팀 동료인 Isack Hadjar가 자신 앞에서 충돌한 후 \"왼쪽에 있는 내 차의 절반이 구멍으로 가득 차 있었습니다\"라고 설명했습니다.",
      "lead": [
       "Four-time Formula 1 champion Max Verstappen explained \"half of my car on the left-hand side was full of holes\" after his Red Bull team-mate Isack Hadjar went off in front of him during the Qatar Grand Prix.",
       "Despite the damage, Verstappen managed to gain two places. He qualified sixth and finished fourth at the Losail International Circuit in a race he spent largely on his own.",
@@ -1919,9 +2023,7 @@
       "4회 포뮬러 1 챔피언인 Max Verstappen은 카타르 그랑프리 도중 Red Bull 팀 동료인 Isack Hadjar가 그의 앞에서 충돌한 후 \"왼쪽에 있는 내 차의 절반이 구멍으로 가득 차 있었습니다\"라고 설명했습니다.",
       "피해에도 불구하고 Verstappen은 두 자리를 차지했습니다. 그는 Losail International Circuit에서 주로 혼자 경주하며 6위를 차지하고 4위를 차지했습니다.",
       "Verstappen은 경주가 끝난 후 Sky Sports F1과의 인터뷰에서 \"가끔 선두 순항을 하고 있을 때는 좋을 수도 있지만 이번에는 제게는 별 일이 없었습니다. 저는 다시 차로 많은 어려움을 겪었습니다.\"라고 말했습니다."
-     ],
-     "titleKo": "Max Verstappen은 카타르 GP에서 Red Bull의 피해를 폭로했습니다: '내 차의 절반은 구멍으로 가득 차 있었습니다'",
-     "descKo": "4회 포뮬러 1 챔피언인 Max Verstappen은 Red Bull 팀 동료인 Isack Hadjar가 자신 앞에서 충돌한 후 \"왼쪽에 있는 내 차의 절반이 구멍으로 가득 차 있었습니다\"라고 설명했습니다."
+     ]
     },
     {
      "title": "Lewis Hamilton opens up on toll of F1 season, jokes \"I don't know how I'm still doing this\"",
@@ -1931,6 +2033,8 @@
      "date": "2026-11-29T18:51:40+00:00",
      "author": "",
      "id": "5bca3d3d10",
+     "titleKo": "루이스 해밀턴은 F1 시즌의 통행료에 대해 이야기하며 \"내가 아직도 이걸 어떻게 하고 있는지 모르겠다\"고 농담했습니다.",
+     "descKo": "7번의 포뮬러 1 챔피언 루이스 해밀턴은 카타르 그랑프리가 끝난 후 부상으로 인한 신체적 피해에 대해 논의하면서 자신의 물리치료사에게 \"내가 아직도 이 일을 어떻게 하고 있는지 모르겠습니다\"라고 말했습니다.",
      "lead": [
       "Seven-time Formula 1 champion Lewis Hamilton says he told his physio \"I don't know how I'm still doing this\" after the Qatar Grand Prix, as he discussed the physical toll of a long 24-race season.",
       "The 41-year-old finished sixth at the Losail International Circuit, one place ahead of Ferrari team-mate Charles Leclerc , with just the Abu Dhabi finale left this season.",
@@ -1940,9 +2044,7 @@
       "7번의 포뮬러 1 챔피언 루이스 해밀턴은 카타르 그랑프리가 끝난 후 24번의 긴 레이스 시즌으로 인한 신체적인 피해에 대해 논의하면서 자신의 물리치료사에게 \"내가 아직도 이 일을 어떻게 하고 있는지 모르겠습니다\"라고 말했습니다.",
       "41세의 이 선수는 로사일 인터내셔널 서킷(Losail International Circuit)에서 페라리 팀 동료인 샤를 르클레르(Charles Leclerc)보다 한 단계 앞선 6위를 차지했으며, 이번 시즌 아부다비 결승전만 남았습니다.",
       "경기 후 스카이스포츠 F1과의 인터뷰에서 영국인인 그는 오랫동안 물리치료사로 활동해 온 안젤라 컬렌과 방금 나눴던 대화를 공개했습니다."
-     ],
-     "titleKo": "루이스 해밀턴은 F1 시즌의 통행료에 대해 이야기하며 \"내가 아직도 이걸 어떻게 하고 있는지 모르겠다\"고 농담했습니다.",
-     "descKo": "7번의 포뮬러 1 챔피언 루이스 해밀턴은 카타르 그랑프리가 끝난 후 부상으로 인한 신체적 피해에 대해 논의하면서 자신의 물리치료사에게 \"내가 아직도 이 일을 어떻게 하고 있는지 모르겠습니다\"라고 말했습니다."
+     ]
     },
     {
      "title": "Lando Norris proposes Qatar GP changes to increase overtaking opportunities",
@@ -1952,6 +2054,8 @@
      "date": "2026-11-29T18:35:49+00:00",
      "author": "",
      "id": "be02d95ac3",
+     "titleKo": "Lando Norris는 추월 기회를 늘리기 위해 카타르 GP 변경을 제안합니다.",
+     "descKo": "2025년 포뮬러 1 챔피언 Lando Norris는 Losail International Circuit에서 추월 기회를 늘리기 위한 몇 가지 변경 사항을 제안했습니다.",
      "lead": [
       "2025 Formula 1 champion Lando Norris has suggested some changes to increase overtaking opportunities at the Losail International Circuit, arguing it needs slow-speed corners and a redesigned final turn.",
       "The McLaren driver started third and finished fifth, almost 40 seconds behind winner Kimi Antonelli, in a race that saw little action at the front after the opening laps.",
@@ -1961,51 +2065,7 @@
       "2025년 포뮬러 1 챔피언 Lando Norris는 Losail International Circuit에서 추월 기회를 늘리기 위해 몇 가지 변경 사항을 제안했으며, 느린 속도의 코너와 재설계된 최종 회전이 필요하다고 주장했습니다.",
       "McLaren 드라이버는 3위로 출발하여 우승자 Kimi Antonelli보다 거의 40초 뒤처진 5위를 기록했습니다. 이 레이스에서는 오프닝 랩 이후 앞쪽에서 거의 움직임이 보이지 않았습니다.",
       "경주가 끝난 후 언론과 대화하는 동안 Norris는 추월을 돕기 위해 서킷에 어떤 조치를 취할 수 있는지 질문을 받았습니다. 그는 레이아웃이 운전자에게 선택권이 너무 적다고 말했습니다."
-     ],
-     "titleKo": "Lando Norris는 추월 기회를 늘리기 위해 카타르 GP 변경을 제안합니다.",
-     "descKo": "2025년 포뮬러 1 챔피언 Lando Norris는 Losail International Circuit에서 추월 기회를 늘리기 위한 몇 가지 변경 사항을 제안했습니다."
-    },
-    {
-     "title": "Toto Wolff reveals extent of George Russell's Qatar GP damage: \"Had no tools to fight back\"",
-     "desc": "Mercedes Formula 1 team principal Toto Wolff has shared an insight into the extent of the damage to George Russell's machinery during the Qatar Grand Prix, explaining it could…",
-     "link": "https://www.motorsport.com/f1/news/toto-wolff-reveals-extent-of-george-russells-qatar-gp-damage-had-no-tools-to-fight-back/10879164/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/0kZX99D6/s6/toto-wolff-mercedes-a10879164-b705-2.jpg",
-     "date": "2026-11-29T18:17:38+00:00",
-     "author": "",
-     "id": "f8de52ebc9",
-     "lead": [
-      "Mercedes Formula 1 team principal Toto Wolff has shared an insight into the extent of the damage to George Russell's machinery during the Qatar Grand Prix, explaining it could have been worth \"almost a second a lap\".",
-      "Russell, who had started from pole position at the Losail International Circuit, picked up debris on the second lap, which caused heavy damage to his floor. Debris was scattered across the track after Racing Bulls rookie Arvid Lindblad crashed into the polystyrene markers on the opening lap.",
-      "Mercedes tried to clear it at Russell's pitstop, but he was unable to stop his team-mate Kimi Antonelli taking victory, and finished second as Mercedes scored a 1-2."
-     ],
-     "leadKo": [
-      "메르세데스 포뮬러 1 팀장인 토토 울프(Toto Wolff)는 카타르 그랑프리 기간 동안 조지 러셀(George Russell)의 기계 손상 정도에 대한 통찰력을 공유하면서 \"거의 한 바퀴에 1초\" 정도의 가치가 있었을 것이라고 설명했습니다.",
-      "로세일 인터내셔널 서킷에서 폴 포지션으로 출발한 러셀은 두 번째 랩에서 잔해물을 주워 바닥에 큰 피해를 입혔습니다. Racing Bulls의 신인 Arvid Lindblad가 오프닝 랩에서 폴리스티렌 마커에 충돌한 후 잔해가 트랙 전체에 흩어졌습니다.",
-      "메르세데스는 러셀의 피트스톱에서 이를 클리어하려 했으나 팀 동료인 키미 안토넬리(Kimi Antonelli)가 승리하는 것을 막지 못했고, 메르세데스가 1-2로 득점하며 2위를 차지했다."
-     ],
-     "titleKo": "Toto Wolff는 George Russell의 카타르 GP 피해 정도를 밝힙니다. \"반격할 도구가 없었습니다\"",
-     "descKo": "메르세데스 포뮬러 1 팀장인 토토 울프(Toto Wolff)는 카타르 그랑프리 기간 동안 조지 러셀(George Russell)의 기계 손상 정도에 대한 통찰력을 공유하며 다음과 같은 상황이 발생할 수 있다고 설명했습니다."
-    },
-    {
-     "title": "\"Unacceptable\" - George Russell questions lack of VSC as debris leads to Qatar F1 heartbreak",
-     "desc": "George Russell's luckless 2026 season continued as car damage left him unable to convert his Qatar pole into a win, with world champion team-mate Kimi Antonelli collecting his…",
-     "link": "https://www.motorsport.com/f1/news/unacceptable-george-russell-questions-lack-of-vsc-as-debris-leads-to-qatar-f1-heartbreak/10879161/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/27NobbE0/s6/andrea-kimi-antonelli-mercedes.jpg",
-     "date": "2026-11-29T18:17:01+00:00",
-     "author": "",
-     "id": "95251751e2",
-     "lead": [
-      "George Russell's luckless 2026 season continued as car damage left him unable to convert his Qatar pole into a win, with world champion team-mate Kimi Antonelli collecting his 10th victory of the season.",
-      "From pole Russell held Antonelli off at the start, but on lap 2 he was the first driver to clear a path through a debris field of polystyrene and carbon fibre, left there by Racing Bulls driver Arvid Lindblad's wild off-track excursion at the start.",
-      "A piece of debris, which was later identified as Lindblad's front wing endplate, caused significant damage to the floor of Russell's W17, leaving him vulnerable to Antonelli before ultimately falling behind his team-mate due to a longer pitstop to try and clear some of the lodged pieces."
-     ],
-     "leadKo": [
-      "조지 러셀의 불운한 2026 시즌은 자동차 손상으로 인해 카타르 폴을 승리로 전환할 수 없게 되면서 계속되었고, 세계 챔피언 팀 동료인 키미 안토넬리(Kimi Antonelli)가 시즌 10번째 승리를 거두었습니다.",
-      "폴에서 Russell은 처음에 Antonelli를 막았지만 랩 2에서 그는 Racing Bulls 드라이버 Arvid Lindblad가 처음에 거친 오프 트랙 여행을 떠난 폴리스티렌과 탄소 섬유의 잔해 지대를 통과하여 경로를 통과한 최초의 드라이버였습니다.",
-      "나중에 Lindblad의 앞날개 끝판으로 확인된 잔해 조각이 Russell의 W17 바닥에 심각한 손상을 입혔고, 이로 인해 그는 Antonelli에게 취약한 상태가 되었고, 박힌 조각 중 일부를 제거하기 위해 피트 스톱이 길어져 궁극적으로 팀 동료보다 뒤쳐졌습니다."
-     ],
-     "titleKo": "\"용납할 수 없음\" - 조지 러셀(George Russell)은 잔해가 카타르 F1의 가슴 아픈 일로 이어지기 때문에 VSC 부족에 의문을 제기합니다.",
-     "descKo": "조지 러셀(George Russell)의 불운한 2026 시즌은 자동차 손상으로 인해 카타르 폴을 승리로 전환할 수 없게 되면서 계속되었고, 세계 챔피언 팀 동료인 키미 안토넬리(Kimi Antonelli)가 그의..."
+     ]
     }
    ]
   },
@@ -2014,6 +2074,27 @@
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
     {
+     "title": "What Qatar damage cost Russell and Verstappen",
+     "desc": "The extent of the damage to the Mercedes of George Russell and the Red Bull of Max Verstappen has become clear after the Qatar F1 race",
+     "link": "https://www.the-race.com/formula-1/what-qatar-damage-cost-russell-and-verstappen/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/SI202611290792_hires_jpeg_24bit_rgb.jpg",
+     "date": "2026-11-29T21:54:02+00:00",
+     "author": "Matt Beer",
+     "id": "c9e94b8eb3",
+     "lead": [
+      "Mercedes reckons George Russell was losing up to 0.75 seconds per lap with the damage his car picked up on lap two of Formula 1’s Qatar Grand Prix, and set itself a three-second limit for trying to solve it in his last pitstop knowing victory was gone.",
+      "And he wasn’t the only frontrunner grappling with damage from the first laps, with fourth-placed Max Verstappen in a similar position.",
+      "During the race both Mercedes and Russell thought his problem was polystyrene from one of the marker boards demolished when Arvid Lindblad slewed off track after banging wheels with Racing Bulls team-mate Liam Lawson on the first lap."
+     ],
+     "leadKo": [
+      "메르세데스는 조지 러셀이 포뮬러원 카타르 그랑프리 2랩에서 차량이 손상을 입으면서 랩당 최대 0.75초를 손해 봤으며, 우승이 불가능하다는 것을 알고 마지막 피트 스톱에서 문제를 해결하기 위해 3초의 한도를 설정했다고 밝혔습니다.",
+      "그리고 그는 첫 번째 랩에서 입은 손상으로 어려움을 겪은 유일한 선두 주자가 아니었습니다. 4위를 차지한 막스 페르스타펜도 비슷한 상황이었습니다.",
+      "레이스 도중 메르세데스와 러셀은 모두 아르비드 린드블라드가 첫 번째 랩에서 레이싱 불스 팀 동료인 리암 로슨과 휠이 부딪힌 후 트랙에서 벗어나면서 파손된 마커 보드 중 하나에서 나온 폴리스티렌이 문제의 원인이라고 생각했습니다."
+     ],
+     "titleKo": "카타르에서 발생한 손상이 러셀과 페르스타펜에게 초래한 비용은 얼마인가요?",
+     "descKo": "카타르 F1 레이스 후 조지 러셀의 메르세데스 차량과 맥스 페르스타펜의 레드불 차량에 대한 손상 정도가 명확해졌습니다."
+    },
+    {
      "title": "Doubts around Stroll's fitness for F1 season finale",
      "desc": "Is Lance Stroll about to miss the final race of the 2026 Formula 1 season for Aston Martin? And who is most likely to replace him?",
      "link": "https://www.the-race.com/formula-1/doubts-around-strolls-fitness-for-f1-season-finale/",
@@ -2021,6 +2102,8 @@
      "date": "2026-11-29T21:44:31+00:00",
      "author": "Jack Benyon",
      "id": "7825582f9d",
+     "titleKo": "F1 시즌 피날레를 위한 Stroll의 적합성에 대한 의심",
+     "descKo": "Lance Stroll은 Aston Martin의 2026 Formula 1 시즌 마지막 레이스를 놓칠 예정입니까? 그리고 그를 대체할 가능성이 가장 높은 사람은 누구일까요?",
      "lead": [
       "Is Lance Stroll about to miss the final race of the 2026 Formula 1 season for Aston Martin? And who is most likely to replace him?",
       "Stroll suffered with back pain - a \"muscular spasm\" - during the Qatar Grand Prix weekend and, after he lost around 20 seconds during a pitstop, he elected to retire from the race \"to save the body because I was in a lot of pain\".",
@@ -2030,9 +2113,7 @@
       "Lance Stroll은 Aston Martin의 2026 Formula 1 시즌 마지막 레이스를 놓칠 예정입니까? 그리고 그를 대체할 가능성이 가장 높은 사람은 누구일까요?",
       "스트롤은 카타르 그랑프리 주말 동안 허리 통증(\"근육 경련\")을 겪었고, 피트스톱 도중 약 20초를 잃은 후 \"많은 고통을 겪었기 때문에 몸을 구하기 위해\" 경주에서 은퇴하기로 결정했습니다.",
       "이어 \"차를 제대로 운전할 수 없을 것 같아서 브레이크도 제대로 밟지 못하고 그냥 멈추는 게 좋겠다는 생각이 들었다\"고 덧붙였다."
-     ],
-     "titleKo": "F1 시즌 피날레를 위한 Stroll의 적합성에 대한 의심",
-     "descKo": "Lance Stroll은 Aston Martin의 2026 Formula 1 시즌 마지막 레이스를 놓칠 예정입니까? 그리고 그를 대체할 가능성이 가장 높은 사람은 누구일까요?"
+     ]
     },
     {
      "title": "Winners and losers from the Qatar GP",
@@ -2042,6 +2123,8 @@
      "date": "2026-11-29T20:07:59+00:00",
      "author": "The Race Team",
      "id": "ab86daa2dd",
+     "titleKo": "카타르 GP의 승자와 패자",
+     "descKo": "카타르 그랑프리의 승자와 패자, 메르세데스가 압도적인 차량을 보유하고 있었지만 그마저도 쉽지 않았습니다.",
      "lead": [
       "It may have been an easy win for Mercedes, but even that wasn't straightforward for its drivers in Qatar.",
       "And there were plenty of other winners and losers to sift through as our experts interrogate the events of this grand prix...",
@@ -2051,9 +2134,7 @@
       "Mercedes에게는 쉬운 승리였을지 모르지만, 카타르의 드라이버들에게는 그것조차 쉽지 않았습니다.",
       "그리고 우리 전문가들이 이번 그랑프리의 이벤트를 조사하는 동안 선별해야 할 다른 승자와 패자가 많이 있었습니다...",
       "페라리는 컨스트럭터 챔피언십에서 2위를 차지한 후 카타르에서의 결과에 크게 신경 쓰지 않을 것입니다. 이는 궁극적으로 꽤 부진한 경주였던 것의 희망이었습니다."
-     ],
-     "titleKo": "카타르 GP의 승자와 패자",
-     "descKo": "카타르 그랑프리의 승자와 패자, 메르세데스가 압도적인 차량을 보유하고 있었지만 그마저도 쉽지 않았습니다."
+     ]
     },
     {
      "title": "Antonelli dominates Qatar GP after unusual Russell damage",
@@ -2063,6 +2144,8 @@
      "date": "2026-11-29T17:37:17+00:00",
      "author": "Matt Beer",
      "id": "e1956888f0",
+     "titleKo": "Antonelli는 비정상적인 Russell 손상으로 카타르 GP를 장악했습니다.",
+     "descKo": "F1 세계 챔피언 키미 안토넬리(Kimi Antonelli)는 메르세데스 팀 동료인 조지 러셀(George Russell)이 부상을 입은 후 쉽게 카타르 그랑프리 우승을 차지했습니다.",
      "lead": [
       "Formula 1 world champion Kimi Antonelli took what became an easy Qatar Grand Prix victory after Mercedes team-mate George Russell picked up damage.",
       "Russell was racing with debris stuck under his car from lap two onwards.",
@@ -2072,9 +2155,7 @@
       "포뮬러 1 세계 챔피언 키미 안토넬리(Kimi Antonelli)는 메르세데스 팀 동료인 조지 러셀(George Russell)이 부상을 입은 후 쉽게 카타르 그랑프리 우승을 차지했습니다.",
       "Russell은 랩 2부터 차 밑에 잔해물이 박혀 있는 상태로 경주를 하고 있었습니다.",
       "이것은 처음에는 Arvid Lindblad가 Racing Bulls 팀 동료인 Liam Lawson과의 첫 번째 랩 전투에서 코너 마커를 뚫고 지나가면서 폴리스티렌이 대체된 것으로 생각되었습니다."
-     ],
-     "titleKo": "Antonelli는 비정상적인 Russell 손상으로 카타르 GP를 장악했습니다.",
-     "descKo": "F1 세계 챔피언 키미 안토넬리(Kimi Antonelli)는 메르세데스 팀 동료인 조지 러셀(George Russell)이 부상을 입은 후 쉽게 카타르 그랑프리 우승을 차지했습니다."
+     ]
     },
     {
      "title": "F1 2026 Qatar Grand Prix race result",
@@ -2084,6 +2165,8 @@
      "date": "2026-11-29T17:31:25+00:00",
      "author": "The Race Team",
      "id": "bcedb71038",
+     "titleKo": "F1 2026 카타르 그랑프리 레이스 결과",
+     "descKo": "포뮬러 1 카타르 그랑프리 결과",
      "lead": [
       "Kimi Antonelli snatched Qatar Grand Prix victory as team-mate George Russell lost the lead due to damage repairs in his pitstop.",
       "Oscar Piastri held on for a second successive podium, while Ferrari suffered issues in the pits and with communication, again.",
@@ -2093,9 +2176,7 @@
       "키미 안토넬리(Kimi Antonelli)는 팀 동료인 조지 러셀(George Russell)이 피트스톱의 손상 수리로 선두를 잃으면서 카타르 그랑프리 우승을 차지했습니다.",
       "오스카 피아스트리(Oscar Piastri)는 두 번째 연속 시상대를 유지했고, 페라리는 구덩이에서 문제와 의사소통 문제를 다시 겪었습니다.",
       "1 키미 안토넬리(메르세데스) 57랩 2 조지 러셀(메르세데스) +31.476초 3 오스카 피아스트리(맥라렌) +33.017초 4 맥스 베르스타펜(레드불) +34.254초 5 란도 노리스(맥라렌) +39.131초 6 루이스 해밀턴(페라리) +57.518초 7 찰스 Leclerc(Ferrari) +58.001s 8 Isack Hadjar(Red Bull) +59.323s 9 Liam Lawson(Racing Bulls) +1 랩 10 Gabriel Bortoleto(Audi) +1 랩 11 Ollie Bearman(Haas) +1 랩 12 Nico Hulkenberg(Audi) +1 랩 13 Franco Colapinto…"
-     ],
-     "titleKo": "F1 2026 카타르 그랑프리 레이스 결과",
-     "descKo": "포뮬러 1 카타르 그랑프리 결과"
+     ]
     },
     {
      "title": "Calls to shorten Qatar GP stint-length limits resisted",
@@ -2179,27 +2260,6 @@
       "지난 라스베이거스 포뮬러원(F1) 레이스에서 충돌한 두 드라이버 모두 카타르 그랑프리에서 그리드 페널티를 받게 되었습니다.",
       "캐딜락의 세르지오 페레스는 라스베이거스 스트립에서 포지션을 놓고 경쟁하던 중 라파엘 카마라의 하스와 충돌한 탓에 그리드 5위 하락 페널티를 받았습니다. 하지만 페레스가 카타르에서 22위이자 마지막 순위로 퀄리파잉을 마쳤다는 사실을 고려하면 이 페널티는 별다른 의미가 없습니다.",
       "카마라는 로사일 서킷에서 15번째로 빠른 랩타임을 기록했지만, Q2의 마지막 코너에서 가브리엘 보르톨레토의 아우디를 방해한 탓에 그리드 3칸 페널티를 받았습니다."
-     ]
-    },
-    {
-     "title": "Winners and losers from F1 2026 Qatar Grand Prix qualifying",
-     "desc": "Our winners and losers from qualifying in Qatar, where George Russell took pole",
-     "link": "https://www.the-race.com/formula-1/winners-and-losers-from-f1-2026-qatar-grand-prix-qualifying/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/2307248815.jpg",
-     "date": "2026-11-28T21:38:57+00:00",
-     "author": "Ben Anderson",
-     "id": "0dee379304",
-     "titleKo": "F1 2026 카타르 그랑프리 퀄리파잉 세션의 승자와 패자",
-     "descKo": "조지 러셀이 폴 포지션을 차지한 카타르 예선전의 승자와 패자",
-     "lead": [
-      "Kimi Antonelli was favourite for pole in Qatar after sweeping the practice sessions, but it was George Russell who came out on top for Mercedes - with Antonelli making his frustration clear.",
-      "The drivers did their best not to line up two by two in a repeat of the practice sessions, and there were plenty of surprises down the grid.",
-      "So who did we dub the winners - and losers - from qualifying in Qatar?"
-     ],
-     "leadKo": [
-      "키미 안토넬리는 연습 세션을 석권한 후 카타르에서 폴 포지션을 차지할 유력한 후보였지만, 메르세데스의 조지 러셀이 우승을 차지했고 안토넬리는 자신의 실망감을 분명히 드러냈습니다.",
-      "드라이버들은 연습 세션에서와 같이 두 명씩 나란히 서지 않기 위해 최선을 다했으며, 그리드에는 많은 이변이 있었습니다.",
-      "그렇다면 카타르 예선에서 승자와 패자로 꼽힌 팀은 어디일까요?"
      ]
     }
    ]
@@ -2404,6 +2464,18 @@
    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB_qr75-ydFVKSF9Dmo6izg",
    "items": [
     {
+     "title": "Drivers React After The Race | 2026 Qatar Grand Prix",
+     "desc": "Race winner Kimi Antonelli, along with George Russell, Oscar Piastri and the rest of the grid react to all the action in Qatar.",
+     "link": "https://www.youtube.com/watch?v=DKdixNrWU4Q",
+     "image": "https://i.ytimg.com/vi/DKdixNrWU4Q/hqdefault.jpg",
+     "date": "2026-11-29T21:58:18+00:00",
+     "author": "FORMULA 1",
+     "videoId": "DKdixNrWU4Q",
+     "id": "87bea31949",
+     "titleKo": "레이스 후 드라이버들의 반응 | 2026 카타르 그랑프리",
+     "descKo": ""
+    },
+    {
      "title": "Close Call Between The Mercedes Duo! 😳",
      "desc": "An early battle for the lead between Kimi Antonelli and George Russell in Qatar.",
      "link": "https://www.youtube.com/watch?v=DAasSoLvp2s",
@@ -2497,18 +2569,6 @@
      "videoId": "OQDj5JHk_lQ",
      "id": "2fbe6aefdc",
      "titleKo": "조지 러셀의 폴 랩 | 2026 카타르 그랑프리 | 피렐리",
-     "descKo": ""
-    },
-    {
-     "title": "George Russell Takes Pole In Qatar! ☝️",
-     "desc": "It's a sixth pole position of the season for George as he fights for P2 in the constructors' championship.",
-     "link": "https://www.youtube.com/watch?v=9s1_gWkVt3Q",
-     "image": "https://i.ytimg.com/vi/9s1_gWkVt3Q/hqdefault.jpg",
-     "date": "2026-11-28T21:58:07+00:00",
-     "author": "FORMULA 1",
-     "videoId": "9s1_gWkVt3Q",
-     "id": "7261aa87f0",
-     "titleKo": "조지 러셀, 카타르에서 폴 포지션 차지! ☝️",
      "descKo": ""
     }
    ]
