@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:41:21+00:00",
+ "updated": "2026-12-01T06:59:14+00:00",
  "failed": [],
  "tabs": {
   "report": {
@@ -18,10 +18,10 @@
      "historyUrl": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix?action=history",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Yas_Marina_Circuit.png/1280px-Yas_Marina_Circuit.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageFile": "Yas_Marina_Circuit.png",
-     "date": "2026-11-30T12:32:32Z",
+     "date": "2026-11-30T21:06:58Z",
      "raceDate": "2026-12-06",
      "author": "위키백과 편집자들",
-     "revid": 1388846499,
+     "revid": 1388908363,
      "license": "CC BY-SA 4.0",
      "body": [
       {
@@ -50,7 +50,7 @@
        "h": "Shelved contingency plans",
        "level": 3,
        "p": [
-        "The 2026 Iran war broke out in late-February 2026 following United States and Israeli airstrikes on Iran. In retaliation, Iran launched counterattacks targeting several American military bases across the Middle East, including those in Bahrain, Saudi Arabia, Qatar and the United Arab Emirates, all of which host Formula One Grands Prix. Shortly after the outbreak of the war, Formula One postponed the Bahrain and Saudi Arabian Grands Prix, though would manage to work out a deal with the organisers of the Sepang International Circuit in Malaysia to bring the race there on a new date of 4 October. The Saudi Arabian Grand Prix, however, remained cancelled. However, conflicts would continue throughout the year, placing doubt on the viability of the Qatar and Abu DhabiGrands Prix.",
+        "The 2026 Iran war broke out in late-February 2026 following United States and Israeli airstrikes on Iran. In retaliation, Iran launched counterattacks targeting several American military bases across the Middle East, including those in Bahrain, Saudi Arabia, Qatar and the United Arab Emirates, all of which host Formula One Grands Prix. Shortly after the outbreak of the war, Formula One postponed the Bahrain and Saudi Arabian Grands Prix, though would manage to work out a deal with the organisers of the Sepang International Circuit in Malaysia to bring the race there on a new date of 4 October. The Saudi Arabian Grand Prix, however, remained cancelled. However, conflicts would continue throughout the year, placing doubt on the viability of the Qatar and Abu Dhabi Grands Prix.",
         "By June, Formula One developed contingency plans in case the Qatar and Abu Dhabi Grands Prix, scheduled as the two final races of the season, could not take place. One of the suggested venues was the return of the Portuguese Grand Prix at Algarve International Circuit – last hosted in 2021 – ahead of its formal return to Formula One in 2027. In addition to Portimão, Imola – which last hosted the Emilia Romagna Grand Prix in 2025 – appeared as a contender to host the final race of the 2026 season. Domenicali stated that the deadline for the Qatar and Abu Dhabi contingency plan was mid-September.  However, by mid-September, decisions had not been made, and contingency plans were still being drafted after the first deadline had passed, despite Domenicali's statements that decisions would be taken by then. Monetary concerns were also raised; should the organisers cancel the race, they would have to pay FOM a hefty \"sanctioning fee\" unless the event was cancelled by FOM themselves.",
         "By late-September, FOM gave the Imola organisers the greenlight to prepare the circuit for a potential season finale at Imola that follows the Las Vegas Grand Prix should Qatar and Abu Dhabi not go through; FOM paying the track directly ensured that Imola would not be at risk of having to pay the sanctioning fee. Several Formula One team personnel stated mid-October as a new deadline for the contingency plan. This was moved to 10 November; on that date, FOM announced that the Qatar and Abu Dhabi Grands Prix would go ahead as scheduled. However, FOM would prioritise safety should conflicts escalate."
        ],
@@ -76,11 +76,11 @@
        "h": "Entrants",
        "level": 3,
        "p": [
-        "The drivers and teams is set to be the same as published in the season entry list. The only exception is Rafael Câmara, who will continue to replace Esteban Ocon at Haas after Ocon was removed from the line-up following a disagreement at the Mexico City Grand Prix."
+        "The drivers and teams are set to be the same as published in the season entry list with the exception of Rafael Câmara, who will continue to replace Esteban Ocon at Haas."
        ],
        "hKo": "출전 명단",
        "pKo": [
-        "드라이버와 팀은 시즌 참가 목록에 게시된 것과 동일하게 설정됩니다. 유일한 예외는 라파엘 카마라(Rafael Câmara)입니다. 그는 멕시코 시티 그랑프리에서 의견 불일치로 Ocon이 라인업에서 제외된 후에도 Haas의 Esteban Ocon을 계속 교체할 것입니다."
+        "드라이버와 팀은 Haas에서 Esteban Ocon을 계속 교체할 Rafael Câmara를 제외하고 시즌 참가 목록에 게시된 것과 동일하게 설정됩니다."
        ]
       },
       {
@@ -133,17 +133,17 @@
      "id": "f2c371f519",
      "wikiTitle": "2026 Qatar Grand Prix",
      "title": "2026 Qatar Grand Prix",
-     "titleKo": "2026년 카타르 그랑프리",
+     "titleKo": "2026 카타르 그랑프리",
      "desc": "The 2026 Qatar Grand Prix (officially known as the Formula 1 Qatar Airways Qatar Grand Prix 2026) was a Formula One motor race held on 29 November 2026 at the Lusail International…",
      "descKo": "2026년 카타르 그랑프리(공식 명칭: 2026년 포뮬러원 카타르 항공 카타르 그랑프리)는 2026년 11월 29일 카타르 루사일의 루사일 인터내셔널 서킷에서 열린 포뮬러원 모터 레이스였습니다. 이 경기는 2026년 포뮬러 원 월드 챔피언십의 22번째이자 두 번째로 마지막에서 두 번째 경주였습니다.",
      "link": "https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix",
      "historyUrl": "https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix?action=history",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Lusail_International_Circuit_2023.svg/1280px-Lusail_International_Circuit_2023.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageFile": "Lusail_International_Circuit_2023.svg",
-     "date": "2026-11-30T02:58:47Z",
+     "date": "2026-11-30T16:49:11Z",
      "raceDate": "2026-11-29",
      "author": "위키백과 편집자들",
-     "revid": 1388788968,
+     "revid": 1388872660,
      "license": "CC BY-SA 4.0",
      "body": [
       {
@@ -1184,10 +1184,10 @@
      "historyUrl": "https://en.wikipedia.org/wiki/2026_Singapore_Grand_Prix?action=history",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Marina_Bay_circuit_2023.svg/1280px-Marina_Bay_circuit_2023.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageFile": "Marina_Bay_circuit_2023.svg",
-     "date": "2026-11-23T13:42:34Z",
+     "date": "2026-11-30T15:54:34Z",
      "raceDate": "2026-10-11",
      "author": "위키백과 편집자들",
-     "revid": 1387337321,
+     "revid": 1388866335,
      "license": "CC BY-SA 4.0",
      "body": [
       {
@@ -1284,7 +1284,7 @@
        "h": "Sprint report",
        "level": 3,
        "p": [
-        "After two formation laps that led to a standing start, George Russell (Mercedes) took the lead from polesitter Max Verstappen (Red Bull) into the first corner. At the end of the second lap, Russell ran over the white line marking the edge of the track. The wet conditions had made the line slippery and Russell span as a result, hiting the barrier, resulting in terminal damage. There were several other retirements and incidents across the opening two laps and subsequent safety car period: Sergio Pérez (Cadillac) hit Lance Stroll (Aston Martin) at turn 16, Isack Hadjar (Red Bull) retired after dropping positions early on due to power unit failures, and Franco Colapinto (Alpine) retired due to a communications issue with his car. Arvid Lindblad (Racing Bulls) spun to last place, he recovered to thirteenth by the finish.",
+        "After two formation laps that led to a standing start, George Russell (Mercedes) took the lead from polesitter Max Verstappen (Red Bull) into the first corner. At the end of the second lap, Russell ran over the white line marking the edge of the track. The wet conditions had made the line slippery and Russell span as a result, hitting the barrier, resulting in terminal damage. There were several other retirements and incidents across the opening two laps and subsequent safety car period: Sergio Pérez (Cadillac) hit Lance Stroll (Aston Martin) at turn 16, Isack Hadjar (Red Bull) retired after dropping positions early on due to power unit failures, and Franco Colapinto (Alpine) retired due to a communications issue with his car. Arvid Lindblad (Racing Bulls) spun to last place, he recovered to thirteenth by the finish.",
         "The safety car ended on lap 6. Alexander Albon (Williams) hit Gabriel Bortoleto (Audi), causing the Brazilian driver to retire alongside Valtteri Bottas (Cadillac). Albon himself retired soon afterward. On the final lap Lando Norris attempted to overtake Oscar Piastri (both McLaren) up the inside of turn 5, the pair made contact and both drivers spun. As a result, Norris dropped to eighth and Piastri retired. The incident was investigated by the stewards, who did not impose any penalties. Verstappen won his first sprint of the season, and Lewis Hamilton (Ferrari) finished second ahead of teammate Charles Leclerc, who inherited third."
        ],
        "hKo": "스프린트 리포트",
@@ -1795,6 +1795,8 @@
      "date": "2026-11-30T14:59:35+00:00",
      "author": "",
      "id": "1f99113fb2",
+     "titleKo": "\"모든 쇼, 실체 없음\" - 토토 울프(Toto Wolff)는 캐딜락 TWG 판매에 대해 비판적입니다.",
+     "descKo": "Mercedes F1 CEO 토토 울프(Toto Wolff)는 F1 임기 1년 만에 TWG 글로벌의 캐딜락 주식을 빠르게 매각한 것은 F1이 11번째 확장을 받아들였을 때 \"정확히 우리가 원하지 않았던 것\"이라고 말했습니다.",
      "lead": [
       "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares, one year into its F1 tenure, is \"exactly what we didn't want\" when F1 accepted an 11th expansion team, calling the team \"all show, no substance\".",
       "Cadillac finally made its long-awaited F1 debut this year following a protracted entry process, in which Toto Wolff and others F1 stakeholders were sceptical of the prospective team's ability to be a steady, competitive force worth diluting the F1 prize money pool for.",
@@ -1804,9 +1806,7 @@
       "Mercedes F1 CEO 토토 울프(Toto Wolff)는 F1 임기 1년 만에 TWG 글로벌의 캐딜락 주식을 빠르게 매각하는 것은 F1이 11번째 확장 팀을 받아들였을 때 \"정확히 우리가 원하지 않았던 것\"이라며 팀을 \"모든 것이 보여주지만 실체는 없다\"고 말했습니다.",
       "Cadillac은 토토 울프(Toto Wolff)와 다른 F1 이해관계자들이 F1 상금 풀을 희석시킬 가치가 있는 꾸준하고 경쟁력 있는 팀의 능력에 회의적인 오랜 참가 과정을 거쳐 올해 마침내 오랫동안 기다려온 F1 데뷔를 했습니다.",
       "General Motors가 소액 주주를 인수하고 미래에 동력 장치 제조업체가 되기로 계약하면서 더욱 적극적으로 개입하면서 그들의 입장은 바뀌었습니다. 그러나 임기 1년도 채 되지 않아 대주주인 TWG Global은 소유주인 Mark Walter를 둘러싼 법적 문제 속에서 이미 팀의 지분을 홍보하고 있습니다."
-     ],
-     "titleKo": "\"모든 쇼, 실체 없음\" - 토토 울프(Toto Wolff)는 캐딜락 TWG 판매에 대해 비판적입니다.",
-     "descKo": "Mercedes F1 CEO 토토 울프(Toto Wolff)는 F1 임기 1년 만에 TWG 글로벌의 캐딜락 주식을 빠르게 매각한 것은 F1이 11번째 확장을 받아들였을 때 \"정확히 우리가 원하지 않았던 것\"이라고 말했습니다."
+     ]
     },
     {
      "title": "Fernando Alonso: Dakar challenger \"more robust\" than Aston Martin F1 car",
@@ -1816,6 +1816,8 @@
      "date": "2026-11-30T14:23:45+00:00",
      "author": "",
      "id": "a469b014cf",
+     "titleKo": "페르난도 알론소: 애스턴 마틴 F1 자동차보다 \"더 강력\"한 다카르 도전자",
+     "descKo": "페르난도 알론소(Fernando Alonso)는 카타르 그랑프리가 끝난 후 자신의 다가오는 다카르 도전자가 자신의 애스턴 마틴 포뮬러 1 자동차보다 \"더 견고하다\"고 농담하면서 다시 한번 불평했습니다. 그만큼…",
      "lead": [
       "Fernando Alonso was once again complaining following the Qatar Grand Prix as he joked that his upcoming Dakar challenger is “more robust” than his Aston Martin Formula 1 car.",
       "The world champion retired after 34 of the scheduled 57 laps in Sunday’s race at Lusail International Circuit thanks to a battery issue in his Honda power unit.",
@@ -1825,9 +1827,7 @@
       "페르난도 알론소(Fernando Alonso)는 카타르 그랑프리가 끝난 후 자신의 다가오는 다카르 도전자가 자신의 애스턴 마틴 포뮬러 1 자동차보다 \"더 견고하다\"고 농담하면서 다시 한번 불평했습니다.",
       "세계 챔피언인 그는 혼다 동력 장치의 배터리 문제로 인해 일요일 루사일 인터내셔널 서킷(Lusail International Circuit) 경주에서 예정된 57바퀴 중 34바퀴를 돌고 나서 은퇴했습니다.",
       "AMR26의 엔진 문제로 시달린 시즌을 계속했고, 카타르 경기 일주일 전 베가스에서 Alonso는 예선에서 스트레이트에서 최대 \"3초\"의 손실을 입었다고 주장했습니다."
-     ],
-     "titleKo": "페르난도 알론소: 애스턴 마틴 F1 자동차보다 \"더 강력\"한 다카르 도전자",
-     "descKo": "페르난도 알론소(Fernando Alonso)는 카타르 그랑프리가 끝난 후 자신의 다가오는 다카르 도전자가 자신의 애스턴 마틴 포뮬러 1 자동차보다 \"더 견고하다\"고 농담하면서 다시 한번 불평했습니다. 그만큼…"
+     ]
     },
     {
      "title": "Viral F1 yacht video captures ultimate luxury Abu Dhabi GP experience: \"Legend living the life\"",
@@ -1837,6 +1837,8 @@
      "date": "2026-11-30T14:21:05+00:00",
      "author": "",
      "id": "77f858c88d",
+     "titleKo": "바이럴 F1 요트 비디오는 궁극의 럭셔리 아부다비 GP 경험을 포착합니다: \"인생을 사는 전설\"",
+     "descKo": "포뮬러 1 팬들은 아부다비 야스 마리나의 슈퍼요트에서 챔피언십을 지켜보는 누군가의 12초짜리 영상이 입소문을 낸 후 자신의 인생 선택에 의문을 제기하게 되었습니다.…",
      "lead": [
       "Formula 1 fans have been left questioning their life choices after a 12-second clip of someone watching the championship from a superyacht at Abu Dhabi's Yas Marina went viral.",
       "The reel was posted on Instagram by Jonny Dodge, who runs yacht and private jet charter companies and has more than 500,000 followers, with the caption: \"When I say I'm watching F1 on TV this is what I mean.\"",
@@ -1846,9 +1848,7 @@
       "포뮬러 1 팬들은 아부다비 야스 마리나의 슈퍼요트에서 챔피언십을 지켜보는 누군가의 12초짜리 동영상이 입소문을 타자 자신의 인생 선택에 의문을 제기하게 되었습니다.",
       "이 릴은 요트 및 개인 제트기 전세 회사를 운영하고 500,000명 이상의 팔로어를 보유하고 있는 조니 다지(Jonny Dodge)가 인스타그램에 \"내가 TV에서 F1을 시청하고 있다고 말할 때 이것이 바로 내 뜻입니다.\"라는 캡션과 함께 게시되었습니다.",
       "영상에는 운이 좋은 시청자들이 트랙 위의 액션 순간을 놓치지 않기 위해 주변에서 벌어지는 경주를 큰 화면으로 지켜보는 모습이 담겨 있었습니다."
-     ],
-     "titleKo": "바이럴 F1 요트 비디오는 궁극의 럭셔리 아부다비 GP 경험을 포착합니다: \"인생을 사는 전설\"",
-     "descKo": "포뮬러 1 팬들은 아부다비 야스 마리나의 슈퍼요트에서 챔피언십을 지켜보는 누군가의 12초짜리 영상이 입소문을 낸 후 자신의 인생 선택에 의문을 제기하게 되었습니다.…"
+     ]
     },
     {
      "title": "George Russell inspects 'fidget spinner' Mercedes damage as Qatar GP \"sums up our season\"",
@@ -1858,6 +1858,8 @@
      "date": "2026-11-30T13:25:01+00:00",
      "author": "",
      "id": "0fb1db1549",
+     "titleKo": "조지 러셀, 카타르 GP에서 '피젯 스피너' 메르세데스 손상 점검 \"우리 시즌 요약\"",
+     "descKo": "George Russell은 토요일 밤 Losail International Circuit에서 폴 포지션을 차지하기 위한 예선을 휩쓸며 모든 것을 제대로 해냈습니다.",
      "lead": [
       "George Russell did everything right at the Losail International Circuit on Saturday night - sweeping qualifying to claim pole position - only to watch a single stray piece of carbon fibre turn Sunday’s 2026 Qatar Grand Prix into another test of endurance.",
       "Sharing garage photos of the mangled front floor on social media after finishing second behind dominant Mercedes team-mate Kimi Antonelli, Russell made little attempt to hide his exhaustion with a season plagued by cruel timing.",
@@ -1867,9 +1869,7 @@
       "조지 러셀(George Russell)은 토요일 밤 로세일 인터내셔널 서킷(Losail International Circuit)에서 모든 것을 제대로 해냈습니다. 예선을 휩쓸어 폴 포지션을 차지했지만, 단 하나의 탄소 섬유 조각이 일요일의 2026 카타르 그랑프리를 또 다른 지구력 테스트로 바꾸는 것을 지켜보았습니다.",
       "지배적인 메르세데스 팀 동료인 키미 안토넬리(Kimi Antonelli)에 이어 2위를 차지한 후 소셜 미디어에 망가진 앞층의 차고 사진을 공유한 러셀은 잔인한 타이밍에 시달린 시즌으로 자신의 피로를 숨기려는 시도를 거의 하지 않았습니다.",
       "러셀은 \"오늘 우리 시즌을 요약한다\"고 적었다. \"레이스 2랩에서 바닥이 손상되었습니다. P2에서 집으로 가져올 수 있어서 정말 놀랐습니다. 이번 주말에 차는 정말 멋졌고 승리를 위해 싸울 기회가 있었으면 좋았을 것입니다. 시즌 마지막 레이스가 기대되는 만큼 아부다비에서 체크무늬 깃발을 보고 싶습니다.\""
-     ],
-     "titleKo": "조지 러셀, 카타르 GP에서 '피젯 스피너' 메르세데스 손상 점검 \"우리 시즌 요약\"",
-     "descKo": "George Russell은 토요일 밤 Losail International Circuit에서 폴 포지션을 차지하기 위한 예선을 휩쓸며 모든 것을 제대로 해냈습니다."
+     ]
     },
     {
      "title": "Toto Wolff gives Kimi Antonelli green light to race Nordschleife with Max Verstappen",
@@ -1879,6 +1879,8 @@
      "date": "2026-11-30T12:46:58+00:00",
      "author": "",
      "id": "8b8dda5135",
+     "titleKo": "Toto Wolff는 Kimi Antonelli에게 Max Verstappen과 함께 Nordschleife 경주에 대한 승인을 제공합니다.",
+     "descKo": "Kimi Antonelli는 거의 두 번 물어볼 필요가 없었습니다. 새로 선정된 2026년 포뮬러 1 세계 챔피언이 공개된 지 3일 후 그는 이미 경기장에서 Max Verstappen과 자동차 공유에 대해 논의했다고 밝혔습니다.",
      "lead": [
       "Kimi Antonelli barely had to ask twice. Three days after the newly crowned 2026 Formula 1 world champion revealed he had already discussed sharing a car with Max Verstappen at the Nürburgring Nordschleife, Mercedes team principal Toto Wolff cleared the biggest hurdle on Sunday night in Qatar.",
       "Asked post-race whether it was still too soon to let his 20-year-old star tackle the famed \"Green Hell\" alongside Verstappen next year, Wolff did not hesitate.",
@@ -1888,9 +1890,7 @@
       "Kimi Antonelli는 거의 두 번 물어볼 필요가 없었습니다. 새로 선정된 2026년 포뮬러 1 세계 챔피언이 이미 뉘르부르크링 노르드슐라이페에서 막스 베르스타펜과 차량 공유에 대해 논의했다고 밝힌 지 3일 후, 메르세데스 팀 수석 토토 울프는 일요일 밤 카타르에서 가장 큰 장애물을 통과했습니다.",
       "경주 후 그의 20세 스타가 내년에 베르스타펜과 함께 유명한 \"녹색 지옥\"에 도전하게 하는 것이 아직 너무 이르지 않느냐는 질문에 울프는 주저하지 않았습니다.",
       "\"글쎄요, 그들은 Nordschleife에 대해 저를 설득할 필요가 없습니다\"라고 Wolff는 말했습니다. \"그것은 세계 최고의 트랙이고 나는 그것을 매우 좋아합니다. 따라서 Kimi가 Nordschleife에서 Max와 경주하고 싶다면 그는 그렇게 할 수 있습니다. 나는 밤새 관심을 가지고 지켜볼 것이므로 예, 왜 안 되겠습니까?\""
-     ],
-     "titleKo": "Toto Wolff는 Kimi Antonelli에게 Max Verstappen과 함께 Nordschleife 경주에 대한 승인을 제공합니다.",
-     "descKo": "Kimi Antonelli는 거의 두 번 물어볼 필요가 없었습니다. 새로 선정된 2026년 포뮬러 1 세계 챔피언이 공개된 지 3일 후 그는 이미 경기장에서 Max Verstappen과 자동차 공유에 대해 논의했다고 밝혔습니다."
+     ]
     },
     {
      "title": "Lewis Hamilton claims Ferrari is up to 40 bhp down as Frederic Vasseur reveals 2027 rethink",
@@ -1900,6 +1900,8 @@
      "date": "2026-11-30T12:13:03+00:00",
      "author": "",
      "id": "6ed80378fc",
+     "titleKo": "루이스 해밀턴은 Frederic Vasseur가 2027년 재고를 공개하면서 페라리의 출력이 최대 40마력 감소했다고 주장합니다.",
+     "descKo": "Ferrari는 카타르 컨스트럭터 챔피언십에서 2위를 차지했지만, Las Vegas와 Lusail에서 열린 Formula 1 주말 대회에서는 아직 해야 할 일이 많이 남아 있음을 보여주었습니다.",
      "lead": [
       "Ferrari secured second place in the constructors' championship in Qatar, although the Formula 1 weekends in Las Vegas and Lusail demonstrated that there is still plenty of work to be done if the Scuderia wants to aim one place higher next year.",
       "During qualifying in Vegas, Ferrari was particularly short of top speed, although that was somewhat masked in Saturday's race by the slipstream racing.",
@@ -1909,9 +1911,7 @@
       "Ferrari는 카타르 컨스트럭터 챔피언십에서 2위를 차지했지만, Las Vegas와 Lusail에서 열린 Formula 1 주말에는 Scuderia가 내년에 한 단계 더 높은 곳을 목표로 하고 싶다면 아직 해야 할 일이 많이 남아 있음을 보여주었습니다.",
       "라스베가스 예선에서 페라리는 특히 최고 속도가 부족했지만 토요일 경주에서는 슬립스트림 경주로 인해 다소 가려졌습니다.",
       "루사일 인터내셔널 서킷(Lusail International Circuit)은 전력 민감도가 약간 낮았지만 연속적인 고속 코너와 부드러운 활주로 역시 SF-26에 완벽하게 적합하지 않았습니다. 팀장 Frederic Vasseur에 따르면 Ferrari는 순수 레이스 속도 측면에서 Mercedes보다 랩당 약 8/10이었습니다."
-     ],
-     "titleKo": "루이스 해밀턴은 Frederic Vasseur가 2027년 재고를 공개하면서 페라리의 출력이 최대 40마력 감소했다고 주장합니다.",
-     "descKo": "Ferrari는 카타르 컨스트럭터 챔피언십에서 2위를 차지했지만, Las Vegas와 Lusail에서 열린 Formula 1 주말 대회에서는 아직 해야 할 일이 많이 남아 있음을 보여주었습니다."
+     ]
     },
     {
      "title": "Fred Vasseur hits back at Ferrari team orders questions: “Nothing happened today”",
@@ -1921,6 +1921,8 @@
      "date": "2026-11-30T11:35:03+00:00",
      "author": "",
      "id": "7071813341",
+     "titleKo": "Fred Vasseur는 페라리 팀의 질문에 \"오늘은 아무 일도 일어나지 않았습니다\"라고 반격했습니다.",
+     "descKo": "Fred Vasseur는 일요일 밤에 또 다른 페라리 드라마 심문을 받기 위해 인내심이 전혀 없었습니다. Lewis Hamilton과 Charles Leclerc가 Losail 결승선을 6위로 통과한 후에도…",
      "lead": [
       "Fred Vasseur had zero patience for another round of Ferrari drama interrogation on Sunday night. Even after Lewis Hamilton and Charles Leclerc crossed the Losail finish line sixth and seventh 0.483 seconds apart under late hold-position instructions to clinch second place in the 2026 constructors’ championship, reporters immediately pressed the Ferrari boss on whether his drivers had finally absorbed their post-Las Vegas warning.",
       "\"You are speaking like the teacher at school,\" Vasseur shot back. \"I defended them because I was quite tough with the two. On the other hand, if we are P2 in the championship today, it's also because we have two guys scoring the same amount of points compared to McLaren and Red Bull, [where] the window is much more narrow on our side, and it's probably why we finished P2 at the end.\"",
@@ -1930,9 +1932,7 @@
       "Fred Vasseur는 일요일 밤에 또 다른 페라리 드라마 심문을 받기 위해 인내심이 전혀 없었습니다. 루이스 해밀턴과 찰스 르클레르가 2026년 컨스트럭터 챔피언십에서 2위를 차지하기 위해 늦은 홀드 포지션 지시에 따라 0.483초 간격으로 6위와 7위의 로사일 결승선을 통과한 후에도 기자들은 즉시 페라리 상사에게 그의 드라이버가 라스베거스 이후의 경고를 마침내 받아들였는지에 대해 압박했습니다.",
       "\"당신은 학교 선생님처럼 말하고 있어요.\" Vasseur가 쏘아붙였습니다. \"두 사람이 꽤 강했기 때문에 그들을 방어했습니다. 반면에 오늘 챔피언십에서 우리가 2위라면 McLaren과 Red Bull에 비해 같은 점수를 획득한 두 선수가 있기 때문이기도 합니다. [어디] 우리 쪽의 창은 훨씬 더 좁고, 그것이 아마도 우리가 마지막에 2위를 마친 이유일 것입니다.\"",
       "조사는 갑자기 나오지 않았습니다. 일주일 전 라스베거스에서 르클레르(Leclerc)는 해밀턴의 뒤쪽에 7번 코너에 태그를 달았고 해밀턴은 오스카 피아스트리(Oscar Piastri)와 줄을 서서 7회 월드 챔피언을 회전시키고 10초의 페널티를 얻었습니다. 목요일 카타르에서 르클레르는 페라리의 비공개 회담에 대한 자세한 내용을 거부하면서 내부 \"해결책\"을 반복적으로 요구했습니다."
-     ],
-     "titleKo": "Fred Vasseur는 페라리 팀의 질문에 \"오늘은 아무 일도 일어나지 않았습니다\"라고 반격했습니다.",
-     "descKo": "Fred Vasseur는 일요일 밤에 또 다른 페라리 드라마 심문을 받기 위해 인내심이 전혀 없었습니다. Lewis Hamilton과 Charles Leclerc가 Losail 결승선을 6위로 통과한 후에도…"
+     ]
     },
     {
      "title": "Who slept best last night: Toto Wolff",
@@ -1942,6 +1942,8 @@
      "date": "2026-11-30T11:04:12+00:00",
      "author": "",
      "id": "59d0c031f1",
+     "titleKo": "어젯밤에 가장 잘 잤던 사람 : 토토 울프",
+     "descKo": "정말 좋은 제안이네요! Kimi Antonelli는 카타르 그랑프리에 참가하기 위해 14바퀴를 돌면서 Mercedes 피트월에 무선으로 “마지막에 그를 데려가기를 원하시면 알려주세요.”라고 말했습니다. …",
      "lead": [
       "“Let me know if you want me to let him by at the end,” Kimi Antonelli radioed the Mercedes pitwall with 14 laps to go in the Qatar Grand Prix. It took the commentators aback - and probably most viewers around the world as well. Of course, he'd long since achieved everything he wanted from this season, and had been rather spoilt by fortune, too - be it his victory in Madrid or his team-mate's recurring problems. But it was a race win he was…",
       "There's a cynical way to look at it, too. With all the talk about Antonelli being Mercedes' and Toto Wolff's personal favourite, why not reinforce the notion that you're also a team player? That potential victory wouldn't even have kept Russell in the fight for second place in the championship, which had been declared a priority for the Silver Arrows after all their major objectives had been achieved before the final triple-header even began.",
@@ -1951,9 +1953,7 @@
       "Kimi Antonelli는 카타르 그랑프리에 참가하기 위해 14바퀴를 돌면서 Mercedes 피트월에 무선으로 “마지막에 그를 데려가기를 원하시면 알려주세요.”라고 말했습니다. 이는 해설자들을 당황하게 만들었고 아마도 전 세계 대부분의 시청자들도 마찬가지였을 것입니다. 물론, 그는 이번 시즌에 자신이 원했던 모든 것을 이미 달성한 지 오래되었고, 마드리드에서의 승리나 팀 동료의 반복되는 문제 등 행운에 의해서도 망쳐 놓았습니다. 하지만 그는 경주에서 승리했습니다…",
       "냉소적으로 보는 시각도 있습니다. Antonelli가 Mercedes와 Toto Wolff가 개인적으로 가장 좋아하는 선수라는 이야기가 있는데, 당신도 팀 플레이어라는 개념을 강화해 보는 것은 어떨까요? 그 잠재적인 승리는 최종 트리플헤더가 시작되기도 전에 모든 주요 목표가 달성된 후 Silver Arrows의 우선순위로 선언된 챔피언십에서 러셀이 2위를 차지하기 위한 싸움을 계속하도록 놔두지 않았을 것입니다.",
       "어쩌면 Kimi는 포지션을 바꿀 필요가 없다는 것을 알고 팀과 함께 몇 가지 브라우니 포인트를 획득하기로 결정했을 수도 있습니다."
-     ],
-     "titleKo": "어젯밤에 가장 잘 잤던 사람 : 토토 울프",
-     "descKo": "정말 좋은 제안이네요! Kimi Antonelli는 카타르 그랑프리에 참가하기 위해 14바퀴를 돌면서 Mercedes 피트월에 무선으로 “마지막에 그를 데려가기를 원하시면 알려주세요.”라고 말했습니다. …"
+     ]
     },
     {
      "title": "Lance Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
@@ -1963,6 +1963,8 @@
      "date": "2026-11-30T10:36:37+00:00",
      "author": "",
      "id": "8de75acf71",
+     "titleKo": "랜스 스트롤(Lance Stroll)은 카타르에서 허리 통증을 겪은 후 F1의 아부다비 GP 출전을 의심합니다.",
+     "descKo": "Aston Martin Formula 1 드라이버 Lance Stroll은 허리 통증으로 인해 카타르 그랑프리에서 은퇴한 후 이번 주말 아부다비 시즌 피날레에 출전할 체력이 의심스럽습니다. 28세의…",
      "lead": [
       "Aston Martin Formula 1 driver Lance Stroll is a fitness doubt for this weekend’s Abu Dhabi season finale after retiring from the Qatar Grand Prix due to back pain.",
       "The 28-year-old completed just 25 of the scheduled 57 laps at Lusail International Circuit on Sunday with the same pain that is understood to have bothered him since Friday.",
@@ -1972,9 +1974,7 @@
       "Aston Martin Formula 1 드라이버 Lance Stroll은 허리 통증으로 인해 카타르 그랑프리에서 은퇴한 후 이번 주말 아부다비 시즌 피날레에 출전할 체력이 의심스럽습니다.",
       "28세의 이 선수는 금요일부터 그를 괴롭힌 것으로 알려진 동일한 고통을 안고 일요일 루사일 인터내셔널 서킷에서 예정된 57바퀴 중 25바퀴만 완주했습니다.",
       "따라서 다음 레이스까지 빠른 전환을 보이는 Stroll의 대기 게임이며, 이는 캐나다인이 0점 순위에서 22위이기 때문에 부진한 2026년 시즌을 단축하게 될 것입니다."
-     ],
-     "titleKo": "랜스 스트롤(Lance Stroll)은 카타르에서 허리 통증을 겪은 후 F1의 아부다비 GP 출전을 의심합니다.",
-     "descKo": "Aston Martin Formula 1 드라이버 Lance Stroll은 허리 통증으로 인해 카타르 그랑프리에서 은퇴한 후 이번 주말 아부다비 시즌 피날레에 출전할 체력이 의심스럽습니다. 28세의…"
+     ]
     }
    ]
   },
@@ -1983,6 +1983,27 @@
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
     {
+     "title": "Everything we learned from F1's 2026 Qatar Grand Prix",
+     "desc": "Even this deep into the 2026 F1 season, the Qatar GP kept some unresolved storylines alive - and exposed what some teams desperately need to fix",
+     "link": "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-everything-we-learned/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/M659778.jpg",
+     "date": "2026-11-30T17:27:28+00:00",
+     "author": "Ben Anderson",
+     "id": "3adc7ad1cd",
+     "lead": [
+      "The Qatar Grand Prix was no classic but it did serve to keep some of this year's unresolved storylines alive - and exposed issues that some Formula 1 teams desperately need to fix for 2027.",
+      "So, even this deep into the 2026 Formula 1 season, there was plenty to take away from the Lusail weekend. Here's what caught our eyes:",
+      "It was clear after Las Vegas that Ferrari would need to do something (other than simply talking things over!) in the wake of its drivers clashing for the second time in three races."
+     ],
+     "leadKo": [
+      "카타르 그랑프리는 고전적이지는 않았지만 올해 해결되지 않은 스토리라인 중 일부를 생생하게 유지하는 데 도움이 되었으며 일부 Formula 1 팀이 2027년에 절실히 수정해야 할 문제를 노출했습니다.",
+      "따라서 2026년 포뮬러 1 시즌이 시작된 지금까지도 Lusail 주말에는 즐길 거리가 많이 있었습니다. 우리의 눈길을 사로잡은 것은 다음과 같습니다.",
+      "라스베거스 이후 페라리는 세 번의 경주에서 두 번째로 드라이버 충돌을 겪으면서 뭔가 조치를 취해야 한다는 것이 분명해졌습니다."
+     ],
+     "titleKo": "F1의 2026 카타르 그랑프리에서 배운 모든 것",
+     "descKo": "2026년 F1 시즌이 이렇게 깊어졌음에도 불구하고 카타르 GP는 해결되지 않은 일부 스토리라인을 생생하게 유지했으며 일부 팀이 절실히 수정해야 할 사항을 노출했습니다."
+    },
+    {
      "title": "Antonelli giving away a win would've been a 2026 low",
      "desc": "Generous though it may have been, had Kimi Antonelli moved over for George Russell in F1's Qatar GP it would've been a big blemish on his title-winning season",
      "link": "https://www.the-race.com/formula-1/antonelli-giving-f1-win-to-russell-would-have-been-2026-low/",
@@ -1990,6 +2011,8 @@
      "date": "2026-11-30T14:03:56+00:00",
      "author": "Matt Beer",
      "id": "a07cf27e8f",
+     "titleKo": "Antonelli의 승리는 2026년 최저치였을 것입니다",
+     "descKo": "관대했을지 모르지만 F1의 카타르 GP에서 키미 안토넬리(Kimi Antonelli)가 조지 러셀(George Russell) 대신에 자리를 옮겼다면 그의 타이틀 우승 시즌에 큰 흠집이 되었을 것입니다.",
      "lead": [
       "There's no part of me that thinks Kimi Antonelli was trying some sort of innocently patronising psychological warfare ploy on Mercedes team-mate George Russell by offering to hand him Qatar Grand Prix victory to help his pursuit of second in the 2026 Formula 1 drivers' championship.",
       "But if it had been Antonelli's intention to get under Russell's skin, a gesture of 'here, have this grand prix victory I don't even need because I've already had so many this year and I sealed the title a month ago', with all its implications of 'you only win when your teenage second-year F1 driver team-mate who you expected to beat to the title this year hands it to you' probably would've done the trick.",
@@ -1999,9 +2022,7 @@
       "키미 안토넬리가 메르세데스 팀 동료인 조지 러셀에게 2026년 포뮬러 1 드라이버 챔피언십에서 2위를 차지할 수 있도록 카타르 그랑프리 우승을 안겨주겠다고 제안함으로써 그를 순진하게 애용하는 심리전 계략을 시도했다고 생각하는 사람은 전혀 없습니다.",
       "그러나 러셀의 속으로 들어가려는 것이 안토넬리의 의도였다면, '올해 이미 너무 많은 우승을 거두었고 한 달 전에 타이틀을 확정했기 때문에 필요조차 없는 이 그랑프리 우승을 차지하세요'라는 몸짓과 '올해 타이틀을 차지할 것으로 예상했던 10대 2년차 F1 드라이버 팀 동료가 우승을 차지할 때만 승리할 수 있다'는 의미를 담은 몸짓이 아마도 그 트릭을 수행했을 것입니다.",
       "F1 역사상 그런 식으로 생각했던 다양한 드라이버들이 있었습니다. 나는 Antonelli가 그들 중 하나라고 믿지 않습니다."
-     ],
-     "titleKo": "Antonelli의 승리는 2026년 최저치였을 것입니다",
-     "descKo": "관대했을지 모르지만 F1의 카타르 GP에서 키미 안토넬리(Kimi Antonelli)가 조지 러셀(George Russell) 대신에 자리를 옮겼다면 그의 타이틀 우승 시즌에 큰 흠집이 되었을 것입니다."
+     ]
     },
     {
      "title": "Ben Anderson's F1 2026 Qatar Grand Prix driver rankings",
@@ -2011,6 +2032,8 @@
      "date": "2026-11-30T12:14:16+00:00",
      "author": "Ben Anderson",
      "id": "c2e4f48567",
+     "titleKo": "벤 앤더슨의 F1 2026 카타르 그랑프리 드라이버 순위",
+     "descKo": "Edd Straw는 이번 주에 F1 티어 목록을 Ben Anderson에게 넘겼습니다. 그가 카타르 GP에서 드라이버 순위를 매긴 방법은 다음과 같습니다.",
      "lead": [
       "Edd Straw has handed the reins over to Ben Anderson for this week's Qatar Grand Prix driver Formula 1 driver rankings, as Ben attempts to put together a tier list for the first time.",
       "Even though it's a different name shaping the order this week, you can ask your questions about our rankings as usual by commenting on this post in The Race Members' Club - and have a crack at compiling your own Qatar GP tier list with our handy visual tool!",
@@ -2020,9 +2043,7 @@
       "Edd Straw는 이번 주 카타르 그랑프리 드라이버 Formula 1 드라이버 순위를 위해 Ben Anderson에게 고삐를 넘겼고, Ben은 처음으로 계층 목록을 작성하려고 시도했습니다.",
       "이번 주 순서를 결정하는 이름은 다르지만 The Race Members' Club의 이 게시물에 댓글을 달아 평소와 같이 순위에 대해 질문할 수 있습니다. 편리한 시각적 도구를 사용하여 자신만의 카타르 GP 티어 목록을 컴파일해 보세요!",
       "상대적인 자동차 성능과 출발 위치에 크게 좌우되는 그랑프리에서 추월하기 어려웠고 전략이 Pirelli의 의무적인 주행 시간에 의해 상당 부분 좌우되는 곳에서 Bearman은 제가 주말 내내 테이블 위에 기본적으로 아무것도 남지 않았다고 느꼈던 유일한 드라이버였습니다."
-     ],
-     "titleKo": "벤 앤더슨의 F1 2026 카타르 그랑프리 드라이버 순위",
-     "descKo": "Edd Straw는 이번 주에 F1 티어 목록을 Ben Anderson에게 넘겼습니다. 그가 카타르 GP에서 드라이버 순위를 매긴 방법은 다음과 같습니다."
+     ]
     },
     {
      "title": "Why Mercedes is on the attack against Cadillac",
@@ -2032,6 +2053,8 @@
      "date": "2026-11-30T10:56:05+00:00",
      "author": "Jon Noble",
      "id": "a83ceec198",
+     "titleKo": "메르세데스가 캐딜락을 공격하는 이유",
+     "descKo": "토토 울프(Toto Wolff)는 캐딜락의 대주주가 오래된 행보가 되살아나면서 '모든 것이 쇼이고 실체가 없다'고 비난했습니다.",
      "lead": [
       "Mercedes boss Toto Wolff has spoken out against a potential sale of the Cadillac Formula 1 team's majority shareholding to what he called \"all show, no substance\" private equity groups.",
       "He argued this will bring no benefit to F1, reviving the arguments about the team's place on the grid that were overcome by its transformation from Andretti to Cadillac before it was given an entry.",
@@ -2041,9 +2064,28 @@
       "메르세데스의 토토 울프(Toto Wolff) 사장은 캐딜락 포뮬러 1(Cadillac Formula 1) 팀의 대주주를 \"모든 쇼, 실체는 없는\" 사모펀드 그룹에 매각할 가능성에 반대한다고 밝혔습니다.",
       "그는 이것이 F1에 아무런 이익도 가져오지 않을 것이라고 주장하면서 참가가 주어지기 전에 Andretti에서 Cadillac으로의 전환으로 인해 극복된 그리드에서 팀의 위치에 대한 논쟁을 되살렸습니다.",
       "Cadillac 팀 주변에는 대주주이자 TWG Global의 CEO이자 공동 회장인 Mark Walter가 약 30억 달러의 가치 평가를 위해 팀에 대한 자신의 지분을 양도하는 것에 대해 이해 당사자들과 이야기하고 있다는 추측이 돌았습니다."
+     ]
+    },
+    {
+     "title": "Podcast: Would Antonelli really have gifted Russell victory?",
+     "desc": "The Race F1 Podcast asks whether world champion Kimi Antonelli would actually have handed Qatar GP victory over to Mercedes team-mate George Russell",
+     "link": "https://www.the-race.com/formula-1/qatar-gp-f1-podcast-would-antonelli-really-gift-russell-victory/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458336_HiRes.jpg",
+     "date": "2026-11-30T09:10:00+00:00",
+     "author": "The Race Team",
+     "id": "4bdd34c7b6",
+     "lead": [
+      "Formula 1 world champion Kimi Antonelli got back to winning ways in the Qatar Grand Prix - although only after Mercedes team-mate George Russell picked up debris while on course for victory.",
+      "But is there any doubt Russell would have won? How substantial was Russell's damage? And would Antonelli really have handed over the victory if Russell was closer at the end?",
+      "This episode of The Race F1 Podcast tackles those questions, discusses the latest Ferrari team orders controversy, and covers all of the race's other big stories."
      ],
-     "titleKo": "메르세데스가 캐딜락을 공격하는 이유",
-     "descKo": "토토 울프(Toto Wolff)는 캐딜락의 대주주가 오래된 행보가 되살아나면서 '모든 것이 쇼이고 실체가 없다'고 비난했습니다."
+     "leadKo": [
+      "포뮬러 1 세계 챔피언 키미 안토넬리(Kimi Antonelli)가 카타르 그랑프리에서 다시 승리를 거두었습니다. 하지만 메르세데스 팀 동료인 조지 러셀(George Russell)이 승리를 향한 과정에서 잔해를 줍은 후에야 가능했습니다.",
+      "하지만 러셀이 이겼을 것이라는 데 의심의 여지가 있습니까? 러셀의 피해는 얼마나 컸습니까? 그리고 러셀이 마지막에 더 가까웠더라면 안토넬리가 정말로 승리를 넘겨줬을까요?",
+      "The Race F1 팟캐스트의 이번 에피소드에서는 이러한 질문을 다루고, 최신 Ferrari 팀 주문 논란에 대해 논의하고, 경주의 다른 모든 중요한 이야기를 다룹니다."
+     ],
+     "titleKo": "팟캐스트: Antonelli가 정말 러셀에게 승리를 안겨줬을까요?",
+     "descKo": "Race F1 팟캐스트는 세계 챔피언 Kimi Antonelli가 실제로 카타르 GP 승리를 Mercedes 팀 동료 George Russell에게 넘겼을지 묻습니다."
     },
     {
      "title": "Leclerc hints Hamilton broke secretive new Ferrari racing rules",
@@ -2053,6 +2095,8 @@
      "date": "2026-11-30T07:07:09+00:00",
      "author": "Josh Suttill",
      "id": "a19a3d22a3",
+     "titleKo": "Leclerc는 해밀턴이 비밀스러운 새로운 페라리 레이싱 규칙을 어겼다고 암시했습니다.",
+     "descKo": "Charles Leclerc는 팀 동료인 루이스 해밀턴이 카타르에서 경주 전 합의를 따르지 않았다고 느꼈다고 암시하는 것처럼 보였습니다.",
      "lead": [
       "Charles Leclerc appeared to hint that he felt his Ferrari Formula 1 team-mate Lewis Hamilton didn't follow a pre-race agreement in the Qatar Grand Prix.",
       "Leclerc and Hamilton started seventh and ninth but went wheel-to-wheel out of Turn 1 on the first lap after Leclerc ran wide and was baulked by the McLaren of Lando Norris.",
@@ -2062,9 +2106,7 @@
       "Charles Leclerc는 그의 Ferrari Formula 1 팀 동료인 Lewis Hamilton이 카타르 그랑프리에서 레이스 전 합의를 따르지 않았다고 느꼈다고 암시하는 것처럼 보였습니다.",
       "Leclerc와 Hamilton은 7위와 9위로 출발했지만 Leclerc가 넓게 달렸고 Lando Norris의 McLaren에 의해 막힌 후 첫 번째 랩에서 Turn 1에서 휠 투 휠로 나갔습니다.",
       "해밀턴은 2번 코너 바깥쪽에서 Leclerc를 추월하고 7위를 차지했습니다. 두 드라이버가 새로운 계약에 따른 첫 번째 레이스로 보이는 레이스에 안착했기 때문입니다."
-     ],
-     "titleKo": "Leclerc는 해밀턴이 비밀스러운 새로운 페라리 레이싱 규칙을 어겼다고 암시했습니다.",
-     "descKo": "Charles Leclerc는 팀 동료인 루이스 해밀턴이 카타르에서 경주 전 합의를 따르지 않았다고 느꼈다고 암시하는 것처럼 보였습니다."
+     ]
     },
     {
      "title": "What Qatar damage cost Russell and Verstappen",
@@ -2127,48 +2169,6 @@
       "Mercedes에게는 쉬운 승리였을지 모르지만, 카타르의 드라이버들에게는 그것조차 쉽지 않았습니다.",
       "그리고 우리 전문가들이 이번 그랑프리의 이벤트를 조사하는 동안 선별해야 할 다른 승자와 패자가 많이 있었습니다...",
       "페라리는 컨스트럭터 챔피언십에서 2위를 차지한 후 카타르에서의 결과에 크게 신경 쓰지 않을 것입니다. 이는 궁극적으로 꽤 부진한 경주였던 것의 희망이었습니다."
-     ]
-    },
-    {
-     "title": "Antonelli dominates Qatar GP after unusual Russell damage",
-     "desc": "F1 world champion Kimi Antonelli took what became an easy Qatar Grand Prix victory after Mercedes team-mate George Russell picked up damage",
-     "link": "https://www.the-race.com/formula-1/antonelli-dominates-qatar-gp-after-unusual-russell-damage/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458279_HiRes.jpg",
-     "date": "2026-11-29T17:37:17+00:00",
-     "author": "Matt Beer",
-     "id": "e1956888f0",
-     "titleKo": "Antonelli는 비정상적인 Russell 손상으로 카타르 GP를 장악했습니다.",
-     "descKo": "F1 세계 챔피언 키미 안토넬리(Kimi Antonelli)는 메르세데스 팀 동료인 조지 러셀(George Russell)이 부상을 입은 후 쉽게 카타르 그랑프리 우승을 차지했습니다.",
-     "lead": [
-      "Formula 1 world champion Kimi Antonelli took what became an easy Qatar Grand Prix victory after Mercedes team-mate George Russell picked up damage.",
-      "Russell was racing with debris stuck under his car from lap two onwards.",
-      "This was initially thought to be polystyrene displaced by Arvid Lindblad smashing through a corner marker as he went wide in a first-lap battle with Racing Bulls team-mate Liam Lawson."
-     ],
-     "leadKo": [
-      "포뮬러 1 세계 챔피언 키미 안토넬리(Kimi Antonelli)는 메르세데스 팀 동료인 조지 러셀(George Russell)이 부상을 입은 후 쉽게 카타르 그랑프리 우승을 차지했습니다.",
-      "Russell은 랩 2부터 차 밑에 잔해물이 박혀 있는 상태로 경주를 하고 있었습니다.",
-      "이것은 처음에는 Arvid Lindblad가 Racing Bulls 팀 동료인 Liam Lawson과의 첫 번째 랩 전투에서 코너 마커를 뚫고 지나가면서 폴리스티렌이 대체된 것으로 생각되었습니다."
-     ]
-    },
-    {
-     "title": "F1 2026 Qatar Grand Prix race result",
-     "desc": "Results from the Formula 1 Qatar Grand Prix",
-     "link": "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-race-result-with-post-race-penalties/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458248_HiRes.jpg",
-     "date": "2026-11-29T17:31:25+00:00",
-     "author": "The Race Team",
-     "id": "bcedb71038",
-     "titleKo": "F1 2026 카타르 그랑프리 레이스 결과",
-     "descKo": "포뮬러 1 카타르 그랑프리 결과",
-     "lead": [
-      "Kimi Antonelli snatched Qatar Grand Prix victory as team-mate George Russell lost the lead due to damage repairs in his pitstop.",
-      "Oscar Piastri held on for a second successive podium, while Ferrari suffered issues in the pits and with communication, again.",
-      "1 Kimi Antonelli (Mercedes) 57 laps 2 George Russell (Mercedes) +31.476s 3 Oscar Piastri (McLaren) +33.017s 4 Max Verstappen (Red Bull) +34.254s 5 Lando Norris (McLaren) +39.131s 6 Lewis Hamilton (Ferrari) +57.518s 7 Charles Leclerc (Ferrari) +58.001s 8 Isack Hadjar (Red Bull) +59.323s 9 Liam Lawson (Racing Bulls) +1 lap 10 Gabriel Bortoleto (Audi) +1 lap 11 Ollie Bearman (Haas) +1 lap 12 Nico Hulkenberg (Audi) +1 lap 13 Franco Colapinto…"
-     ],
-     "leadKo": [
-      "키미 안토넬리(Kimi Antonelli)는 팀 동료인 조지 러셀(George Russell)이 피트스톱의 손상 수리로 선두를 잃으면서 카타르 그랑프리 우승을 차지했습니다.",
-      "오스카 피아스트리(Oscar Piastri)는 두 번째 연속 시상대를 유지했고, 페라리는 구덩이에서 문제와 의사소통 문제를 다시 겪었습니다.",
-      "1 키미 안토넬리(메르세데스) 57랩 2 조지 러셀(메르세데스) +31.476초 3 오스카 피아스트리(맥라렌) +33.017초 4 맥스 베르스타펜(레드불) +34.254초 5 란도 노리스(맥라렌) +39.131초 6 루이스 해밀턴(페라리) +57.518초 7 찰스 Leclerc(Ferrari) +58.001s 8 Isack Hadjar(Red Bull) +59.323s 9 Liam Lawson(Racing Bulls) +1 랩 10 Gabriel Bortoleto(Audi) +1 랩 11 Ollie Bearman(Haas) +1 랩 12 Nico Hulkenberg(Audi) +1 랩 13 Franco Colapinto…"
      ]
     }
    ]
@@ -2373,6 +2373,42 @@
    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB_qr75-ydFVKSF9Dmo6izg",
    "items": [
     {
+     "title": "Toto's Traumatic Mercedes Battle Flashbacks 🤣",
+     "desc": "George & Kimi got a bit too close for comfort in the early stages of the Qatar Grand Prix.",
+     "link": "https://www.youtube.com/watch?v=n2jr1dSycpU",
+     "image": "https://i.ytimg.com/vi/n2jr1dSycpU/hqdefault.jpg",
+     "date": "2026-11-30T19:30:09+00:00",
+     "author": "FORMULA 1",
+     "videoId": "n2jr1dSycpU",
+     "id": "30a4554a49",
+     "titleKo": "토토의 충격적인 메르세데스 배틀 회상 🤣",
+     "descKo": ""
+    },
+    {
+     "title": "Kimi capitalises on George’s bad luck | Qatar GP Review | F1 Nation Podcast",
+     "desc": "AWS - Global AI Partner of Formula 1 - sponsors this episode of F1 Nation.",
+     "link": "https://www.youtube.com/watch?v=7alUVxCQDW4",
+     "image": "https://i.ytimg.com/vi/7alUVxCQDW4/hqdefault.jpg",
+     "date": "2026-11-30T19:00:23+00:00",
+     "author": "FORMULA 1",
+     "videoId": "7alUVxCQDW4",
+     "id": "d8c633a720",
+     "titleKo": "Kimi는 George의 불운을 이용합니다 | 카타르 GP 검토 | F1 Nation 팟캐스트",
+     "descKo": ""
+    },
+    {
+     "title": "Radio Rewind | 2026 Qatar Grand Prix | Lenovo",
+     "desc": "Team orders, debris chaos and more feature in the penultimate Radio Rewind of 2026, as we get an insight into the minds of F1 drivers and engineers during a high-stakes Grand Prix.",
+     "link": "https://www.youtube.com/watch?v=0gcB2u-12hU",
+     "image": "https://i.ytimg.com/vi/0gcB2u-12hU/hqdefault.jpg",
+     "date": "2026-11-30T18:00:40+00:00",
+     "author": "FORMULA 1",
+     "videoId": "0gcB2u-12hU",
+     "id": "5c91b848af",
+     "titleKo": "라디오 되감기 | 2026 카타르 그랑프리 | 레노버",
+     "descKo": ""
+    },
+    {
      "title": "Drivers React After The Race | 2026 Qatar Grand Prix",
      "desc": "Race winner Kimi Antonelli, along with George Russell, Oscar Piastri and the rest of the grid react to all the action in Qatar.",
      "link": "https://www.youtube.com/watch?v=DKdixNrWU4Q",
@@ -2442,42 +2478,6 @@
      "videoId": "jVMtFjrA3mc",
      "id": "4331c95705",
      "titleKo": "F2 기능 레이스 하이라이트 | 2026 카타르 그랑프리",
-     "descKo": ""
-    },
-    {
-     "title": "LIVE: Qatar Grand Prix Build-Up & Drivers' Presentation",
-     "desc": "Join us in Lusail as we build up to the Qatar Grand Prix! 🇶🇦",
-     "link": "https://www.youtube.com/watch?v=of-KqpIWtDQ",
-     "image": "https://i.ytimg.com/vi/of-KqpIWtDQ/hqdefault.jpg",
-     "date": "2026-11-29T14:21:31+00:00",
-     "author": "FORMULA 1",
-     "videoId": "of-KqpIWtDQ",
-     "id": "b97372ff81",
-     "titleKo": "라이브: 카타르 그랑프리 빌드업 및 드라이버 퍼레이드",
-     "descKo": ""
-    },
-    {
-     "title": "Classic Carlando Chaos During Quali In Qatar 😂",
-     "desc": "Lando Norris winds back the clock with a prank on his old friend Carlos Sainz.",
-     "link": "https://www.youtube.com/watch?v=tzVIRFIAfhQ",
-     "image": "https://i.ytimg.com/vi/tzVIRFIAfhQ/hqdefault.jpg",
-     "date": "2026-11-28T22:30:06+00:00",
-     "author": "FORMULA 1",
-     "videoId": "tzVIRFIAfhQ",
-     "id": "5cb24a4d34",
-     "titleKo": "카타르 퀄리파잉 세션 중 발생한 클래식한 카를란도 혼란 😂",
-     "descKo": ""
-    },
-    {
-     "title": "George Russell's Pole Lap | 2026 Qatar Grand Prix | Pirelli",
-     "desc": "Ride onboard with George Russell as he puts it on pole for the penultimate Grand Prix of 2026.",
-     "link": "https://www.youtube.com/watch?v=OQDj5JHk_lQ",
-     "image": "https://i.ytimg.com/vi/OQDj5JHk_lQ/hqdefault.jpg",
-     "date": "2026-11-28T22:00:20+00:00",
-     "author": "FORMULA 1",
-     "videoId": "OQDj5JHk_lQ",
-     "id": "2fbe6aefdc",
-     "titleKo": "조지 러셀의 폴 랩 | 2026 카타르 그랑프리 | 피렐리",
      "descKo": ""
     }
    ]
