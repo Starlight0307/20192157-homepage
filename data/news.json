@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-03T05:12:02+00:00",
- "failed": [],
+ "updated": "2026-12-04T06:02:25+00:00",
+ "failed": [
+  "column"
+ ],
  "tabs": {
   "report": {
    "source": "Wikipedia",
@@ -18,10 +20,10 @@
      "historyUrl": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix?action=history",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Yas_Marina_Circuit.png/1280px-Yas_Marina_Circuit.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageFile": "Yas_Marina_Circuit.png",
-     "date": "2026-12-02T21:58:49Z",
+     "date": "2026-12-03T17:38:11Z",
      "raceDate": "2026-12-06",
      "author": "위키백과 편집자들",
-     "revid": 1389289996,
+     "revid": 1389430144,
      "license": "CC BY-SA 4.0",
      "body": [
       {
@@ -77,16 +79,20 @@
        "level": 3,
        "p": [
         "The drivers and teams are set to be the same as published in the season entry list with the exception of Rafael Câmara, who will replace Esteban Ocon at Haas. Ocon was removed from the team following a disagreement at the Mexico City Grand Prix.",
-        "During the first practice session, two teams will field alternate drivers who have not raced in more than two Grands Prix, as required by the Formula One regulations:",
+        "During the first practice session, three teams will field alternate drivers who have not raced in more than two Grands Prix, as required by the Formula One regulations:",
         "Frederik Vesti for Mercedes in place of George Russell.",
-        "Ayumu Iwasa for Red Bull in place of Isack Hadjar."
+        "Ayumu Iwasa for Red Bull in place of Isack Hadjar.",
+        "Jak Crawford for Aston Martin in place of Fernando Alonso.",
+        "Aston Martin's reserve driver Stoffel Vandoorne will drive in the same session in place of Lance Stroll to allow him to recover from the back injury in the preceding Qatar Grand Prix."
        ],
        "hKo": "출전 명단",
        "pKo": [
         "드라이버와 팀은 Haas에서 Esteban Ocon을 대체할 Rafael Câmara를 제외하고 시즌 참가 목록에 게시된 것과 동일하게 설정됩니다. 오콘은 멕시코 시티 그랑프리에서 의견 불일치로 인해 팀에서 제외되었습니다.",
-        "첫 번째 연습 세션 동안 두 팀은 Formula One 규정에 따라 두 번 이상 그랑프리에 참가하지 않은 대체 드라이버를 배치하게 됩니다.",
+        "첫 번째 연습 세션 동안 세 팀은 Formula One 규정에 따라 두 번 이상 그랑프리에 참가하지 않은 대체 드라이버를 배치하게 됩니다.",
         "조지 러셀 대신 메르세데스의 프레데릭 베스티.",
-        "Isack Hadjar 대신 레드불의 이와사 아유무(Ayumu Iwasa)가 등장했습니다."
+        "Isack Hadjar 대신 레드불의 이와사 아유무(Ayumu Iwasa)가 등장했습니다.",
+        "페르난도 알론소 대신 아스톤 마틴의 자크 크로포드.",
+        "Aston Martin의 예비 드라이버 Stoffel Vandoorne은 이전 카타르 그랑프리에서 허리 부상을 회복할 수 있도록 Lance Stroll을 대신하여 동일한 세션에서 운전할 예정입니다."
        ]
       },
       {
@@ -366,17 +372,17 @@
      "id": "afab34b3db",
      "wikiTitle": "2026 Las Vegas Grand Prix",
      "title": "2026 Las Vegas Grand Prix",
-     "titleKo": "2026년 라스베이거스 그랑프리",
+     "titleKo": "2026 라스베거스 그랑프리",
      "desc": "The 2026 Las Vegas Grand Prix (officially known as the Formula 1 Heineken Las Vegas Grand Prix 2026) was a Formula One motor race that was held on November 21, 2026, at the Las…",
      "descKo": "2026년 라스베이거스 그랑프리(공식 명칭: 포뮬러 1 하이네켄 라스베이거스 그랑프리 2026)는 2026년 11월 21일 네바다주 라스베이거스 스트립 서킷에서 열린 포뮬러 원 자동차 경주였습니다. 2026년 포뮬러 원 월드 챔피언십의 21번째 라운드였습니다.",
      "link": "https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix",
      "historyUrl": "https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix?action=history",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/2023_Las_Vegas_street_circuit.svg/1280px-2023_Las_Vegas_street_circuit.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageFile": "2023_Las_Vegas_street_circuit.svg",
-     "date": "2026-11-25T16:28:29Z",
+     "date": "2026-12-03T21:00:10Z",
      "raceDate": "2026-11-22",
      "author": "위키백과 편집자들",
-     "revid": 1387819777,
+     "revid": 1389457675,
      "license": "CC BY-SA 4.0",
      "body": [
       {
@@ -1794,193 +1800,193 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
-     "title": "Dale Earnhardt Jr. compares Verstappen at Rolex 24 to Dale Sr. running it: \"Maybe even bigger than that\"",
-     "desc": "Max Verstappen will make his Rolex 24 at Daytona debut in January, driving a Mercedes-AMG GT3 entry alongside co-drivers Jules Gounon and Daniel Juncadella, competing in the GTD…",
-     "link": "https://www.motorsport.com/imsa/news/dale-earnhardt-jr-compares-verstappen-at-rolex-24-to-dale-sr-running-it-maybe-even-bigger-than-that/10879956/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/27NobPR0/s6/gettyimages-78605405.jpg",
-     "date": "2026-12-02T18:25:16+00:00",
+     "title": "\"I hate batteries\" – Why Lando Norris doesn't even need the simulator to know F1 2027 will be better",
+     "desc": "Following what the FIA called 'refinements' for the Miami Grand Prix, racing has become slightly more natural, but Formula 1 drivers are still eagerly awaiting the further changes…",
+     "link": "https://www.motorsport.com/f1/news/i-hate-batteries-why-lando-norris-doesnt-even-need-the-simulator-to-know-f1-2027-will-be-better/10880210/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/25dL1Wn0/s6/lando-norris-mclaren.jpg",
+     "date": "2026-12-03T16:27:18+00:00",
      "author": "",
-     "id": "72f08a5926",
+     "id": "e927949fec",
      "lead": [
-      "Max Verstappen will make his Rolex 24 at Daytona debut in January , driving a Mercedes-AMG GT3 entry alongside co-drivers Jules Gounon and Daniel Juncadella, competing in the GTD Pro class.",
-      "It's set to be a huge moment for the world of sports car racing as the four-time Formula 1 World Champion takes on the biggest endurance race in North America.",
-      "Dale Earnhardt Jr. , a NASCAR Hall of Famer and two-time Daytona 500 winner, compared it to when his legendary father Dale Earnhardt Sr. competed in the event in 2001."
+      "Following what the FIA called 'refinements' for the Miami Grand Prix, racing has become slightly more natural, but Formula 1 drivers are still eagerly awaiting the further changes for 2027.",
+      "F1 is moving towards a 60/40 split between the internal combustion engine and electrical power in two steps, with the first step being taken next year. This will be achieved by increasing the fuel flow by 5% on the one hand and reducing the MGU-K power output (without overtake mode) from 350kW to 300kW on the other. In addition, maximum harvesting will be increased from 350kW to 375kW.",
+      "This will result in a 58/42 split next season and, although it is not yet a structural solution, should make the feeling behind the wheel slightly more natural."
      ],
      "leadKo": [
-      "막스 페르스타펜(Max Verstappen)은 1월 데이토나에서 롤렉스 24를 선보일 예정이며, 공동 드라이버인 줄스 구농(Jules Gounon), 다니엘 준카델라(Daniel Juncadella)와 함께 Mercedes-AMG GT3 출품작을 몰고 GTD Pro 클래스에 참가할 예정입니다.",
-      "4차례 포뮬러 1 월드 챔피언을 차지한 그가 북미 최대의 내구 레이스에 도전하게 되면서 스포츠카 경주 세계에 있어서 아주 중요한 순간이 될 것입니다.",
-      "NASCAR 명예의 전당이자 Daytona 500 2회 우승자인 Dale Earnhardt Jr.는 이를 그의 전설적인 아버지 Dale Earnhardt Sr.가 2001년 대회에 참가했을 때와 비교했습니다."
+      "FIA가 마이애미 그랑프리를 위한 '개선'이라고 부른 것에 따라 경주는 약간 더 자연스러워졌지만 Formula 1 드라이버들은 여전히 ​​2027년의 추가 변화를 간절히 기다리고 있습니다.",
+      "F1은 내연기관과 전력을 두 단계로 나누어 60/40 분할을 향해 나아가고 있으며, 첫 번째 단계는 내년에 시작됩니다. 이는 한편으로는 연료 흐름을 5% 증가시키고 다른 한편으로는 MGU-K 출력(추월 모드 제외)을 350kW에서 300kW로 줄임으로써 달성됩니다. 또한 최대 수확량이 350kW에서 375kW로 증가됩니다.",
+      "이는 다음 시즌에 58/42 분할로 이어질 것이며 아직 구조적인 해결책은 아니지만 운전석 느낌을 약간 더 자연스럽게 만들 것입니다."
      ],
-     "titleKo": "Dale Earnhardt Jr.는 Rolex 24의 Verstappen을 이를 운영하는 Dale Sr.와 비교합니다. \"어쩌면 그것보다 더 클 수도 있습니다.\"",
-     "descKo": "막스 페르스타펜(Max Verstappen)은 1월 데이토나에서 롤렉스 24를 데뷔하며 공동 드라이버인 줄스 구농(Jules Gounon), 다니엘 준카델라(Daniel Juncadella)와 함께 Mercedes-AMG GT3 출품작을 몰고 GTD에 출전할 예정입니다."
+     "titleKo": "\"나는 배터리가 싫다\" – Lando Norris가 F1 2027이 더 좋아질 것이라는 것을 알기 위해 시뮬레이터조차 필요하지 않은 이유",
+     "descKo": "FIA가 마이애미 그랑프리를 위한 '개량'이라고 부른 것에 따라 경주는 약간 더 자연스러워졌지만 Formula 1 드라이버들은 여전히 ​​추가 변화를 간절히 기다리고 있습니다."
     },
     {
-     "title": "Red Bull to use Abu Dhabi GP as key indicator for F1 2027 development",
-     "desc": "Red Bull boss Laurent Mekies reckons the Abu Dhabi Grand Prix will give his squad an “important” indicator for where to take car development in the 2027 Formula 1 campaign. The…",
-     "link": "https://www.motorsport.com/f1/news/red-bull-to-use-abu-dhabi-gp-as-important-indicator-for-f1-2027-development/10879875/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/2wlKaOpY/s6/max-verstappen-red-bull-racing.jpg",
-     "date": "2026-12-02T16:57:30+00:00",
+     "title": "Charles Leclerc keeps his Ferrari discussions \"inside\" after Lewis Hamilton reveals intra-team plan",
+     "desc": "Ferrari Formula 1 driver Charles Leclerc says he is \"happy\" for his own requests to Ferrari to stay private, after his team-mate Lewis Hamilton revealed he had handed the…",
+     "link": "https://www.motorsport.com/f1/news/charles-leclerc-keeps-his-ferrari-discussions-inside-after-lewis-hamilton-reveals-intra-team-plan/10880189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2Qedx9O2/s6/charles-leclerc-ferrari-lewis-a10880189-b704-2.jpg",
+     "date": "2026-12-03T15:16:41+00:00",
      "author": "",
-     "id": "4b4db1b6dc",
+     "id": "fba98fc09b",
      "lead": [
-      "Red Bull boss Laurent Mekies reckons the Abu Dhabi Grand Prix will give his squad an “important” indicator for where to take car development in the 2027 Formula 1 campaign.",
-      "The 2026 season finishes this weekend and it’s been rather positive for Red Bull, which is on course to finish third after recovering from a slow start with its Baku upgrade in September.",
-      "Red Bull has won four grands prix since then, with three additional podiums, and is therefore looking to carry such momentum into next year - making Yas Marina actually rather crucial."
+      "Ferrari Formula 1 driver Charles Leclerc says he is \"happy\" for his own requests to Ferrari to stay private, after his team-mate Lewis Hamilton revealed he had handed the Maranello outfit a plan on how to handle intra-team battles.",
+      "The seven-time champion said in Thursday's FIA press conference ahead of the Abu Dhabi Grand Prix that he \"presented a plan\" to Ferrari after the Italian Grand Prix, following on-track clashes between the team-mates.",
+      "Asked later on Thursday whether he had ever done anything similar, Leclerc made clear he would not be discussing it in public."
      ],
      "leadKo": [
-      "레드불(Red Bull)의 로랑 메키스(Laurent Mekies) 감독은 아부다비 그랑프리가 그의 팀에게 2027년 포뮬러 1 캠페인에서 자동차 개발을 어디로 가져갈지에 대한 \"중요한\" 지표를 제공할 것이라고 생각합니다.",
-      "2026년 시즌은 이번 주말에 끝나며 9월 바쿠 업그레이드로 느린 출발에서 회복한 후 3위를 차지할 예정인 Red Bull에게는 다소 긍정적인 일입니다.",
-      "Red Bull은 그 이후로 4개의 그랑프리를 수상했으며 3개의 추가 포디움을 획득했으며 따라서 이러한 추진력을 내년까지 이어갈 것으로 기대하고 있습니다. Yas Marina는 실제로 매우 중요합니다."
+      "페라리 포뮬러 1 드라이버 찰스 르클레르(Charles Leclerc)는 그의 팀 동료인 루이스 해밀턴(Lewis Hamilton)이 페라리에게 팀 내 전투를 처리하는 방법에 대한 계획을 건네주었다고 밝힌 후 페라리에게 비공개로 유지해 달라고 요청한 것에 대해 \"기쁘다\"고 말했습니다.",
+      "7회 챔피언인 그는 아부다비 그랑프리를 앞두고 목요일 FIA 기자회견에서 팀 동료들 간의 트랙 충돌 이후 이탈리아 그랑프리가 끝난 후 페라리에게 \"계획을 제시했다\"고 말했습니다.",
+      "목요일에 비슷한 일을 한 적이 있는지 묻는 질문에 르클레르는 공개적으로 논의하지 않을 것임을 분명히 했습니다."
      ],
-     "titleKo": "Red Bull, Abu Dhabi GP를 F1 2027 개발의 핵심 지표로 사용",
-     "descKo": "레드불(Red Bull)의 로랑 메키스(Laurent Mekies) 감독은 아부다비 그랑프리가 그의 팀에게 2027년 포뮬러 1 캠페인에서 자동차 개발을 어디로 가져갈지에 대한 \"중요한\" 지표를 제공할 것이라고 생각합니다. 그만큼…"
+     "titleKo": "Charles Leclerc는 루이스 해밀턴이 팀 내 계획을 밝힌 후에도 페라리 논의를 \"내부\"로 유지합니다.",
+     "descKo": "페라리 포뮬러 1(Ferrari Formula 1) 드라이버 찰스 르클레르(Charles Leclerc)는 자신의 팀 동료인 루이스 해밀턴(Lewis Hamilton)이 페라리에게 비공개로 유지해 달라고 요청한 것에 대해 \"기쁘다\"고 말했습니다."
     },
     {
-     "title": "Five things to look out for at F1's Abu Dhabi GP",
-     "desc": "One of the longest seasons in Formula 1 history is finally drawing to a close this weekend with the Abu Dhabi Grand Prix acting as round 23 for 2026. That makes it the…",
-     "link": "https://www.motorsport.com/f1/news/five-things-to-look-out-for-at-f1s-abu-dhabi-gp/10879931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/2Qe8m832/s6/f1-cars-lined-up-at-the-start-.jpg",
-     "date": "2026-12-02T16:05:06+00:00",
+     "title": "George Russell 'bottom of the cycle' after incredibly bruising F1 2026",
+     "desc": "George Russell has opened up about his incredibly disappointing 2026 Formula 1 campaign that left him ‘bottom of the cycle’ after losing the title to team-mate Kimi Antonelli. The…",
+     "link": "https://www.motorsport.com/f1/news/george-russell-bottom-of-the-cycle-after-incredibly-bruising-f1-2026/10880183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/68VwpXx2/s6/george-russell-mercedes.jpg",
+     "date": "2026-12-03T15:07:28+00:00",
      "author": "",
-     "id": "3188ead81b",
+     "id": "f2251b9678",
      "lead": [
-      "One of the longest seasons in Formula 1 history is finally drawing to a close this weekend with the Abu Dhabi Grand Prix acting as round 23 for 2026.",
-      "That makes it the second-longest campaign after 2024 and 2025 (both 24 grands prix) with Yas Marina Circuit hosting every season finale since its introduction in 2009.",
-      "But unlike last year when Max Verstappen , Oscar Piastri and eventual champion Lando Norris headed to Abu Dhabi with a shot of glory, both world titles are already wrapped up for 2026."
+      "George Russell has opened up about his incredibly disappointing 2026 Formula 1 campaign that left him ‘bottom of the cycle’ after losing the title to team-mate Kimi Antonelli.",
+      "The Briton headed into this year as the championship favourite given his Mercedes team was expected to master the new regulations, but Antonelli was the one to instead profit from such.",
+      "He became F1’s youngest world champion at the age of 20 by clinching the title in Mexico with four grands prix remaining, leaving Russell particularly bruised and as low as ever."
      ],
      "leadKo": [
-      "Formula 1 역사상 가장 긴 시즌 중 하나가 2026년 아부다비 그랑프리가 23라운드로 진행되면서 이번 주말에 마침내 막을 내렸습니다.",
-      "이는 2009년 도입 이후 매 시즌 피날레를 개최하는 야스 마리나 서킷(Yas Marina Circuit)을 포함해 2024년과 2025년(둘 다 24개 그랑프리)에 이어 두 번째로 긴 캠페인이 됩니다.",
-      "그러나 지난해 막스 베르스타펜(Max Verstappen), 오스카 피아스트리(Oscar Piastri), 최종 챔피언 란도 노리스(Lando Norris)가 영광의 기회를 안고 아부다비로 향했던 것과는 달리, 두 세계 타이틀 모두 이미 2026년으로 마무리되었습니다."
+      "조지 러셀(George Russell)은 팀 동료 키미 안토넬리(Kimi Antonelli)에게 타이틀을 빼앗긴 후 자신을 '주기의 바닥'으로 남겨둔 믿을 수 없을 만큼 실망스러운 2026년 포뮬러 1 캠페인에 대해 공개했습니다.",
+      "그의 메르세데스 팀이 새로운 규정을 숙달할 것으로 예상되었기 때문에 챔피언십 우승 후보로 올해를 맞이한 영국인은 대신 그로부터 이익을 얻은 사람은 Antonelli였습니다.",
+      "그는 20세의 나이로 멕시코에서 4개의 그랑프리가 남은 상황에서 타이틀을 차지함으로써 F1의 최연소 세계 챔피언이 되었으며, 러셀은 그 어느 때보다 멍들고 낮은 상태에 있었습니다."
      ],
-     "titleKo": "F1 아부다비 GP에서 주의해야 할 5가지",
-     "descKo": "Formula 1 역사상 가장 긴 시즌 중 하나가 2026년 23라운드로 진행되는 아부다비 그랑프리와 함께 이번 주말에 마침내 막을 내렸습니다."
+     "titleKo": "조지 러셀, F1 2026에서 엄청난 부상을 입은 후 '주기의 바닥'",
+     "descKo": "조지 러셀(George Russell)은 팀 동료 키미 안토넬리(Kimi Antonelli)에게 타이틀을 빼앗긴 후 자신을 '주기의 바닥'으로 남겨둔 믿을 수 없을 만큼 실망스러운 2026년 포뮬러 1 캠페인에 대해 공개했습니다. 그만큼…"
     },
     {
-     "title": "Official: Max Verstappen to race in Daytona 24 Hours with surprise Mercedes team",
-     "desc": "It had been on the cards for some time, but is now official: Max Verstappen will compete in the Daytona 24 Hours on the weekend of 28-31 January 2027. The four-time Formula 1…",
-     "link": "https://www.motorsport.com/imsa/news/max-verstappen-confirms-daytona-24-hours-entry-with-surprise-mercedes-team/10879908/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/YBVjgvWY/s6/max-verstappen-verstappen-raci.jpg",
-     "date": "2026-12-02T15:04:51+00:00",
+     "title": "George Russell responds to FIA president's controversial Qatar GP comment",
+     "desc": "George Russell has said Formula 1 drivers must be \"wary\" that they are always being filmed and recorded, as he declined to discuss the viral exchange between him, McLaren's Lando…",
+     "link": "https://www.motorsport.com/f1/news/george-russell-responds-to-controversial-fia-president-f1-qatar-gp-comment/10880169/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/YMXbr7G2/s6/george-russell-mercedes-a10880169-b705-2.jpg",
+     "date": "2026-12-03T14:30:56+00:00",
      "author": "",
-     "id": "863153593c",
+     "id": "78b3239404",
      "lead": [
-      "It had been on the cards for some time, but is now official: Max Verstappen will compete in the Daytona 24 Hours on the weekend of 28-31 January 2027.",
-      "The four-time Formula 1 world champion had already hinted at this in the Las Vegas paddock when Motorsport.com asked him about a visit to Daytona ahead of that grand prix.",
-      "Verstappen indicated that he was exploring the possibility of adding the iconic Rolex 24 to his programme as early as next year, and the details have now become clear."
+      "George Russell has said Formula 1 drivers must be \"wary\" that they are always being filmed and recorded, as he declined to discuss the viral exchange between him, McLaren's Lando Norris and FIA president Mohammed Ben Sulayem in Qatar.",
+      "After Russell took pole position at the Losail International Circuit on Saturday, Ben Sulayem was filmed asking the pair: \"Which is more dangerous, being here or in Mexico, or Brazil?\"",
+      "Neither driver answered, but the footage went viral on social media and the FIA president came under fire for the moment."
      ],
      "leadKo": [
-      "한동안 예정되어 있었지만 이제 공식화되었습니다. Max Verstappen은 2027년 1월 28~31일 주말에 Daytona 24 Hours에 참가할 예정입니다.",
-      "4차례 포뮬러 1 세계 챔피언을 차지한 그는 Motorsport.com이 그랑프리를 앞두고 데이토나 방문에 관해 그에게 물었을 때 이미 라스베거스 방목장에서 이 사실을 암시했습니다.",
-      "베르스타펜은 이르면 내년 초 자신의 프로그램에 상징적인 롤렉스 24를 추가할 가능성을 모색 중이며 이제 세부 사항이 명확해졌다고 밝혔습니다."
+      "조지 러셀(George Russell)은 포뮬러 1 드라이버들이 항상 촬영되고 녹화된다는 사실을 \"조심해야 한다\"고 말했습니다. 그는 자신과 맥라렌의 란도 노리스(Lando Norris), FIA 회장 모하메드 벤 술라이엠(Mohammed Ben Sulayem)이 카타르에서 주고받은 바이러스에 대한 논의를 거부했습니다.",
+      "Russell이 토요일 Losail International Circuit에서 폴 포지션을 취한 후 Ben Sulayem은 두 사람에게 \"여기에 있는 것과 멕시코에 있는 것, 아니면 브라질에 있는 것 중 어느 것이 더 위험한가요?\"라고 묻는 장면이 촬영되었습니다.",
+      "두 운전자 모두 응답하지 않았지만 해당 영상은 소셜 미디어에서 입소문이 났고 FIA 회장은 잠시 비난을 받았습니다."
      ],
-     "titleKo": "공식: Max Verstappen, 깜짝 Mercedes 팀과 함께 Daytona 24 Hours 경주에 참가",
-     "descKo": "한동안 계획에 있었지만 이제 공식화되었습니다. Max Verstappen은 2027년 1월 28~31일 주말에 Daytona 24 Hours에 참가할 예정입니다. 4회 Formula 1…"
+     "titleKo": "조지 러셀(George Russell)은 논란의 여지가 있는 FIA 회장의 카타르 GP 논평에 답변합니다.",
+     "descKo": "조지 러셀(George Russell)은 포뮬러 1 드라이버들이 항상 촬영되고 녹화되고 있다는 점을 \"조심해야\" 한다고 말했습니다. 그는 자신과 맥라렌의 랜도(Lando) 사이의 입소문 교환에 대해 논의하는 것을 거부했습니다."
     },
     {
-     "title": "Will Kimi Antonelli and Max Verstappen form an F1 dream team on the Nordschleife? \"Why not\"",
-     "desc": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours. Antonelli revealed he and…",
-     "link": "https://www.motorsport.com/f1/news/will-kimi-antonelli-and-max-verstappen-form-an-f1-dream-team-on-the-nordschleife-why-not/10879798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/0qgKk9yY/s6/andrea-kimi-antonelli-mercedes.jpg",
-     "date": "2026-12-02T12:57:23+00:00",
+     "title": "Kimi Antonelli eyes 2028 Nürburgring outing with Max Verstappen after Toto Wolff's green light",
+     "desc": "Following the example of Max Verstappen, who will add the Daytona 24 Hours to his programme in January after competing in the Nürburgring 24 Hours earlier this year, several…",
+     "link": "https://www.motorsport.com/f1/news/kimi-antonelli-eyes-2028-nurburgring-outing-with-max-verstappen-after-toto-wolffs-green-light/10880149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/0qgKknyY/s6/andrea-kimi-antonelli-mercedes.jpg",
+     "date": "2026-12-03T14:07:30+00:00",
      "author": "",
-     "id": "607a4171e3",
+     "id": "3c4124272e",
      "lead": [
-      "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours.",
-      "Antonelli revealed he and Verstappen, with whom he entertains cordial relations, had been discussing plans to contest the endurance classic together, with Verstappen making his debut in the 2026 edition aboard a Mercedes GT3 car.",
-      "Antonelli also has some sportscar experience with the German brand, taking a pole-to-flag win as a 16-year-old on a guest appearance in 2023 Italian GT."
+      "Following the example of Max Verstappen , who will add the Daytona 24 Hours to his programme in January after competing in the Nürburgring 24 Hours earlier this year, several Formula 1 drivers have expressed their ambition to broaden their horizons by competing in endurance racing as well.",
+      "One of them is F1's newly crowned world champion Kimi Antonelli. The young Italian would love to line up alongside Verstappen in the Green Hell – the Nordschleife – although Mercedes team principal Toto Wolff was not immediately the biggest fan of that idea. Antonelli said he needed to convince the \"big boss\", but he has now succeeded.",
+      "When the subject came up after the Qatar Grand Prix, the Austrian gave Antonelli his blessing."
      ],
      "leadKo": [
-      "메르세데스 포뮬러 1 팀의 토토 울프(Toto Wolff) 감독은 내년 뉘르부르크링 24시에서 막스 베르스타펜(Max Verstappen)과 팀을 이루는 키미 안토넬리(Kimi Antonelli)를 축복했습니다.",
-      "Antonelli는 자신과 우호적인 관계를 유지하고 있는 Verstappen이 Mercedes GT3 자동차를 타고 2026년 에디션에 데뷔하는 등 지구력 클래식 대회에 함께 참가할 계획을 논의하고 있었다고 밝혔습니다.",
-      "Antonelli는 또한 독일 브랜드에서 스포츠카 경험을 갖고 있으며, 2023년 이탈리아 GT에 게스트로 출연하여 16세의 나이로 극적 우승을 차지했습니다."
+      "올해 초 뉘르부르크링 24시간 경주에 참가한 후 1월 자신의 프로그램에 데이토나 24시간을 추가할 막스 베르스타펜(Max Verstappen)의 예를 따라, 몇몇 포뮬러 1 드라이버들은 지구력 경주에서도 경쟁하여 시야를 넓히겠다는 야심을 표명했습니다.",
+      "그 중 한 명은 F1의 새로운 세계 챔피언으로 등극한 키미 안토넬리(Kimi Antonelli)입니다. 이 젊은 이탈리아인은 녹색 지옥(Nordschleife)에서 베르스타펜과 함께 라인업하는 것을 좋아합니다. 하지만 메르세데스 팀의 토토 볼프(Toto Wolff)는 즉시 그 아이디어의 가장 큰 팬은 아니었습니다. Antonelli는 \"큰 상사\"를 설득해야 했지만 이제 성공했다고 말했습니다.",
+      "카타르 그랑프리 이후 이 주제가 나왔을 때, 오스트리아인은 안토넬리에게 축복을 주었습니다."
      ],
-     "titleKo": "Kimi Antonelli와 Max Verstappen이 Nordschleife에서 F1 드림팀을 구성하게 될까요? \"왜 안 돼\"",
-     "descKo": "메르세데스 포뮬러 1 팀의 토토 울프(Toto Wolff) 감독은 내년 뉘르부르크링 24시에서 막스 베르스타펜(Max Verstappen)과 팀을 이루는 키미 안토넬리(Kimi Antonelli)를 축복했습니다. Antonelli는 자신을 공개했으며…"
+     "titleKo": "Kimi Antonelli는 Toto Wolff의 승인 이후 Max Verstappen과 함께 2028년 뉘르부르크링 원정을 주목합니다.",
+     "descKo": "올해 초 뉘르부르크링 24시간 경주에 참가한 후 1월 자신의 프로그램에 데이토나 24시간을 추가할 Max Verstappen의 예를 따르면, 여러…"
     },
     {
-     "title": "The one thing Max Verstappen and Red Bull want to understand about Mercedes' dominance",
-     "desc": "After four victories in the past six rounds, the Red Bull Formula 1 team had something of a reality check at the Qatar Grand Prix. Max Verstappen acknowledged as much during his…",
-     "link": "https://www.motorsport.com/f1/news/the-one-thing-max-verstappen-and-red-bull-want-to-understand-about-mercedes-dominance/10879817/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6b8ZeJL2/s6/andrea-kimi-antonelli-mercedes.jpg",
-     "date": "2026-12-02T10:49:59+00:00",
+     "title": "Max Verstappen names the main challenge of racing in the Daytona 24 Hours",
+     "desc": "Max Verstappen has opened up on some of the challenges he expects to face in his Daytona 24 Hours debut in January, although feels the main one will be simply getting used to…",
+     "link": "https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
+     "date": "2026-12-03T13:27:11+00:00",
      "author": "",
-     "id": "88545201d0",
+     "id": "2bc0c2b671",
      "lead": [
-      "After four victories in the past six rounds, the Red Bull Formula 1 team had something of a reality check at the Qatar Grand Prix.",
-      "Max Verstappen acknowledged as much during his Dutch media session in the paddock, but said that in a sense it was actually a good thing for Red Bull.",
-      "According to him, it could be positive heading into 2027 because everyone within the team now realises that Red Bull is not quite there yet, at least not on a circuit dominated by high-speed corners."
+      "Max Verstappen has opened up on some of the challenges he expects to face in his Daytona 24 Hours debut in January, although feels the main one will be simply getting used to having a spotter perform callouts over the radio.",
+      "Under the Verstappen Racing banner and in conjunction with Lone Star Racing, Verstappen will drive a Mercedes-AMG GT3 in the GTD category of the Daytona enduro, alongside frequent collaborators Jules Gounon and Dani Juncadella.",
+      "This will be Verstappen's second foray into real-world endurance racing after his appearance at the Nurburgring 24 Hours this year, although the dynamic will be different as he will be sharing the track with the faster GTP and LMP2 cars."
      ],
      "leadKo": [
-      "지난 6라운드에서 4번의 승리를 거둔 Red Bull Formula 1 팀은 카타르 그랑프리에서 현실 점검을 받았습니다.",
-      "Max Verstappen은 목장에서 열린 네덜란드 미디어 세션에서 많은 것을 인정했지만 어떤 의미에서는 실제로 Red Bull에게는 좋은 일이라고 말했습니다.",
-      "그에 따르면 2027년으로 향하는 것은 긍정적일 수 있습니다. 이제 팀 내 모든 사람들이 Red Bull이 아직 거기에 도달하지 못했다는 사실, 적어도 고속 코너가 지배하는 서킷에는 없다는 사실을 깨닫고 있기 때문입니다."
+      "Max Verstappen은 1월 Daytona 24 Hours 데뷔에서 직면할 것으로 예상되는 몇 가지 과제에 대해 밝혔습니다. 하지만 가장 중요한 과제는 단순히 라디오를 통해 스포터가 콜아웃을 수행하는 데 익숙해지는 것이라고 생각합니다.",
+      "Verstappen Racing 배너 아래 Lone Star Racing과 함께 Verstappen은 자주 협력하는 Jules Gounon 및 Dani Juncadella와 함께 Daytona 엔듀로의 GTD 카테고리에서 Mercedes-AMG GT3를 운전할 예정입니다.",
+      "Verstappen은 올해 Nurburgring 24 Hours에 출전한 후 실제 지구력 경주에 두 번째로 도전하게 됩니다. 비록 그가 더 빠른 GTP 및 LMP2 차량과 트랙을 공유하게 되므로 역동성은 다를 것입니다."
      ],
-     "titleKo": "Max Verstappen과 Red Bull이 Mercedes의 지배력에 대해 알고 싶어하는 한 가지",
-     "descKo": "지난 6라운드에서 4번의 승리를 거둔 Red Bull Formula 1 팀은 카타르 그랑프리에서 현실 점검을 받았습니다. Max Verstappen은 그의 기간 동안 많은 것을 인정했습니다."
+     "titleKo": "Max Verstappen이 Daytona 24 Hours 경주의 주요 과제를 꼽았습니다.",
+     "descKo": "Max Verstappen은 1월 Daytona 24 Hours 데뷔에서 직면할 것으로 예상되는 몇 가지 과제에 대해 밝혔습니다. 하지만 가장 중요한 과제는 단순히 익숙해지는 것입니다."
     },
     {
-     "title": "Nico Rosberg reveals how Toto Wolff, Niki Lauda reacted to his shock F1 exit",
-     "desc": "It has been a decade since Nico Rosberg retired from Formula 1 five days after clinching the world title, and the 2016 champion says he regrets nothing. Rosberg had to dig deeper…",
-     "link": "https://www.motorsport.com/f1/news/nico-rosberg-reveals-how-toto-wolff-niki-lauda-reacted-to-his-shock-f1-exit/10879571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/2wlKJOKY/s6/nico-rosberg-mercedes.jpg",
-     "date": "2026-12-02T08:05:41+00:00",
+     "title": "Nico Rosberg: Ferrari needs Mercedes-style driver rules after \"entertaining\" intra-team battles",
+     "desc": "2016 Formula 1 champion Nico Rosberg knows better than anyone how fast two elite team-mates can turn an F1 garage into a pressure cooker, which is why he cannot stop laughing at…",
+     "link": "https://www.motorsport.com/f1/news/rosberg-tells-fred-vasseur-to-copy-mercedes-code-of-conduct-after-labeling-ferraris-driver-war-very/10879854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2jEAwab0/s6/charles-leclerc-ferrari-lewis-a10879854-b704-2.jpg",
+     "date": "2026-12-03T13:24:29+00:00",
      "author": "",
-     "id": "c29fe8da08",
+     "id": "d43016ac1e",
      "lead": [
-      "It has been a decade since Nico Rosberg retired from Formula 1 five days after clinching the world title, and the 2016 champion says he regrets nothing.",
-      "Rosberg had to dig deeper than ever in every area to surpass Mercedes team-mate Lewis Hamilton that year, outscoring him by five points after a fascinating season finale in Abu Dhabi.",
-      "Having achieved his lifelong dream, the 31-year-old decided to pull the plug instead of defending his crown in 2017."
+      "2016 Formula 1 champion Nico Rosberg knows better than anyone how fast two elite team-mates can turn an F1 garage into a pressure cooker, which is why he cannot stop laughing at Ferrari in 2026.",
+      "Speaking on a bonus Sky Sports F1 Show podcast, the former Mercedes driver took aim at Maranello’s handling of Lewis Hamilton and Charles Leclerc .",
+      "\"First of all, I find it very entertaining, that intra-team battle. I'm absolutely loving it from the outside,\" Rosberg said. \"It's just very, very funny, if I may use the word. I'm the only one maybe who's allowed to say that, but it's very amusing, because I just know how difficult it is and how there's not really a solution.\""
      ],
      "leadKo": [
-      "니코 로즈버그(Nico Rosberg)가 월드 타이틀을 획득한 지 5일 만에 포뮬러 1에서 은퇴한 지 10년이 지났고, 2016년 챔피언은 아무것도 후회하지 않는다고 말했습니다.",
-      "Rosberg는 그해 Mercedes 팀 동료인 Lewis Hamilton을 능가하기 위해 모든 분야에서 그 어느 때보다 더 깊이 파고들어 아부다비에서 열린 매혹적인 시즌 피날레 이후 그를 5점 차로 앞섰습니다.",
-      "평생의 꿈을 이룬 31세의 그는 2017년에 왕관을 지키는 대신 플러그를 뽑기로 결정했습니다."
+      "2016년 포뮬러 1 챔피언 니코 로즈버그(Nico Rosberg)는 두 명의 엘리트 팀원이 얼마나 빨리 F1 차고를 압력솥으로 바꿀 수 있는지 누구보다 잘 알고 있으며, 이것이 바로 그가 2026년 페라리를 보며 웃음을 멈출 수 없는 이유입니다.",
+      "보너스 Sky Sports F1 Show 팟캐스트에서 전직 Mercedes 드라이버는 Maranello의 Lewis Hamilton과 Charles Leclerc 핸들링을 겨냥했습니다.",
+      "Rosberg는 \"우선 팀 내 전투가 매우 재미있다고 생각합니다. 외부적으로도 정말 마음에 듭니다.\"라고 말했습니다. \"내가 그 단어를 사용한다면 정말 우스꽝스럽습니다. 그런 말을 할 수 있는 사람은 아마 나뿐일 것입니다. 그러나 그것은 매우 우스운 일입니다. 왜냐하면 그것이 얼마나 어려운 일이고 실제로 해결책이 없다는 것을 알기 때문입니다.\""
      ],
-     "titleKo": "Nico Rosberg는 Toto Wolff, Niki Lauda가 충격적인 F1 퇴장에 어떻게 반응했는지 공개합니다.",
-     "descKo": "니코 로즈버그(Nico Rosberg)가 월드 타이틀을 획득한 지 5일 만에 포뮬러 1에서 은퇴한 지 10년이 지났고, 2016년 챔피언은 아무것도 후회하지 않는다고 말했습니다. Rosberg는 더 깊이 파고들어야 했습니다…"
+     "titleKo": "니코 로즈버그: 페라리는 팀 내 전투를 \"즐거운\" 후에 메르세데스 스타일의 드라이버 규칙이 필요합니다",
+     "descKo": "2016년 포뮬러 1 챔피언 니코 로즈버그(Nico Rosberg)는 두 명의 엘리트 팀원이 F1 차고를 압력솥으로 얼마나 빨리 바꿀 수 있는지 누구보다 잘 알고 있으며, 이것이 바로 그가 웃음을 멈출 수 없는 이유입니다."
     },
     {
-     "title": "How Kimi Antonelli can match Lewis Hamilton Mercedes F1 record in Abu Dhabi",
-     "desc": "Kimi Antonelli already owns Formula 1’s youngest world championship crown and the constructors’ title trophy alongside Mercedes. On Sunday, 6 December, at Yas Marina Circuit, he…",
-     "link": "https://www.motorsport.com/f1/news/kimi-antonelli-can-match-lewis-hamiltons-mercedes-record-in-abu-dhabi/10879645/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/YBVjgN7Y/s6/andrea-kimi-antonelli-mercedes-a10879645-b705-2.jpg",
-     "date": "2026-12-01T23:34:16+00:00",
+     "title": "Alex Albon hopes for future Daytona 24 Hours entry as he reveals 2024 deal fell through",
+     "desc": "Williams Formula 1 driver Alex Albon has revealed he was close to racing in the Daytona 24 Hours, and says he would still love to try endurance racing. Following the news that…",
+     "link": "https://www.motorsport.com/f1/news/alex-albon-hopes-for-future-daytona-24-hours-entry-as-he-reveals-2024-deal-fell-through/10880135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/YN7vmQ46/s6/alexander-albon-williams-a10880135-b708-2.jpg",
+     "date": "2026-12-03T13:08:41+00:00",
      "author": "",
-     "id": "8e86d6a242",
-     "titleKo": "Kimi Antonelli가 아부다비에서 Lewis Hamilton Mercedes F1 기록을 따라잡을 수 있는 방법",
-     "descKo": "Kimi Antonelli는 이미 Mercedes와 함께 Formula 1의 최연소 세계 챔피언십 왕관과 컨스트럭터 타이틀 트로피를 소유하고 있습니다. 12월 6일 일요일, 야스 마리나 서킷(Yas Marina Circuit)에서 그는…",
+     "id": "fc8f817209",
      "lead": [
-      "Kimi Antonelli already owns Formula 1’s youngest world championship crown and the constructors’ title trophy alongside Mercedes . On Sunday, 6 December, at Yas Marina Circuit, he has one final shot to tie the defining single-season benchmark of the Silver Arrows’ modern dynasty.",
-      "By crushing the 2026 Qatar Grand Prix by 31.476 seconds over damaged team-mate George Russell , the 20-year-old Italian collected his 10th grand prix victory of the year - and the 10th of his career. One more win in the 23-round season finale will put Antonelli on 11 victories, matching Lewis Hamilton ’s all-time single-season record for a Mercedes driver.",
-      "Lewis Hamilton, Ferrari, Andrea Kimi Antonelli, Mercedes"
+      "Williams Formula 1 driver Alex Albon has revealed he was close to racing in the Daytona 24 Hours, and says he would still love to try endurance racing.",
+      "Following the news that four-time F1 champion Max Verstappen will enter the endurance race in January, Albon was asked whether he had any desire to follow in the Dutchman's footsteps during the FIA press conference in Abu Dhabi.",
+      "\"I was really close to doing Daytona in, I think it was 2024, maybe a couple of days away from doing it. And actually, James and the board were super keen on me doing it. So yeah, I would love to,\" Albon said, referring to Williams team principal James Vowles."
      ],
      "leadKo": [
-      "Kimi Antonelli는 이미 Mercedes와 함께 Formula 1의 최연소 세계 챔피언십 왕관과 컨스트럭터 타이틀 트로피를 소유하고 있습니다. 12월 6일 일요일 Yas Marina Circuit에서 그는 Silver Arrows의 현대 왕조의 결정적인 단일 시즌 벤치마크를 동점으로 묶을 마지막 기회를 가졌습니다.",
-      "2026년 카타르 그랑프리에서 손상된 팀 동료 조지 러셀을 31.476초 차로 제압함으로써 20세의 이탈리아인은 올해 10번째 그랑프리 우승이자 통산 10번째 우승을 달성했습니다. 23라운드 시즌 피날레에서 한 번 더 승리하면 안토넬리는 11승을 거두게 되며, 이는 루이스 해밀턴의 메르세데스 드라이버 역대 단일 시즌 기록과 일치합니다.",
-      "루이스 해밀턴, 페라리, 안드레아 키미 안토넬리, 메르세데스"
-     ]
+      "Williams Formula 1 드라이버 Alex Albon은 Daytona 24 Hours 경주에 가까웠으며 여전히 지구력 경주에 도전하고 싶다고 밝혔습니다.",
+      "4차례 F1 챔피언인 Max Verstappen이 1월 내구 레이스에 참가할 것이라는 소식이 있은 후 Albon은 아부다비에서 열린 FIA 기자 회견에서 네덜란드인의 발자취를 따라갈 의향이 있는지 질문을 받았습니다.",
+      "Albon은 Williams 팀장인 James Vowles를 언급하며 \"저는 Daytona를 하려고 정말 가까웠어요. 아마도 2024년이었을 것입니다. 아마도 며칠 남았을 것입니다. 그리고 실제로 James와 이사회는 제가 하는 일에 매우 열중했습니다. 그래서 그렇습니다. 저는 그렇게 하고 싶습니다.\"라고 Albon은 말했습니다."
+     ],
+     "titleKo": "Alex Albon은 2024년 거래가 실패했다고 밝히면서 향후 Daytona 24 Hours 참가를 희망합니다.",
+     "descKo": "Williams Formula 1 드라이버 Alex Albon은 Daytona 24 Hours 경주에 가까웠으며 여전히 지구력 경주에 도전하고 싶다고 밝혔습니다. 그 소식에 이어…"
     },
     {
-     "title": "McLaren apologises to Lando Norris for Qatar start issue: “Should never happen twice”",
-     "desc": "McLaren left the Losail International Circuit celebrating a crucial nine-point swing in the constructors’ championship, yet team principal Andrea Stella made clear Sunday night’s…",
-     "link": "https://www.motorsport.com/f1/news/mclaren-apologises-to-lando-norris-for-qatar-start-issue-should-never-happen-twice/10879394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6VyKNAvY/s6/lando-norris-mclaren-a10879394-b706-2.jpg",
-     "date": "2026-12-01T23:24:11+00:00",
+     "title": "Colton Herta will not be Cadillac reserve driver in F1 2027",
+     "desc": "Cadillac has confirmed that Colton Herta will not be its reserve driver in the 2027 Formula 1 season with his plans still to be decided after turning down the role. The American…",
+     "link": "https://www.motorsport.com/f1/news/colton-herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880116/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2dEowBDY/s6/colton-herta-cadillac-f1-team.jpg",
+     "date": "2026-12-03T12:59:15+00:00",
      "author": "",
-     "id": "18794447ab",
-     "titleKo": "맥라렌, 카타르 출발 문제에 대해 란도 노리스에게 사과: “두 번은 일어나서는 안 될 일”",
-     "descKo": "McLaren은 컨스트럭터 챔피언십에서 중요한 9점 스윙을 축하하며 Losail International Circuit을 떠났지만 팀장인 Andrea Stella는 일요일 밤에 다음과 같이 말했습니다.",
+     "id": "87a9621066",
      "lead": [
-      "McLaren left the Losail International Circuit celebrating a crucial nine-point swing in the constructors’ championship, yet team principal Andrea Stella made clear Sunday night’s haul could - and should - have been bigger.",
-      "Lining up third as the lead challenger behind Mercedes ’ dominant front row, 2025 world champion Lando Norris saw his podium bid unravel the instant the lights went out. A clutch malfunction bogged down his MCL40 off the line, dropping him behind team-mate Oscar Piastri and Red Bull’s Max Verstappen on a circuit where overtaking proved punishingly difficult.",
-      "Stuck without a second set of Hard tyres for the closing stint, Norris settled for fifth (39.131 seconds behind race winner Kimi Antonelli), insisting afterwards that \"all my inputs were good, but something let us down\" and that his pace was \"easily third best\"."
+      "Cadillac has confirmed that Colton Herta will not be its reserve driver in the 2027 Formula 1 season with his plans still to be decided after turning down the role.",
+      "The American became the series newcomer’s reserve driver in 2026 after ending a seven-year stint in IndyCar, as part of his plan to obtain an FIA superlicence to compete in F1.",
+      "Although he earned the superlicence, helped by six FP1 outings, 2026 has still not gone well as Herta also contested F2, but he sat 19th in the standings before skipping the final two rounds."
      ],
      "leadKo": [
-      "McLaren은 컨스트럭터 챔피언십에서 결정적인 9포인트 스윙을 축하하며 Losail International Circuit을 떠났지만, 팀장인 Andrea Stella는 일요일 밤의 성과가 더 클 수 있었고, 그래야 했음을 분명히 했습니다.",
-      "Mercedes의 압도적인 프론트 로우 뒤에서 3위를 차지한 2025년 월드 챔피언 Lando Norris는 조명이 꺼지자마자 시상대 입찰이 무산되는 것을 목격했습니다. 클러치 오작동으로 인해 그의 MCL40이 라인을 벗어나게 되었고 추월이 엄청나게 어려운 서킷에서 팀 동료인 Oscar Piatri와 Red Bull의 Max Verstappen보다 뒤쳐졌습니다.",
-      "마지막 경기를 위한 두 번째 하드 타이어 세트가 없어 노리스는 5위(레이스 우승자 키미 안토넬리(Kimi Antonelli)보다 39.131초 뒤처짐)에 안주했고, 나중에 \"내 입력은 모두 좋았지만 무언가가 우리를 실망시켰다\"고 주장하며 그의 속도는 \"쉽게 3번째로 최고\"라고 주장했습니다."
-     ]
+      "캐딜락은 콜튼 헤르타(Colton Herta)가 2027년 포뮬러 1 시즌의 예비 드라이버가 아닐 것이라고 밝혔으며 그의 계획은 역할을 거절한 후에도 아직 결정되지 않았습니다.",
+      "미국인은 F1에서 경쟁하기 위한 FIA 슈퍼 라이선스를 취득하려는 계획의 일환으로 IndyCar에서 7년간의 활동을 마친 후 2026년 시리즈 신인의 예비 드라이버가 되었습니다.",
+      "6번의 FP1 출전으로 슈퍼 라이센스를 획득했지만 Herta도 F2와 경쟁하면서 2026년은 여전히 ​​잘 진행되지 않았지만 마지막 2라운드를 건너뛰기 전에 순위에서 19위를 차지했습니다."
+     ],
+     "titleKo": "Colton Herta는 F1 2027에서 캐딜락 예비 드라이버가 되지 않습니다.",
+     "descKo": "캐딜락은 콜튼 헤르타(Colton Herta)가 2027년 포뮬러 1 시즌의 예비 드라이버가 아닐 것이라고 밝혔으며 그의 계획은 역할을 거절한 후에도 아직 결정되지 않았습니다. 미국…"
     }
    ]
   },
@@ -1989,13 +1995,141 @@
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
     {
-     "title": "F1's big 2030 engine silly season: What you need to know",
+     "title": "What we learned on Thursday at F1's Abu Dhabi GP",
+     "desc": "F1 2026's final media day of the year taught us plenty",
+     "link": "https://www.the-race.com/formula-1/what-we-learned-on-thursday-at-f1s-abu-dhabi-gp/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1458680_HiRes.jpg",
+     "date": "2026-12-03T15:48:39+00:00",
+     "author": "Josh Suttill",
+     "id": "0b98526b1b",
+     "lead": [
+      "The final Thursday media day of the 2026 Formula 1 season in Abu Dhabi offered some brand-new end-of-season perspective on previous events as well as plenty of hints of what to expect in 2027.",
+      "Mercedes has succeeded in wrapping up both world championships this year, but still has one big task it wants completed this weekend – which is why it's splitting aero packages across its cars.",
+      "Its job is to get a definitive answer on exactly what went wrong with its Malaysia upgrade in not delivering the kind of step forward expected."
+     ],
+     "leadKo": [
+      "아부다비에서 열린 2026년 Formula 1 시즌의 마지막 목요일 미디어 데이에서는 이전 이벤트에 대한 완전히 새로운 시즌 종료 관점과 2027년에 무엇을 기대할 수 있는지에 대한 많은 힌트를 제공했습니다.",
+      "메르세데스는 올해 두 번의 세계 선수권 대회를 성공적으로 마쳤지만 이번 주말에 완료하고 싶은 큰 과제가 하나 남아 있습니다. 이것이 바로 메르세데스가 자동차 전체에 에어로 패키지를 분할하는 이유입니다.",
+      "그 임무는 기대했던 수준의 발전을 제공하지 못한 말레이시아 업그레이드에서 정확히 무엇이 잘못되었는지에 대한 확실한 답변을 얻는 것입니다."
+     ],
+     "titleKo": "목요일 F1 아부다비 GP에서 배운 것",
+     "descKo": "F1 2026의 올해 마지막 미디어 데이는 우리에게 많은 것을 가르쳐주었습니다."
+    },
+    {
+     "title": "Leclerc walks back Hamilton rules criticism - but what's next?",
+     "desc": "Charles Leclerc has walked back his post-Qatar hints that Lewis Hamilton broke Ferrari’s secretive Formula 1 racing rules",
+     "link": "https://www.the-race.com/formula-1/leclerc-rows-back-on-hamilton-racing-rules-breach-claim-but-what-next/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1458209_HiRes.jpg",
+     "date": "2026-12-03T13:51:41+00:00",
+     "author": "Josh Suttill",
+     "id": "e3c10bf8a3",
+     "lead": [
+      "Charles Leclerc has walked back his post-race hints that Lewis Hamilton broke Ferrari’s secretive Formula 1 racing rules in Qatar - but will those kind of driver restrictions return?",
+      "After Leclerc collided with Hamilton in Las Vegas - following previous run-ins in Monza and Mexico - Ferrari debuted secretive racing rules for Qatar, seemingly barring its F1 drivers from racing each other.",
+      "Leclerc’s team radio messages exposed the existence of some kind of new racing guidelines in place at Ferrari, and he hinted immediately after the race in Qatar that Hamilton hadn’t followed them with his opening lap pass on Leclerc, who was baulked by Lando Norris’s McLaren exiting Turn 1."
+     ],
+     "leadKo": [
+      "찰스 르클레르(Charles Leclerc)는 루이스 해밀턴이 카타르에서 페라리의 비밀 포뮬러 1 레이싱 규칙을 위반했다는 레이스 후 힌트를 철회했습니다. 하지만 그러한 종류의 드라이버 제한이 다시 적용됩니까?",
+      "르클레르가 라스베거스에서 해밀턴과 충돌한 후 - 이전에 몬차와 멕시코에서 경쟁한 이후 - 페라리는 카타르의 비밀 레이싱 규칙을 선보였으며 겉으로는 F1 드라이버들이 서로 경주하는 것을 금지했습니다.",
+      "Leclerc의 팀 라디오 메시지는 Ferrari에 일종의 새로운 레이싱 지침이 존재한다는 사실을 폭로했으며, 그는 카타르에서 경주가 끝난 직후 해밀턴이 Leclerc에 대한 오프닝 랩 패스를 따르지 않았으며 Turn 1에서 나가는 Lando Norris의 McLaren에 의해 막혔음을 암시했습니다."
+     ],
+     "titleKo": "Leclerc는 해밀턴이 비판을 지배하지만 다음 단계는 무엇입니까?",
+     "descKo": "찰스 르클레르(Charles Leclerc)는 카타르 대회 이후 루이스 해밀턴이 페라리의 비밀 포뮬러 1 레이싱 규칙을 어겼다는 암시를 남겼습니다."
+    },
+    {
+     "title": "Antonelli's Nurburgring 24 plan explained (and Verstappen's view)",
+     "desc": "Kimi Antonelli says he's going to start testing on the Nurburgring Nordschleife next year ahead of a potential team-up with Max Verstappen in 2028",
+     "link": "https://www.the-race.com/formula-1/what-antonellis-revealed-about-dream-nurburgring-race-with-verstappen/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1458711_HiRes.jpg",
+     "date": "2026-12-03T12:07:26+00:00",
+     "author": "Josh Suttill",
+     "id": "fd5373ed07",
+     "lead": [
+      "Kimi Antonelli says he's going to start testing on the Nurburgring Nordschleife next year ahead of a potential team-up with Max Verstappen in 2028.",
+      "Antonelli has previously stated his ambition to follow in the footsteps of Verstappen in tackling the iconic circuit, after Verstappen made his Nurburgring 24 Hours debut earlier this year.",
+      "But the new F1 world champion offered the first detail of the timeline for such exploits in the press conference ahead of the Abu Dhabi season finale."
+     ],
+     "leadKo": [
+      "키미 안토넬리(Kimi Antonelli)는 2028년 막스 베르스타펜(Max Verstappen)과의 잠재적인 팀업에 앞서 내년에 뉘르부르크링 노르드슐라이페(Nurburgring Nordschleife)에서 테스트를 시작할 것이라고 말했습니다.",
+      "Antonelli는 Verstappen이 올해 초 Nurburgring 24 Hours에 데뷔한 후 Verstappen의 뒤를 이어 상징적인 서킷에 도전하겠다는 야망을 밝힌 바 있습니다.",
+      "그러나 새로운 F1 세계 챔피언은 아부다비 시즌 피날레를 앞두고 기자 회견에서 그러한 업적에 대한 타임라인의 첫 번째 세부 사항을 제시했습니다."
+     ],
+     "titleKo": "Antonelli의 Nurburgring 24 계획 설명(및 Verstappen의 견해)",
+     "descKo": "Kimi Antonelli는 2028년 Max Verstappen과의 팀업에 앞서 내년에 Nurburgring Nordschleife에서 테스트를 시작할 것이라고 말했습니다."
+    },
+    {
+     "title": "Mercedes to debut 'Macarena' wing in Abu Dhabi",
+     "desc": "Mercedes is to debut its version of a Macarena F1 rear wing in practice for the Abu Dhabi Grand Prix",
+     "link": "https://www.the-race.com/formula-1/mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/comparison-flip-flop-Mercedes-abu-dhabi.jpg",
+     "date": "2026-12-03T11:12:22+00:00",
+     "author": "Jon Noble",
+     "id": "bbc0755f23",
+     "lead": [
+      "Mercedes is to debut its version of a Macarena rear wing in practice for the Abu Dhabi Grand Prix as part of a series of tests it has planned for the final Formula 1 race of the 2026 season.",
+      "With both F1 championships sewn up, the German car manufacturer has decided to use this weekend as an opportunity to deepen its understanding of its current car and evaluate some concepts for 2027.",
+      "This plan includes a decision to split aero packages across George Russell and Kimi Antonelli’s cars as it seeks more answers on the troubles it has faced with the upgrade it introduced at the Bahrain Grand Prix in Malaysia back in October."
+     ],
+     "leadKo": [
+      "메르세데스는 2026년 시즌의 최종 포뮬러 1 경주를 위해 계획한 일련의 테스트의 일환으로 아부다비 그랑프리에서 실제로 마카레나 리어 윙 버전을 선보일 예정입니다.",
+      "두 F1 챔피언십이 모두 확정된 독일 자동차 제조업체는 이번 주말을 현재 자동차에 대한 이해를 심화하고 2027년의 일부 컨셉을 평가할 기회로 사용하기로 결정했습니다.",
+      "이 계획에는 지난 10월 말레이시아 바레인 그랑프리에서 도입한 업그레이드와 관련해 직면한 문제에 대한 더 많은 답을 찾기 위해 조지 러셀(George Russell)과 키미 안토넬리(Kimi Antonelli)의 자동차에 에어로 패키지를 분할하기로 한 결정이 포함되어 있습니다."
+     ],
+     "titleKo": "메르세데스, 아부다비에서 '마카레나' 윙 데뷔",
+     "descKo": "메르세데스가 아부다비 그랑프리에서 마카레나 F1 리어 윙 버전을 선보일 예정이다."
+    },
+    {
+     "title": "Cadillac hits back at Wolff's attack on team sale prospect",
+     "desc": "Cadillac team principal Marcin Budkowski says Mercedes boss Toto Wolff speculating about a potential sale of team shares was unnecessary and inappropriate",
+     "link": "https://www.the-race.com/business/cadillac-hits-back-at-wolffs-attack-on-team-sale-prospect/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1457637_HiRes.jpg",
+     "date": "2026-12-03T09:15:40+00:00",
+     "author": "Scott Mitchell-Malm",
+     "id": "b97c067bfd",
+     "lead": [
+      "Cadillac Formula 1 team principal Marcin Budkowski says Mercedes boss Toto Wolff speculating about a potential sale of team shares was unnecessary and inappropriate.",
+      "F1’s newest team has failed to score a point this season - the only team to do so - and has struggled for performance and operational consistency off the back of a quick turnaround of just over a year from having its entry granted to being on the grid in Australia.",
+      "As the year has gone on, it has also been dogged by the off-track distraction of whether majority shareholder Mark Walter, co-chairman of TWG Global, is speaking to interested parties about offloading his interests in the squad for a valuation of around $3billion."
+     ],
+     "leadKo": [
+      "캐딜락 포뮬러 1 팀장 마르신 부코스키(Marcin Budkowski)는 메르세데스 사장 토토 울프(Toto Wolff)가 잠재적인 팀 주식 매각에 대해 추측하는 것은 불필요하고 부적절하다고 말했습니다.",
+      "F1의 최신 팀은 이번 시즌에 득점에 실패했으며(이를 달성한 유일한 팀), 참가 허가를 받은 후 호주에서 그리드에 합류하기까지 1년 남짓의 빠른 전환에 힘입어 성능과 운영 일관성을 위해 고군분투했습니다.",
+      "해가 갈수록 TWG 글로벌의 공동 회장인 대주주 마크 월터(Mark Walter)가 약 30억 달러의 가치 평가를 위해 선수단에 대한 자신의 지분을 양도하는 것에 대해 이해 당사자들에게 이야기하고 있는지 여부에 대한 혼란스러운 상황이 계속되고 있습니다."
+     ],
+     "titleKo": "캐딜락, 팀 매각 전망에 대한 울프의 공격에 반격",
+     "descKo": "캐딜락 팀장 마르신 부코스키(Marcin Budkowski)는 메르세데스 사장 토토 울프(Toto Wolff)가 팀 주식 매각 가능성에 대해 추측한 것은 불필요하고 부적절했다고 말했습니다."
+    },
+    {
+     "title": "Five things at stake at F1's season-ending Abu Dhabi GP",
+     "desc": "We might be just a few days away from the end of a 10-month-long 2026 F1 season, but there's still plenty to play for at the Abu Dhabi GP finale",
+     "link": "https://www.the-race.com/formula-1/five-things-at-stake-at-f1s-season-ending-abu-dhabi-gp/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1458261_HiRes.jpg",
+     "date": "2026-12-03T05:47:53+00:00",
+     "author": "Josh Suttill",
+     "id": "fe4724eb45",
+     "lead": [
+      "Both 2026 Formula 1 championships might have already been long decided, but there's still plenty at stake at the Abu Dhabi season finale this weekend.",
+      "Here are five battles to keep an eye on:",
+      "Rewind 12 months and Red Bull was, with Max Verstappen, trying to steal the drivers' championship from what had been an intra-team McLaren fight for much of the year."
+     ],
+     "leadKo": [
+      "2026년 포뮬러 1 챔피언십은 모두 이미 결정된 지 오래지만, 이번 주말 아부다비 시즌 피날레에는 여전히 많은 문제가 걸려 있습니다.",
+      "주목해야 할 다섯 가지 전투는 다음과 같습니다.",
+      "12개월을 되돌린 후 Red Bull은 Max Verstappen과 함께 일년 내내 팀 내 McLaren 싸움이었던 드라이버 챔피언십을 훔치려고 노력했습니다."
+     ],
+     "titleKo": "F1 시즌 종료 아부다비 GP의 다섯 가지 위험 요소",
+     "descKo": "10개월 간의 2026 F1 시즌 종료가 며칠 남지 않았지만 아부다비 GP 피날레에는 아직 할 일이 많이 남아 있습니다."
+    },
+    {
+     "title": "The new F1 silly season V8 move has triggered",
      "desc": "F1 has just begun a new and unusual 'silly season' - this time over 2030 engine customer deals",
      "link": "https://www.the-race.com/formula-1/f1-big-2030-engine-silly-season-what-you-need-to-know/",
      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1455867_HiRes.jpg",
      "date": "2026-12-02T17:20:38+00:00",
      "author": "Jon Noble",
      "id": "8e26e99ec3",
+     "titleKo": "F1의 2030년 엔진 바보 시즌: 당신이 알아야 할 것",
+     "descKo": "F1은 새롭고 특이한 '어리석은 시즌'을 막 시작했습니다. 이번에는 2030개 이상의 엔진 고객 거래",
      "lead": [
       "Formula 1 has just begun a new and unusual 'silly season', this time over 2030 engine supplies rather than driver moves.",
       "At its heart is a fight between McLaren, Alpine and Williams to keep hold of Mercedes power units from 2030 when the new V8 rules come in.",
@@ -2005,9 +2139,7 @@
       "Formula 1은 이제 막 새롭고 특이한 '바보 시즌'을 시작했습니다. 이번에는 운전자의 움직임이 아닌 2030년 이상의 엔진 공급이 필요합니다.",
       "그 중심에는 새로운 V8 규칙이 적용되는 2030년부터 메르세데스 동력 장치를 유지하기 위한 McLaren, Alpine 및 Williams 간의 싸움이 있습니다.",
       "그리고 그 팀 중 적어도 하나는 현재 F1 최고의 엔진을 포기해야 할 것이 확실합니다."
-     ],
-     "titleKo": "F1의 2030년 엔진 바보 시즌: 당신이 알아야 할 것",
-     "descKo": "F1은 새롭고 특이한 '어리석은 시즌'을 막 시작했습니다. 이번에는 2030개 이상의 엔진 고객 거래"
+     ]
     },
     {
      "title": "Verstappen to tackle Daytona 24 Hours before 2027 F1 season",
@@ -2017,6 +2149,8 @@
      "date": "2026-12-02T15:37:42+00:00",
      "author": "Josh Suttill",
      "id": "91c567dba2",
+     "titleKo": "Verstappen, 2027년 F1 시즌 24시간 전에 Daytona에 도전",
+     "descKo": "Max Verstappen은 1월 F1 시즌 사이에 Daytona 24 Hours에 출전합니다.",
      "lead": [
       "Max Verstappen will take on the Daytona 24 Hours between Formula 1 seasons in January.",
       "Verstappen's latest side quest comes in one of motorsport's biggest races and follows his exploits in the Nurburgring 24 Hours earlier this year in a Mercedes GT3 car.",
@@ -2026,9 +2160,7 @@
       "Max Verstappen은 1월 Formula 1 시즌 사이에 Daytona 24 Hours에 출전합니다.",
       "Verstappen의 최신 사이드 퀘스트는 모터스포츠의 가장 큰 경주 중 하나에서 이루어지며 올해 초 Mercedes GT3 자동차를 타고 Nurburgring 24 Hours에서 그의 업적을 따릅니다.",
       "그는 또한 정규 드라이버가 World Endurance Championship과 충돌했을 때 Portimao에서 열린 GT World Challenge Europe 시리즈의 마지막 라운드에서 Verstappen Racing 팀의 차량에 탑승했습니다."
-     ],
-     "titleKo": "Verstappen, 2027년 F1 시즌 24시간 전에 Daytona에 도전",
-     "descKo": "Max Verstappen은 1월 F1 시즌 사이에 Daytona 24 Hours에 출전합니다."
+     ]
     },
     {
      "title": "Why Ferrari might regret last 2026 F1 upgrade",
@@ -2038,6 +2170,8 @@
      "date": "2026-12-02T13:45:04+00:00",
      "author": "Matt Beer",
      "id": "b4792c95e1",
+     "titleKo": "페라리가 지난 2026년 F1 업그레이드를 후회할 수도 있는 이유",
+     "descKo": "페라리는 이제 초점과 자원을 더 빨리 2027년으로 전환하는 대신 2026년 F1 시즌의 최종 업그레이드 패키지를 추진하는 것을 후회합니다.",
      "lead": [
       "Ferrari now regrets pushing on with its final upgrade package of the 2026 Formula 1 season rather than switching focus and resources to 2027 sooner - especially if next year's aerodynamic rule changes have a big effect.",
       "Despite struggling to sixth and seventh at last weekend's Qatar Grand Prix, Ferrari has now officially sealed second in the constructors' championship ahead of Red Bull and McLaren.",
@@ -2047,134 +2181,6 @@
       "페라리는 이제 초점과 자원을 더 빨리 2027년으로 전환하는 대신 2026년 포뮬러 1 시즌의 최종 업그레이드 패키지를 추진하는 것을 후회하고 있습니다. 특히 내년의 공기 역학적 규칙 변경이 큰 영향을 미칠 경우 더욱 그렇습니다.",
       "지난 주말 카타르 그랑프리에서 6위와 7위에 오르는 고군분투에도 불구하고, 페라리는 이제 공식적으로 레드불과 맥라렌을 제치고 컨스트럭터 챔피언십에서 2위를 차지했습니다.",
       "Ferrari는 10월 말 미국 GP에서 마지막 주요 업그레이드를 선보였는데, 그 단계에서 이미 추격자 McLaren보다 105점 앞서 있었습니다."
-     ],
-     "titleKo": "페라리가 지난 2026년 F1 업그레이드를 후회할 수도 있는 이유",
-     "descKo": "페라리는 이제 초점과 자원을 더 빨리 2027년으로 전환하는 대신 2026년 F1 시즌의 최종 업그레이드 패키지를 추진하는 것을 후회합니다."
-    },
-    {
-     "title": "Cadillac to run Drugovich and Zhou - not Herta - in F1 test",
-     "desc": "Amid the uncertainty over Colton Herta's future with Cadillac, he's missing from the team's rookie test line-up",
-     "link": "https://www.the-race.com/formula-1/abu-dhabi-f1-test-line-up/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1457169_HiRes.jpg",
-     "date": "2026-12-02T13:36:16+00:00",
-     "author": "Josh Suttill",
-     "id": "42c5b83ddc",
-     "lead": [
-      "Ex-Aston Martin Formula 1 reserve driver Felipe Drugovich will drive for Cadillac in the post-season Abu Dhabi test, alongside ex-Sauber F1 driver Zhou Guanyu.",
-      "Every F1 team needs to field two drivers in the one-day test on the Tuesday after the Abu Dhabi GP, one in a car with 2027 prototype tyres, and the other has to be a rookie, with fewer than two grand prix starts.",
-      "Colton Herta would have been eligible. He's completed six FP1 outings for the team this year and now has enough points for an F1 superlicence."
-     ],
-     "leadKo": [
-      "전 Aston Martin Formula 1 예비 드라이버 Felipe Drugovich는 전 Sauber F1 드라이버 Zhou Guanyu와 함께 포스트 시즌 아부다비 테스트에서 Cadillac을 위해 운전할 예정입니다.",
-      "모든 F1 팀은 아부다비 GP가 끝난 후 화요일에 열리는 일일 테스트에 두 명의 드라이버를 배치해야 합니다. 한 명은 2027 프로토타입 타이어가 장착된 자동차를 타고 있어야 하며, 다른 한 명은 그랑프리 출발이 2회 미만인 신인이어야 합니다.",
-      "Colton Herta는 자격이 있었을 것입니다. 그는 올해 팀을 위해 6번의 FP1 출전을 완료했으며 이제 F1 슈퍼 라이센스를 받기에 충분한 점수를 얻었습니다."
-     ],
-     "titleKo": "캐딜락, F1 테스트에서 Herta가 아닌 Drugovich와 Zhou를 운영",
-     "descKo": "Cadillac과 함께하는 Colton Herta의 미래에 대한 불확실성 속에서 그는 팀의 신인 테스트 라인업에서 빠졌습니다."
-    },
-    {
-     "title": "Cadillac given key headstart for first F1 engine",
-     "desc": "Cadillac will get an important headstart on its first F1 engine",
-     "link": "https://www.the-race.com/formula-1/why-cadillac-has-key-head-start-for-its-first-f1-engine/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1457644_HiRes.jpg",
-     "date": "2026-12-02T08:32:37+00:00",
-     "author": "Jon Noble",
-     "id": "a4ef654408",
-     "lead": [
-      "New entrant Cadillac is to get a head start with dyno testing of its new V8 engine for 2030, thanks to the imposition of development freezes on the current manufacturers.",
-      "As part of the ongoing discussions to establish rules for the new V8 era that is set for the start of the next decade, the FIA has agreed with manufacturers, plans for both an engine and development freeze .",
-      "The idea is to prevent car makers having to work on two projects at the same time - so work on the current turbo hybrids will stop when the window opens for testing of the new V8s."
-     ],
-     "leadKo": [
-      "신규 진입자 Cadillac은 현재 제조업체에 대한 개발 동결 부과로 인해 2030년에 새로운 V8 엔진의 다이노 테스트를 먼저 시작할 예정입니다.",
-      "다음 10년이 시작될 새로운 V8 시대에 대한 규칙을 수립하기 위한 지속적인 논의의 일환으로 FIA는 제조업체와 엔진 및 개발 동결 계획에 동의했습니다.",
-      "아이디어는 자동차 제조업체가 동시에 두 가지 프로젝트를 진행해야 하는 것을 방지하는 것입니다. 따라서 새로운 V8 테스트 창이 열리면 현재 터보 하이브리드에 대한 작업이 중단됩니다."
-     ],
-     "titleKo": "캐딜락, 최초의 F1 ​​엔진에 핵심적인 헤드스타트 제공",
-     "descKo": "캐딜락은 첫 번째 F1 엔진에서 중요한 출발을 할 것입니다"
-    },
-    {
-     "title": "What this major Liberty change really means for F1",
-     "desc": "Did a recent major change at Liberty suggest it's lining F1 up for a sale? Actually, quite the opposite",
-     "link": "https://www.the-race.com/business/what-this-major-liberty-change-really-means-for-f1/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1458269_HiRes.jpg",
-     "date": "2026-12-01T17:10:30+00:00",
-     "author": "Jon Noble",
-     "id": "c4a2dd20c2",
-     "titleKo": "이 주요 Liberty 변화가 F1에 실제로 의미하는 것",
-     "descKo": "최근 Liberty의 주요 변화로 인해 F1이 매각을 준비하고 있음이 시사되었습니까? 실제로는 그 반대",
-     "lead": [
-      "Liberty Media president and CEO Derek Chang says the company's determination to keep investing in Formula 1 was behind a recent change of voting power within the organisation - rather than lining it up for a sale.",
-      "A shake-up within Liberty Media resulted in its founder John Malone's voting powers being reduced dramatically after a sale and purchase of shares.",
-      "It was announced last month that Malone, who founded Liberty Media in 1991 but stepped down as chairman of the board at the start of this year, had sold his 'high-vote' stock and exchanged it for 'low-vote' stock."
-     ],
-     "leadKo": [
-      "Liberty Media의 사장 겸 CEO인 Derek Chang은 Formula 1에 계속 투자하겠다는 회사의 결심이 매각을 위해 줄을 선 것이 아니라 조직 내 투표권의 최근 변화 뒤에 있었다고 말했습니다.",
-      "Liberty Media 내부의 개편으로 인해 설립자 John Malone의 의결권이 주식 매매 후 극적으로 감소되었습니다.",
-      "1991년 리버티 미디어를 설립했다가 올해 초 이사회 의장직에서 물러난 말론이 '투표율이 높은' 주식을 팔아 '투표율이 낮은' 주식으로 교환했다는 사실이 지난달 발표됐다."
-     ]
-    },
-    {
-     "title": "Honda's most confusing F1 reliability problem is back",
-     "desc": "Honda has a final chance to sort its biggest 2026 Formula 1 reliability problem at the Abu Dhabi Grand Prix",
-     "link": "https://www.the-race.com/formula-1/hondas-most-confusing-f1-reliability-problem-is-back/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1458403_HiRes.jpg",
-     "date": "2026-12-01T14:37:24+00:00",
-     "author": "Matt Beer",
-     "id": "30e2ed96a4",
-     "titleKo": "Honda의 가장 혼란스러운 F1 신뢰성 문제가 다시 발생했습니다.",
-     "descKo": "혼다는 아부다비 그랑프리에서 2026년 포뮬러 1의 가장 큰 신뢰성 문제를 정리할 마지막 기회를 얻었습니다.",
-     "lead": [
-      "Honda has a final chance to sort its biggest 2026 Formula 1 reliability problem at the Abu Dhabi Grand Prix, after a recurrence in Qatar that’s left it concerned about a carryover 2027 impact.",
-      "Aston Martin and Honda’s hugely troubled first F1 season together took another downturn across the Mexican and Brazil GPs a month ago, with a new battery problem that repeatedly stopped Fernando Alonso and Lance Stroll’s cars.",
-      "Countermeasures brought in for the Las Vegas GP appeared to bring some relief, but then the same issue caused Alonso’s Qatar retirement."
-     ],
-     "leadKo": [
-      "Honda는 카타르에서 재발하여 2027년 이월 영향에 대해 우려하게 된 후 아부다비 그랑프리에서 가장 큰 2026년 포뮬러 1 신뢰성 문제를 정리할 마지막 기회를 얻었습니다.",
-      "Aston Martin과 Honda의 큰 어려움을 겪은 첫 F1 시즌은 한 달 전 멕시코와 브라질 GP에서 또 다른 침체를 겪었습니다. 새로운 배터리 문제로 인해 Fernando Alonso와 Lance Stroll의 자동차가 반복적으로 정지되었습니다.",
-      "Las Vegas GP에 대한 대책이 어느 정도 안도감을 주는 것처럼 보였지만 같은 문제로 인해 Alonso는 카타르에서 은퇴했습니다."
-     ]
-    },
-    {
-     "title": "FIA reinforces procedures after Qatar grid running marshal scare",
-     "desc": "The FIA has reinforced its start procedures after a marshal ran alongside cars up the Qatar GP grid",
-     "link": "https://www.the-race.com/formula-1/fia-reinforces-procedures-after-qatar-grid-running-marshal-scare/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Marshal-1.png",
-     "date": "2026-12-01T14:06:52+00:00",
-     "author": "Jon Noble",
-     "id": "31a7ec3c4f",
-     "titleKo": "FIA, 카타르 그리드 운영 마샬 스케어 이후 절차 강화",
-     "descKo": "FIA는 보안관이 카타르 GP 그리드를 따라 차량과 함께 달린 후 출발 절차를 강화했습니다.",
-     "lead": [
-      "The FIA has reinforced its start procedures for Formula 1 races to ensure there will be no repeat of bizarre scenes at the Qatar Grand Prix when a marshal ran alongside cars up the grid.",
-      "Just moments after the lights sequence had begun at Lusail, on board footage from Sergio Perez's last-placed Cadillac showed a marshal running trackside up the edge of the pitwall towards the front of the grid.",
-      "The marshal had sprinted ahead of Perez and got alongside Lance Stroll's Aston Martin (20th on the grid) before the lights went out - and was exposed in a vulnerable position as cars accelerated just metres away."
-     ],
-     "leadKo": [
-      "FIA는 카타르 그랑프리에서 보안관이 차량과 함께 그리드를 달리는 기괴한 장면이 반복되지 않도록 포뮬러 1 경주의 시작 절차를 강화했습니다.",
-      "Lusail에서 조명 시퀀스가 ​​시작된 직후, Sergio Perez가 마지막으로 배치한 Cadillac의 영상에는 그리드 앞쪽을 향해 피트월 가장자리 위로 트랙사이드를 달리는 보안관의 모습이 담겨 있습니다.",
-      "보안관은 불이 꺼지기 전에 Perez보다 앞서 질주했고 Lance Stroll의 Aston Martin(그리드에서 20위)과 나란히 섰으며 자동차가 단 몇 미터 떨어진 곳에서 가속하면서 취약한 위치에 노출되었습니다."
-     ]
-    },
-    {
-     "title": "What time is F1's 2026 Abu Dhabi Grand Prix? Full weekend schedule",
-     "desc": "All the times you need to know for Formula 1's next race - the 2026 Abu Dhabi Grand Prix",
-     "link": "https://www.the-race.com/promoted/what-time-is-f1s-2026-abu-dhabi-grand-prix-full-weekend-schedule/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1391920_HiRes.jpg",
-     "date": "2026-12-01T12:49:59+00:00",
-     "author": "The Race Team",
-     "id": "eb50bf3404",
-     "titleKo": "F1의 2026년 아부다비 그랑프리는 몇시입니까? 주말 전체 일정",
-     "descKo": "Formula 1의 다음 경주인 2026년 아부다비 그랑프리에 대해 당신이 알아야 할 모든 시간",
-     "lead": [
-      "It's the end of another marathon season: the Formula 1® Etihad Airways Abu Dhabi Grand Prix 2026 brings this year's campaign to a close under the Yas Marina floodlights.",
-      "With the championships settled, there's nothing to lose for the frontrunners and plenty of incentive to go into the winter on a high - while further back there are tens of millions of dollars of prize money at stake as midfield teams fight over the remaining constructors' championship positions.",
-      "Below you'll find the all-important session times for the weekend, as well as information on where to watch the action on Apple TV ."
-     ],
-     "leadKo": [
-      "또 다른 마라톤 시즌이 끝났습니다. Formula 1® Etihad Airways Abu Dhabi Grand Prix 2026은 야스 마리나(Yas Marina) 투광 조명 아래에서 올해 캠페인을 마무리합니다.",
-      "챔피언십이 확정되면 선두 주자들에게는 잃을 것이 없으며 높은 겨울을 맞이할 수 있는 많은 인센티브가 있습니다. 반면에 더 뒤쪽에는 나머지 컨스트럭터의 챔피언십 위치를 놓고 미드필더 팀들이 싸우기 때문에 수천만 달러의 상금이 걸려 있습니다.",
-      "아래에서는 주말의 가장 중요한 세션 시간과 Apple TV에서 해당 경기를 시청할 수 있는 위치에 대한 정보를 확인할 수 있습니다."
      ]
     }
    ]
@@ -2379,6 +2385,78 @@
    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB_qr75-ydFVKSF9Dmo6izg",
    "items": [
     {
+     "title": "Cold, Kimi 🥶",
+     "desc": "For more F1® videos, visit: https://www.Formula1.com",
+     "link": "https://www.youtube.com/watch?v=2MKkwa6e7t0",
+     "image": "https://i.ytimg.com/vi/2MKkwa6e7t0/hqdefault.jpg",
+     "date": "2026-12-03T21:18:42+00:00",
+     "author": "FORMULA 1",
+     "videoId": "2MKkwa6e7t0",
+     "id": "25aee666f4",
+     "titleKo": "춥다, 키미🥶",
+     "descKo": ""
+    },
+    {
+     "title": "Extended Highlights | 2010 Abu Dhabi Grand Prix",
+     "desc": "Tune in for a look back to a dramatic season finale at the 2010 Abu Dhabi Grand Prix, where four drivers - Fernando Alonso, Mark Webber, Vettel, and Lewis Hamilton, were…",
+     "link": "https://www.youtube.com/watch?v=d1ZpJ03Fcuc",
+     "image": "https://i.ytimg.com/vi/d1ZpJ03Fcuc/hqdefault.jpg",
+     "date": "2026-12-03T19:00:19+00:00",
+     "author": "FORMULA 1",
+     "videoId": "d1ZpJ03Fcuc",
+     "id": "d54437521f",
+     "titleKo": "확장된 하이라이트 | 2010 아부다비 그랑프리",
+     "descKo": ""
+    },
+    {
+     "title": "Drivers Look Ahead To Race Weekend | 2026 Abu Dhabi Grand Prix",
+     "desc": "The drivers look ahead to the final race of the season in Abu Dhabi, sharing their thoughts on racing conditions and possible outcomes for the season finale.",
+     "link": "https://www.youtube.com/watch?v=ke6hJZraIz4",
+     "image": "https://i.ytimg.com/vi/ke6hJZraIz4/hqdefault.jpg",
+     "date": "2026-12-03T17:32:01+00:00",
+     "author": "FORMULA 1",
+     "videoId": "ke6hJZraIz4",
+     "id": "99496fabf5",
+     "titleKo": "드라이버는 주말 경주를 앞두고 | 2026 아부다비 그랑프리",
+     "descKo": ""
+    },
+    {
+     "title": "The Drivers Summarise The Season In One Word... 💭",
+     "desc": "What’s one word YOU would use to describe this year in F1? 🫵",
+     "link": "https://www.youtube.com/watch?v=TchFiiZ3suo",
+     "image": "https://i.ytimg.com/vi/TchFiiZ3suo/hqdefault.jpg",
+     "date": "2026-12-03T17:15:03+00:00",
+     "author": "FORMULA 1",
+     "videoId": "TchFiiZ3suo",
+     "id": "f8f7916a6e",
+     "titleKo": "드라이버들은 시즌을 한 단어로 요약합니다... 💭",
+     "descKo": ""
+    },
+    {
+     "title": "Weekend Warm-Up | 2026 Abu Dhabi Grand Prix",
+     "desc": "Join Laura Winter, Juan Pablo Montoya, Jolyon Palmer and James Hinchcliffe as they discuss all the key talking points ahead of the season finale in Abu Dhabi!",
+     "link": "https://www.youtube.com/watch?v=h6uY9sc_3oA",
+     "image": "https://i.ytimg.com/vi/h6uY9sc_3oA/hqdefault.jpg",
+     "date": "2026-12-03T16:45:10+00:00",
+     "author": "FORMULA 1",
+     "videoId": "h6uY9sc_3oA",
+     "id": "5b8e9ec9e5",
+     "titleKo": "주말 워밍업 | 2026 아부다비 그랑프리",
+     "descKo": ""
+    },
+    {
+     "title": "The First Details On Alex & Lily's Wedding 🥹❤️",
+     "desc": "Huge congratulations once again to Alex and Lily!",
+     "link": "https://www.youtube.com/watch?v=HNZ9Vp9Dde0",
+     "image": "https://i.ytimg.com/vi/HNZ9Vp9Dde0/hqdefault.jpg",
+     "date": "2026-12-03T16:08:51+00:00",
+     "author": "FORMULA 1",
+     "videoId": "HNZ9Vp9Dde0",
+     "id": "440a52b87f",
+     "titleKo": "알렉스와 릴리의 결혼식에 대한 첫 번째 세부 사항 🥹❤️",
+     "descKo": ""
+    },
+    {
      "title": "Chasing The Dream | 2026 Qatar Grand Prix | F2 Behind The Scenes",
      "desc": "With former standings leader Rafael Câmara graduating to Formula 1, it was all to play for in the title battle with Nikola Tsolov and Alex Dunne ready to seize the opportunity…",
      "link": "https://www.youtube.com/watch?v=pb4QXDMpqU8",
@@ -2412,78 +2490,6 @@
      "videoId": "L1dPcciN-AI",
      "id": "45af83fd63",
      "titleKo": "알론소가 아들을 일찍 출근시키다! 🏎️😜",
-     "descKo": ""
-    },
-    {
-     "title": "How Do F1 Drivers Stay Safe? | F1 Car vs Road Car | Aramco",
-     "desc": "In the latest episode of Aramco’s F1 Car vs Road Car, Sam Collins takes a closer look at how F1 cars are optimised to keep the drivers safe. From the car being able to absorb a…",
-     "link": "https://www.youtube.com/watch?v=eI7gaOu2Kic",
-     "image": "https://i.ytimg.com/vi/eI7gaOu2Kic/hqdefault.jpg",
-     "date": "2026-12-02T17:00:25+00:00",
-     "author": "FORMULA 1",
-     "videoId": "eI7gaOu2Kic",
-     "id": "c805dce210",
-     "titleKo": "F1 드라이버는 어떻게 안전을 유지합니까? | F1 자동차 대 로드카 | 아람코",
-     "descKo": ""
-    },
-    {
-     "title": "Fernando Alonso: High Hopes At Aston Martin | F1 Beyond The Grid Podcast",
-     "desc": "‘It was a perfect storm… the highest expectations… then we underperformed massively’. 2026 has been a difficult year for Aston Martin, but Fernando Alonso is optimistic for 2027.",
-     "link": "https://www.youtube.com/watch?v=q_onvtGsFAw",
-     "image": "https://i.ytimg.com/vi/q_onvtGsFAw/hqdefault.jpg",
-     "date": "2026-12-02T15:00:05+00:00",
-     "author": "FORMULA 1",
-     "videoId": "q_onvtGsFAw",
-     "id": "3846c5eeec",
-     "titleKo": "페르난도 알론소: Aston Martin의 높은 희망 | F1 비욘드 더 그리드 팟캐스트",
-     "descKo": ""
-    },
-    {
-     "title": "New Trackside POV Unlocked! 👀",
-     "desc": "Here’s where the polyboard cam was hiding in Qatar!",
-     "link": "https://www.youtube.com/watch?v=BQEMCDzWQGI",
-     "image": "https://i.ytimg.com/vi/BQEMCDzWQGI/hqdefault.jpg",
-     "date": "2026-12-01T18:53:24+00:00",
-     "author": "FORMULA 1",
-     "videoId": "BQEMCDzWQGI",
-     "id": "45fee18c21",
-     "titleKo": "새로운 트랙사이드 POV 잠금 해제! 🙌",
-     "descKo": ""
-    },
-    {
-     "title": "Full Analysis: The Source Of The Debris Trapped Under George's Car | F1 TV's Palmer's Analysis",
-     "desc": "F1 TV's Jolyon Palmer takes a deep dive into the race start battle between team mates Arvid Linblad and Liam Lawson, which lead to George Russell picking up debris a few laps into…",
-     "link": "https://www.youtube.com/watch?v=TLVUrActZaE",
-     "image": "https://i.ytimg.com/vi/TLVUrActZaE/hqdefault.jpg",
-     "date": "2026-12-01T17:02:08+00:00",
-     "author": "FORMULA 1",
-     "videoId": "TLVUrActZaE",
-     "id": "5c62657ac9",
-     "titleKo": "전체 분석: 조지의 차 밑에 갇힌 잔해의 출처 | F1 TV의 팔머(Palmer) 분석",
-     "descKo": ""
-    },
-    {
-     "title": "Kimi Antonelli's Fastest Lap | 2026 Qatar Grand Prix | DHL",
-     "desc": "Kimi Antonelli set the fastest lap time at the Lusail International Circuit on the way to his tenth win of the 2026 season. Powered by DHL.",
-     "link": "https://www.youtube.com/watch?v=NZJrvLF2bX8",
-     "image": "https://i.ytimg.com/vi/NZJrvLF2bX8/hqdefault.jpg",
-     "date": "2026-12-01T14:00:22+00:00",
-     "author": "FORMULA 1",
-     "videoId": "NZJrvLF2bX8",
-     "id": "1a6d04a54d",
-     "titleKo": "Kimi Antonelli's Fastest Lap | 2026 카타르 그랑프리 | DHL",
-     "descKo": ""
-    },
-    {
-     "title": "Top 10 Onboards | 2026 Qatar Grand Prix | Qatar Airways",
-     "desc": "For more F1® videos, visit: https://www.Formula1.com",
-     "link": "https://www.youtube.com/watch?v=zUSvNB-JBL0",
-     "image": "https://i.ytimg.com/vi/zUSvNB-JBL0/hqdefault.jpg",
-     "date": "2026-12-01T12:00:14+00:00",
-     "author": "FORMULA 1",
-     "videoId": "zUSvNB-JBL0",
-     "id": "f7f3bf6a8f",
-     "titleKo": "상위 10개 온보드 | 2026 카타르 그랑프리 | 카타르항공",
      "descKo": ""
     }
    ]
