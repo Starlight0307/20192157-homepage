@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:34:46+00:00",
+ "updated": "2026-12-05T04:26:48+00:00",
  "failed": [],
  "tabs": {
   "report": {
@@ -377,10 +377,10 @@
      "historyUrl": "https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix?action=history",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/2023_Las_Vegas_street_circuit.svg/1280px-2023_Las_Vegas_street_circuit.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageFile": "2023_Las_Vegas_street_circuit.svg",
-     "date": "2026-12-04T13:59:52Z",
+     "date": "2026-12-05T01:39:38Z",
      "raceDate": "2026-11-22",
      "author": "위키백과 편집자들",
-     "revid": 1389571167,
+     "revid": 1389677228,
      "license": "CC BY-SA 4.0",
      "body": [
       {
@@ -456,11 +456,11 @@
        "h": "Practice",
        "level": 2,
        "p": [
-        "Three free practice sessions were held for the event. The first free practice session was held on November 19, 2026, at 16:30 local time (UTC–8). Due to rain, no driver chose to complete an entire lap and no official times were set. The second free practice session was held on the same day, at 20:00 local time, and was topped by George Russell (Mercedes) ahead of Pierre Gasly (Alpine) and Charles Leclerc (Ferrari). The session was red-flagged because of debris on the track. The third practice session was held on November 20, 2026, at 16:30 local time, and was topped by Russell ahead of his teammate Kimi Antonelli and Lando Norris (McLaren)."
+        "Three free practice sessions were held for the event. The first free practice session was held on November 19, 2026, at 16:30 local time (UTC–8). Due to rain, no driver chose to complete an entire lap, the only drivers who even crossed the finish line on track (as opposed to in the pits) – Pierre Gasly & Franco Colapinto (both from Alpine) – did so after the chequered flag was waved, no official times were set, and no official session classification was published. The second free practice session was held on the same day, at 20:00 local time, and was topped by George Russell (Mercedes) ahead of Gasly and Charles Leclerc (Ferrari). The session was red-flagged because of debris on the track. The third practice session was held on November 20, 2026, at 16:30 local time, and was topped by Russell ahead of his teammate Kimi Antonelli and Lando Norris (McLaren)."
        ],
        "hKo": "연습 주행",
        "pKo": [
-        "행사를 위해 세 번의 무료 연습 세션이 열렸습니다. 첫 번째 무료 연습 세션은 2026년 11월 19일 현지 시간(UTC–8) 16:30에 진행되었습니다. 비로 인해 전체 랩을 완료하기로 선택한 운전자는 없었으며 공식 시간도 설정되지 않았습니다. 같은 날 현지시간 20시 20분에 열린 2차 자유연습 세션에서는 조지 러셀(메르세데스)이 피에르 가슬리(알파인), 찰스 르클레르(페라리)에 앞서 1위를 차지했다. 트랙의 잔해로 인해 세션이 레드 플래그로 표시되었습니다. 세 번째 연습 세션은 2026년 11월 20일 현지 시간 16시 30분에 진행됐으며, 팀 동료 키미 안토넬리(Kimi Antonelli)와 란도 노리스(맥라렌)를 제치고 러셀이 1위를 차지했다."
+        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
        ]
       },
       {
@@ -501,11 +501,11 @@
        "h": "Race",
        "level": 2,
        "p": [
-        "The race was held on November 21, 2026, at 20:00 local time (UTC−8) and was ran for 50 laps."
+        "The race was held on November 21, 2026, at 20:00 local time (UTC−8) and was run for 50 laps."
        ],
        "hKo": "결승",
        "pKo": [
-        "경주는 2026년 11월 21일 20:00 현지 시간(UTC-8)에 열렸으며 50바퀴를 돌았습니다."
+        "이 레이스는 2026년 11월 21일 현지 시간(UTC−8)으로 오후 8시에 개최되었으며, 50바퀴를 주행했습니다."
        ]
       },
       {
@@ -1798,6 +1798,48 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Bradley Lord flags Mercedes Abu Dhabi mystery after Qatar success",
+     "desc": "Six days after dominating under the Losail floodlights, Mercedes ran straight into a wall at Yas Marina. In Friday evening’s second practice for the 2026 Abu Dhabi Grand Prix,…",
+     "link": "https://www.motorsport.com/f1/news/bradley-lord-flags-mercedes-urgent-abu-dhabi-mystery-after-qatar-rout-half-a-second-off/10880478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/0rVPaaO0/s6/andrea-kimi-antonelli-mercedes-a10880478-b705-2.jpg",
+     "date": "2026-12-04T22:53:16+00:00",
+     "author": "",
+     "id": "004a72d760",
+     "lead": [
+      "Six days after dominating under the Losail floodlights, Mercedes ran straight into a wall at Yas Marina.",
+      "In Friday evening’s second practice for the 2026 Abu Dhabi Grand Prix, Lando Norris set the benchmark at 1m25.178s for McLaren , edging Red Bull’s Max Verstappen by 0.141 seconds. Best of the newly crowned World Champions was George Russell in third - 0.592s off Norris - while champion Kimi Antonelli wound up fifth, 0.812s adrift, even after Oscar Piastri lost his quickest lap to Turn 1 track limits.",
+      "Speaking after FP2, Mercedes deputy team principal Bradley Lord did not sugarcoat the sudden reversal from a Qatar weekend where Antonelli had topped both Friday sessions and averaged 0.810s per lap faster than Verstappen on adjusted long-run pace."
+     ],
+     "leadKo": [
+      "로사일 서킷의 조명 아래에서 우승을 차지한 지 6일 후, 메르세데스는 야스 마리나 서킷에서 벽에 그대로 부딪혔습니다.",
+      "금요일 저녁에 열린 2026년 아부다비 그랑프리 2차 연습 주행에서 랜도 노리스가 맥라렌 소속으로 1분 25.178초의 기록을 세우며 레드불의 막스 페르스타펜을 0.141초 차이로 제쳤습니다. 새로 등극한 월드 챔피언 중 최고 성적을 거둔 선수는 3위를 차지한 조지 러셀로, 노리스보다 0.592초 뒤졌습니다. 챔피언 키미 안토넬리는 0.812초 뒤진 5위로 경기를 마쳤는데, 이는 오스카 피아스트리가 1번 코너 트랙 한계로 인해 자신의 가장 빠른 랩타임을 기록하지 못한 이후에도 마찬가지였습니다.",
+      "FP2 세션 후, 메르세데스 팀의 부대표인 브래들리 로드는 안토넬리가 금요일 두 세션 모두에서 1위를 차지하고 조정된 롱런 페이스에서 페르스타펜보다 랩당 평균 0.810초 빠른 카타르 주말의 갑작스러운 반전을 숨기지 않았다."
+     ],
+     "titleKo": "브래들리 로드, 카타르에서의 성공 이후 메르세데스 아부다비의 미스터리를 지적하다",
+     "descKo": "로사일 서킷의 조명 아래에서 우승을 차지한 지 6일 후, 메르세데스는 야스 마리나 서킷에서 그대로 벽에 부딪혔습니다. 2026년 아부다비 그랑프리를 위한 금요일 저녁의 두 번째 연습 주행에서..."
+    },
+    {
+     "title": "Fred Vasseur warns Mercedes: George Russell won’t “accept to stay behind” Kimi Antonelli",
+     "desc": "After months of fielding awkward questions about Lewis Hamilton and Charles Leclerc trading carbon fibre, Fred Vasseur decided Friday was a good time to remind Mercedes that no…",
+     "link": "https://www.motorsport.com/f1/news/fred-vasseur-warns-mercedes-george-russell-wont-accept-to-stay-behind-kimi-antonelli/10880463/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2GdKZbEY/s6/george-russell-mercedes-andrea-a10880463-b705-2.jpg",
+     "date": "2026-12-04T22:46:36+00:00",
+     "author": "",
+     "id": "b5b63e9139",
+     "lead": [
+      "After months of fielding awkward questions about Lewis Hamilton and Charles Leclerc trading carbon fibre, Fred Vasseur decided Friday was a good time to remind Mercedes that no title-contending garage stays peaceful for long.",
+      "Seated directly beside Silver Arrows chief Toto Wolff during the FIA Team Representatives press conference at Yas Marina, Ferrari ’s boss was asked what managing two number-one drivers in 2026 had taught him ahead of next season - should more flashpoints erupt. Vasseur immediately reached back to his decades leading junior-series powerhouse ART Grand Prix, where he guided both Nico Rosberg (2005) and Hamilton (2006) to GP2 crowns.",
+      "\"Well, I had even more difficult experience in my life in the past in the Junior Series, because Junior Series, they are playing their life,\" Vasseur said."
+     ],
+     "leadKo": [
+      "루이스 해밀턴과 샤를 르클레르가 카본 파이버를 교환한다는 어색한 질문에 몇 달 동안 답한 후, 프레드 바죄르(Fred Vasseur)는 금요일이 메르세데스에게 타이틀 경쟁을 벌이는 차고가 오래 평화롭지 않다는 사실을 상기시키기에 좋은 때라고 판단했습니다.",
+      "야스 마리나에서 열린 FIA 팀 대표 기자회견에서 실버 애로우의 수장인 토토 볼프(Toto Wolff) 바로 옆에 앉아 있던 페라리 팀 대표에게 2026년에 두 명의 1인자 드라이버를 관리하면서 다음 시즌에 대비해 어떤 점을 배웠는지, 더 많은 갈등이 발생할 경우 어떻게 대처할 것인지 질문이 던져졌습니다. 바죄르 대표는 즉시 자신이 수십 년 동안 이끌었던 주니어 시리즈의 강호인 ART 그랑프리 시절을 떠올렸습니다. 그는 이 팀에서 니코 로즈버그(2005년)와 해밀턴(2006년)을 GP2 챔피언으로 이끌었습니다.",
+      "바죄르 대표는 \"사실 저는 과거 주니어 시리즈에서 더 힘든 경험을 했습니다. 주니어 시리즈에서는 선수들이 목숨을 걸고 경기를 하거든요.\"라고 말했습니다."
+     ],
+     "titleKo": "프레드 바수르, 메르세데스에 경고: 조지 러셀은 키미 안토넬리 '뒤에 머무는 것을 받아들이지 않을 것'",
+     "descKo": "루이스 해밀턴과 샤를 르클레르가 카본 파이버를 교환했다는 불편한 질문에 몇 달 동안 답한 후, 프레드 바죄르(Fred Vasseur)는 금요일이 메르세데스에게 그럴 일이 없다고 상기시키기에 좋은 때라고 판단했습니다."
+    },
+    {
      "title": "Toto Wolff jokes Stefano Domenicali “needs to pay” for missing F1 team bosses’ dinner",
      "desc": "Formula 1’s drivers already had their traditional end-of-season dinner in Abu Dhabi on Thursday night, leaving the paddock’s team principals wondering when they get their turn -…",
      "link": "https://www.motorsport.com/f1/news/toto-wolff-stefano-domenicali-needs-to-pay-for-missing-f1-team-bosses-dinner/10880446/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1805,6 +1847,8 @@
      "date": "2026-12-04T22:02:50+00:00",
      "author": "",
      "id": "f1c6dc1349",
+     "titleKo": "Toto Wolff는 Stefano Domenicali가 F1 팀 보스의 저녁 식사를 놓친 것에 대해 \"비용을 지불해야 한다\"고 농담했습니다.",
+     "descKo": "Formula 1의 드라이버들은 이미 목요일 밤 아부다비에서 전통적인 시즌 종료 만찬을 가졌고, 패독의 팀장은 언제 차례가 올지 궁금해했습니다.",
      "lead": [
       "Formula 1’s drivers already had their traditional end-of-season dinner in Abu Dhabi on Thursday night, leaving the paddock’s team principals wondering when they get their turn - and making it clear who should reach for his wallet.",
       "During Friday’s FIA Team Representatives press conference at Yas Marina, alongside Ferrari ’s Fred Vasseur and Aston Martin’s Pedro de la Rosa , Mercedes team principal Toto Wolff was asked whether the team bosses share a similar Abu Dhabi dinner ritual - and who picks up the bill.",
@@ -1814,9 +1858,7 @@
       "Formula 1의 드라이버들은 이미 목요일 밤 아부다비에서 전통적인 시즌 종료 만찬을 가졌고, 패독의 팀장은 언제 자신의 차례가 올지 궁금해하고 누가 돈을 벌어야 하는지 명확하게 했습니다.",
       "금요일 Yas Marina에서 열린 FIA 팀 대표 기자 회견에서 Ferrari의 Fred Vasseur 및 Aston Martin의 Pedro de la Rosa와 함께 Mercedes 팀장인 Toto Wolff는 팀 보스들이 유사한 아부다비 저녁 식사 의식을 공유하는지 여부와 누가 비용을 부담하는지에 대한 질문을 받았습니다.",
       "Wolff는 즉시 오랜 친구인 Vasseur를 쳐다본 후 F1 회장이자 CEO인 Stefano Domenicali에게 주목을 돌렸습니다."
-     ],
-     "titleKo": "Toto Wolff는 Stefano Domenicali가 F1 팀 보스의 저녁 식사를 놓친 것에 대해 \"비용을 지불해야 한다\"고 농담했습니다.",
-     "descKo": "Formula 1의 드라이버들은 이미 목요일 밤 아부다비에서 전통적인 시즌 종료 만찬을 가졌고, 패독의 팀장은 언제 차례가 올지 궁금해했습니다."
+     ]
     },
     {
      "title": "\"Half a second off\" – Mercedes puzzled by lack of pace in Abu Dhabi after Qatar dominance",
@@ -1826,6 +1868,8 @@
      "date": "2026-12-04T18:59:20+00:00",
      "author": "",
      "id": "02a1518775",
+     "titleKo": "\"0.5초 차이\" – 메르세데스는 카타르를 압도한 후 아부다비에서 속도 부족으로 당황했습니다.",
+     "descKo": "일요일 저녁 카타르의 Formula 1 패독에서 가장 큰 질문은 다음과 같습니다. Lusail에서 Mercedes의 지배적 전시가 트랙별로 얼마나 많이 이루어졌는지, 그리고 얼마나 많은 것이 이를 시사하는지…",
      "lead": [
       "It was the biggest question in the Formula 1 paddock in Qatar on Sunday evening: how much of Mercedes ’ dominant display in Lusail was track-specific, and how much suggests that the Silver Arrows have genuinely unlocked something with their recent upgrades?",
       "After the race, nobody really knew the answer to those questions, not even Mercedes team principal Toto Wolff. It explains why the championship-winning team is primarily using the season finale in Abu Dhabi to gather comparative data on different specifications, a process that will continue during Tuesday's post-season test at the Yas Marina Circuit.",
@@ -1835,9 +1879,7 @@
       "일요일 저녁 카타르의 Formula 1 패독에서 가장 큰 질문은 다음과 같습니다. Lusail에서 Mercedes의 지배적인 디스플레이가 트랙별로 얼마나 많은지, 그리고 Silver Arrows가 최근 업그레이드를 통해 진정으로 무언가를 잠금 해제했음을 시사하는 것은 얼마나 됩니까?",
       "경주가 끝난 후, 그 누구도 그 질문에 대한 답을 알지 못했고, 심지어 메르세데스 팀의 토토 울프(Toto Wolff)도 마찬가지였습니다. 이는 챔피언십 우승팀이 아부다비에서 열리는 시즌 피날레를 주로 활용하여 다양한 사양에 대한 비교 데이터를 수집하는 이유를 설명합니다. 이 과정은 화요일 야스 마리나 서킷에서 열리는 시즌 후 테스트 동안 계속될 것입니다.",
       "극도로 매끄러운 아스팔트와 카타르의 연속된 고속 코너가 메르세데스 W17의 강점으로 작용했다는 것은 이미 분명했지만, 팀 부단장 브래들리 로드는 아부다비의 프라이데이와의 극명한 대조에 여전히 놀랐다."
-     ],
-     "titleKo": "\"0.5초 차이\" – 메르세데스는 카타르를 압도한 후 아부다비에서 속도 부족으로 당황했습니다.",
-     "descKo": "일요일 저녁 카타르의 Formula 1 패독에서 가장 큰 질문은 다음과 같습니다. Lusail에서 Mercedes의 지배적 전시가 트랙별로 얼마나 많이 이루어졌는지, 그리고 얼마나 많은 것이 이를 시사하는지…"
+     ]
     },
     {
      "title": "Pit-limiter mishap caused Lance Stroll’s “hairy moment” with Oscar Piastri",
@@ -1847,6 +1889,8 @@
      "date": "2026-12-04T16:43:31+00:00",
      "author": "",
      "id": "1a3047ea33",
+     "titleKo": "피트 리미터 사고로 인해 Lance Stroll은 Oscar Piatri와 함께 \"털이 많은 순간\"을 겪었습니다.",
+     "descKo": "금요일 오후, 아부다비 그랑프리에서 열린 포뮬러 1 연습 세션에서 랜스 스트롤(Lance Stroll)은 큰 위협을 가했습니다. 캐나다인은 팀에 대해 불평했습니다…",
      "lead": [
       "In an otherwise uneventful Formula 1 practice session at the Abu Dhabi Grand Prix, Lance Stroll provided quite a scare on Friday afternoon.",
       "The Canadian complained over the team radio about an issue with his throttle pedal and the Honda power unit, before Oscar Piastri only narrowly managed to avoid him after Turn 2.",
@@ -1856,9 +1900,7 @@
       "금요일 오후, 아부다비 그랑프리에서 열린 포뮬러 1 연습 세션에서 랜스 스트롤(Lance Stroll)은 큰 위협을 가했습니다.",
       "캐나다인은 스로틀 페달과 혼다 동력 장치에 문제가 있다고 팀 라디오를 통해 불평했지만, 오스카 피아스트리는 2턴 이후 간신히 그를 피할 수 있었습니다.",
       "피아스트리는 매우 느리게 움직이는 애스턴 마틴을 오른쪽에서 추월하고 싶었지만, 그렇게 하겠다고 다짐한 대로 스트롤도 갑자기 오른쪽으로 방향을 틀었습니다. McLaren 운전자는 잠재적인 심각한 충돌을 방지하기 위해 회피 조치를 취해야 했습니다."
-     ],
-     "titleKo": "피트 리미터 사고로 인해 Lance Stroll은 Oscar Piatri와 함께 \"털이 많은 순간\"을 겪었습니다.",
-     "descKo": "금요일 오후, 아부다비 그랑프리에서 열린 포뮬러 1 연습 세션에서 랜스 스트롤(Lance Stroll)은 큰 위협을 가했습니다. 캐나다인은 팀에 대해 불평했습니다…"
+     ]
     },
     {
      "title": "\"We need to find something extra\" – Red Bull surprised by McLaren's pace in Abu Dhabi",
@@ -1868,6 +1910,8 @@
      "date": "2026-12-04T16:12:42+00:00",
      "author": "",
      "id": "86a65cc02d",
+     "titleKo": "\"우리는 뭔가 더 많은 것을 찾아야 한다\" – 아부다비에서 맥라렌의 속도에 놀란 레드불",
+     "descKo": "Formula 1의 상위 4개 팀 중 단 2개 팀만이 아부다비에서 열리는 마지막 주말 동안 싸울 상대가 남아 있습니다. 레드불과 맥라렌이 3위를 놓고 경쟁하고 있다.",
      "lead": [
       "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi.",
       "Red Bull and McLaren are battling for third place in the constructors’ championship, with the winner set to receive more than $10million in additional prize money, while the loser will benefit from more wind tunnel and CFD time.",
@@ -1877,9 +1921,7 @@
       "Formula 1의 상위 4개 팀 중 단 2개 팀만이 아부다비에서 열리는 마지막 주말 동안 싸울 상대가 남아 있습니다.",
       "Red Bull과 McLaren은 컨스트럭터 챔피언십에서 3위를 놓고 싸우고 있으며, 승자는 천만 달러 이상의 추가 상금을 받게 되고, 패자는 더 많은 풍동 및 CFD 시간 혜택을 받게 됩니다.",
       "두 팀 모두 야스 섬에서 주말을 힘차게 시작했습니다. Max Verstappen은 오프닝 연습 세션 후 작업표에서 1위를 차지했으며 Lando Norris가 FP2에서 1위를 차지했습니다."
-     ],
-     "titleKo": "\"우리는 뭔가 더 많은 것을 찾아야 한다\" – 아부다비에서 맥라렌의 속도에 놀란 레드불",
-     "descKo": "Formula 1의 상위 4개 팀 중 단 2개 팀만이 아부다비에서 열리는 마지막 주말 동안 싸울 상대가 남아 있습니다. 레드불과 맥라렌이 3위를 놓고 경쟁하고 있다."
+     ]
     },
     {
      "title": "Toto Wolff softens Cadillac criticism but maintains concern over ownership stability",
@@ -1889,6 +1931,8 @@
      "date": "2026-12-04T15:46:42+00:00",
      "author": "",
      "id": "f251a7c73b",
+     "titleKo": "Toto Wolff는 캐딜락 비판을 완화하지만 소유권 안정성에 대한 우려는 유지합니다.",
+     "descKo": "메르세데스 포뮬러 1(Mercedes Formula 1)의 CEO이자 팀장인 토토 울프(Toto Wolff)는 캐딜락의 소유권에 대한 비판이 \"약간 가혹했다\"고 인정했지만 F1은 장기적으로 약속했다고 말했습니다.",
      "lead": [
       "Mercedes Formula 1 CEO and team principal Toto Wolff has admitted he may have been \"a bit harsh\" in his criticism of Cadillac's ownership, but says F1 was promised long-term stability when it let the American team in.",
       "After the Qatar Grand Prix last weekend, Wolff criticised reports that Cadillac's majority owner, TWG Global, is considering selling at least part of its stake in the team.",
@@ -1898,9 +1942,7 @@
       "메르세데스 포뮬러 1(Mercedes Formula 1)의 CEO이자 팀장인 토토 울프(Toto Wolff)는 캐딜락의 소유권에 대한 비판이 \"약간 가혹했다\"고 인정했지만, F1이 미국 팀을 받아들였을 때 장기적인 안정성을 약속받았다고 말했습니다.",
       "지난 주말 카타르 그랑프리 이후 울프는 캐딜락의 대주주인 TWG 글로벌이 팀 지분의 일부를 매각하는 것을 고려하고 있다는 보도를 비판했습니다.",
       "울프는 카타르에서 \"승점을 얻지 못한 채 1년 반 만에 팀을 매도하고 입장권을 뒤집는 주주들에 대해 별로 동정심이 없다\"고 말했다."
-     ],
-     "titleKo": "Toto Wolff는 캐딜락 비판을 완화하지만 소유권 안정성에 대한 우려는 유지합니다.",
-     "descKo": "메르세데스 포뮬러 1(Mercedes Formula 1)의 CEO이자 팀장인 토토 울프(Toto Wolff)는 캐딜락의 소유권에 대한 비판이 \"약간 가혹했다\"고 인정했지만 F1은 장기적으로 약속했다고 말했습니다."
+     ]
     },
     {
      "title": "Fred Vasseur: Lewis Hamilton's Ferrari influence matters but \"he's not chief of strategy\"",
@@ -1910,6 +1952,8 @@
      "date": "2026-12-04T15:18:15+00:00",
      "author": "",
      "id": "b326a1fc63",
+     "titleKo": "Fred Vasseur: 루이스 해밀턴의 페라리 영향력은 중요하지만 \"그는 전략 책임자는 아닙니다\"",
+     "descKo": "페라리 팀장인 프레드 바쇠르(Fred Vasseur)는 루이스 해밀턴이 마라넬로 팀에 영향력을 행사했다는 주장을 일축하면서 7차례 세계 챔피언을 차지한 루이스 해밀턴이 \"주인공이 아니다...\"라고 주장했습니다.",
      "lead": [
       "Ferrari team principal Fred Vasseur has played down Lewis Hamilton's claims about his influence at the Maranello outfit, insisting the seven-time world champion is \"not the chief designer\".",
       "After the Qatar Grand Prix, Hamilton said Ferrari had put the front suspension he asked for on the car, and that Charles Leclerc had followed him onto the brakes he requested.",
@@ -1919,9 +1963,7 @@
       "페라리 팀장인 프레드 바쇠르(Fred Vasseur)는 루이스 해밀턴이 마라넬로 의상에 영향을 미쳤다는 주장을 일축하면서 7차례 세계 챔피언을 차지한 루이스 해밀턴은 \"수석 디자이너가 아니다\"라고 주장했습니다.",
       "카타르 그랑프리 이후 해밀턴은 페라리가 자신이 요청한 프론트 서스펜션을 자동차에 장착했고, 샤를 르클레크가 자신이 요청한 브레이크를 밟아 그를 따라갔다고 말했습니다.",
       "그런 다음 목요일 아부다비에서 열린 FIA 기자 회견에서 영국인은 몬자에서 열린 이탈리아 그랑프리 이후 그와 그의 팀 동료가 어떻게 서로 경주해야 하는지에 대한 계획을 페라리에게 제시했다고 밝혔습니다."
-     ],
-     "titleKo": "Fred Vasseur: 루이스 해밀턴의 페라리 영향력은 중요하지만 \"그는 전략 책임자는 아닙니다\"",
-     "descKo": "페라리 팀장인 프레드 바쇠르(Fred Vasseur)는 루이스 해밀턴이 마라넬로 팀에 영향력을 행사했다는 주장을 일축하면서 7차례 세계 챔피언을 차지한 루이스 해밀턴이 \"주인공이 아니다...\"라고 주장했습니다."
+     ]
     },
     {
      "title": "Why Ferrari may not implement Lewis Hamilton's \"rules of engagement\" plan",
@@ -1943,48 +1985,6 @@
       "이는 페라리에 수백만 달러의 가치가 있는 컨스트럭터 챔피언십 2위를 확보하기 위한 목적으로 이루어진, 피트월에서 매우 이례적인 개입이었습니다.",
       "결과가 중요하기는 하지만, 두 드라이버 모두 만족하지 못했습니다. 6위와 7위를 달리고 있었기 때문에 머신의 속도에 만족하지 못했고, 공개적으로 제재를 받는 것에 대해서도 만족하지 못했습니다. 하지만 이는 두 드라이버 간의 트랙 위 충돌이 배경이 되었으며, 팀 대표인 프레데릭 바쇠르는 이에 대해 전혀 후회하지 않았습니다."
      ]
-    },
-    {
-     "title": "F1 Abu Dhabi GP: Lando Norris leads Max Verstappen in FP2",
-     "desc": "McLaren Formula 1 driver Lando Norris was fastest from Max Verstappen in Free Practice 2 at the Abu Dhabi Grand Prix. The two teams fighting for third in the constructors’…",
-     "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp2-report/10880417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/YK159v10/s6/lando-norris-mclaren.jpg",
-     "date": "2026-12-04T14:11:22+00:00",
-     "author": "",
-     "id": "5ac6d9cb07",
-     "titleKo": "F1 아부다비 GP: 란도 노리스, FP2에서 막스 페르스타펜을 제치고 선두 차지",
-     "descKo": "맥라렌 포뮬러원 드라이버 랜도 노리스가 아부다비 그랑프리 2차 연습 주행에서 막스 페르스타펜을 제치고 가장 빠른 기록을 세웠습니다. 컨스트럭터 부문 3위를 놓고 경쟁하는 두 팀은...",
-     "lead": [
-      "McLaren Formula 1 driver Lando Norris was fastest from Max Verstappen in Free Practice 2 at the Abu Dhabi Grand Prix.",
-      "The two teams fighting for third in the constructors’ championship – McLaren and Red Bull – are leading the way so far.",
-      "After an opening session that had been anything but representative – something that also largely applies to the third practice session at Yas Marina – teams turned their full attention to FP2, the only practice session whose conditions match those expected during qualifying and the race."
-     ],
-     "leadKo": [
-      "맥라렌 포뮬러원 드라이버 랜도 노리스가 아부다비 그랑프리 프리에이징 2에서 막스 페르스타펜을 제치고 가장 빠른 기록을 세웠습니다.",
-      "현재까지는 컨스트럭터 챔피언십 3위를 놓고 경쟁 중인 두 팀, 맥라렌과 레드불이 선두를 달리고 있습니다.",
-      "대표성을 갖지 못한 개막 세션(이는 야스 마리나 서킷에서 열린 세 번째 연습 세션에도 크게 적용되는 사항) 이후, 팀들은 퀄리파잉과 레이스에서 예상되는 조건과 일치하는 유일한 연습 세션인 FP2에 전적인 관심을 기울였습니다."
-     ]
-    },
-    {
-     "title": "‘Drivers are traumatised kids’ – Toto Wolff’s theory on managing F1 racers",
-     "desc": "An awful lot has been said and written in recent weeks – too much, according to Charles Leclerc – about the internal tensions at the Ferrari Formula 1 team. Team principal…",
-     "link": "https://www.motorsport.com/f1/news/drivers-are-all-traumatised-kids-toto-wolffs-theory-on-managing-f1-drivers/10880407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/68VWP142/s6/lewis-hamilton-ferrari-toto-wo.jpg",
-     "date": "2026-12-04T13:00:37+00:00",
-     "author": "",
-     "id": "47982b7758",
-     "titleKo": "'드라이버는 트라우마를 가진 아이들이다' – 토토 볼프의 F1 레이서 관리 이론",
-     "descKo": "최근 몇 주 동안 페라리 포뮬러원(F1) 팀의 내부 갈등에 대해 많은 이야기가 오갔고 기사가 쏟아졌습니다. 찰스 르클레르(Charles Leclerc)의 말에 따르면 너무 많은 이야기가 오갔다고 합니다. 팀 대표인…",
-     "lead": [
-      "An awful lot has been said and written in recent weeks – too much, according to Charles Leclerc – about the internal tensions at the Ferrari Formula 1 team.",
-      "Team principal Frederic Vasseur has repeatedly stressed that individual ambitions must never come at the expense of the team's interests, a point he also emphasised during his conversation with Leclerc and Lewis Hamilton in Sao Paulo.",
-      "Barely two weeks later, however, the pair clashed again in Las Vegas, highlighting just how difficult it is to manage two competitive drivers."
-     ],
-     "leadKo": [
-      "최근 몇 주 동안 페라리 포뮬러원(F1) 팀의 내부 갈등에 대해 많은 이야기가 오갔고 기사가 쏟아졌습니다. 찰스 르클레르(Charles Leclerc)는 이에 대해 '너무 과하다'고 말했습니다.",
-      "프레데릭 바수어 팀 대표는 개인적인 야망이 결코 팀의 이익을 희생해서는 안 된다고 거듭 강조했으며, 상파울루에서 르클레르와 루이스 해밀턴과의 대화에서도 이 점을 강조했습니다.",
-      "그러나 불과 2주 후, 두 사람은 라스베이거스에서 다시 충돌하며 경쟁적인 두 드라이버를 관리하는 것이 얼마나 어려운지 여실히 보여주었습니다."
-     ]
     }
    ]
   },
@@ -2000,6 +2000,8 @@
      "date": "2026-12-04T18:33:22+00:00",
      "author": "Jon Noble",
      "id": "e207e2962c",
+     "titleKo": "메르세데스와 페라리는 맥라렌과 레드불을 앞지르며 표류하고 있다",
+     "descKo": "지금 당장은 McLaren과 Red Bull이 Abu Dhabi GP 우승을 위해 싸울 것으로 보입니다. 메르세데스와 페라리는 그들과 합류하기 위해 해야 할 일이 있다",
      "lead": [
       "With their positions in the constructors' standings secured, title-winner Mercedes and runner-up Ferrari had come to the Abu Dhabi Grand Prix seeking answers to help with their 2027 design work.",
       "At Mercedes, this involved a 'Macarena' rear wing and the splitting of aero packages across both its cars to better understand aero sensitivities.",
@@ -2009,9 +2011,7 @@
       "건설사 순위가 확고해진 가운데, 타이틀 우승자인 Mercedes와 준우승인 Ferrari는 2027년 디자인 작업에 도움이 될 답을 찾기 위해 아부다비 그랑프리에 왔습니다.",
       "Mercedes에서는 에어로 감도를 더 잘 이해하기 위해 'Macarena' 리어 윙과 두 차량에 에어로 패키지를 분할하는 작업이 포함되었습니다.",
       "페라리의 경우 이는 배기 윙 없이 달리는 것이 성능에 미치는 영향을 적절하게 평가하기 위해 FP1에서 일부 노력을 우선시하는 것을 의미했습니다. 이 개념은 내년에 금지되었습니다."
-     ],
-     "titleKo": "메르세데스와 페라리는 맥라렌과 레드불을 앞지르며 표류하고 있다",
-     "descKo": "지금 당장은 McLaren과 Red Bull이 Abu Dhabi GP 우승을 위해 싸울 것으로 보입니다. 메르세데스와 페라리는 그들과 합류하기 위해 해야 할 일이 있다"
+     ]
     },
     {
      "title": "Winners and losers from F1 2026 Abu Dhabi GP Friday practice",
@@ -2021,6 +2021,8 @@
      "date": "2026-12-04T16:37:19+00:00",
      "author": "Ben Anderson",
      "id": "0409c20c41",
+     "titleKo": "F1 2026 Abu Dhabi GP 금요일 연습의 승자와 패자",
+     "descKo": "아부다비에서 열린 F1 2026 마지막 금요일의 승자와 패자",
      "lead": [
       "The final Friday of F1 2026 in Abu Dhabi had an end-of-term feel about it - with several regular drivers sitting out first practice and one ex-racer getting his first F1 session for eight years!",
       "FP2 was the more representative session and threw a few curveballs at some of the teams. Here's our pick of the overall winners and losers from Abu Dhabi Friday.",
@@ -2030,9 +2032,7 @@
       "아부다비에서 열린 F1 2026의 마지막 금요일에는 학기말의 느낌이 들었습니다. 여러 명의 정규 드라이버가 첫 연습에 나섰고 한 명의 전직 레이서가 8년 만에 첫 F1 세션을 시작했습니다!",
       "FP2는 보다 대표적인 세션이었으며 일부 팀에 커브볼을 몇 개 던졌습니다. 금요일 아부다비의 전체 ​​승자와 패자를 선택해 보겠습니다.",
       "카타르에서 너무 압도적이어서 시즌 후반에 최고 팀의 속도가 무너진 것처럼 보인 지 일주일 후, Mercedes는 - 라이벌들에게는 안심이 되지만 - 특히 아부다비 금요일 연습에서 경쟁력이 없었습니다."
-     ],
-     "titleKo": "F1 2026 Abu Dhabi GP 금요일 연습의 승자와 패자",
-     "descKo": "아부다비에서 열린 F1 2026 마지막 금요일의 승자와 패자"
+     ]
     },
     {
      "title": "Everything that happened in 2026 F1 Abu Dhabi GP FP2",
