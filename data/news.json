@@ -1,8 +1,7 @@
 {
- "updated": "2026-12-15T21:49:18+00:00",
+ "updated": "2026-12-16T09:53:10+00:00",
  "failed": [
-  "report",
-  "column"
+  "report"
  ],
  "tabs": {
   "report": {
@@ -1826,13 +1825,78 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Why Ferrari's deficit in F1 is not just about power",
+     "desc": "According to Lewis Hamilton, Ferrari could have ended the 2026 Formula 1 season with a world championship had its power unit been better, a view shared by several of its rivals.…",
+     "link": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/27NoL3v0/s6/charles-leclerc-ferrari-lando-.jpg",
+     "date": "2026-12-16T09:37:13+00:00",
+     "author": "",
+     "id": "d443c8926e",
+     "lead": [
+      "According to Lewis Hamilton , Ferrari could have ended the 2026 Formula 1 season with a world championship had its power unit been better , a view shared by several of its rivals. Last summer, Lando Norris even suggested that the Scuderia would “embarrass” the opposition with a more competitive engine.",
+      "The reality, however, is considerably more complex than that, as its now former team principal Fred Vasseur rightly pointed out . When Motorsport.com put Hamilton’s claim that Ferrari was 30 to 40bhp down on Mercedes and Red Bull to him, Vasseur responded: \"First, I will never give you a number. The number is his number.\"",
+      "More importantly, the performance of the power unit cannot be viewed in isolation from the chassis, particularly because Ferrari approached the development of the two as an integrated whole – including in terms of packaging."
+     ],
+     "leadKo": [
+      "루이스 해밀턴(Lewis Hamilton)에 따르면, 페라리는 동력 장치가 더 좋았더라면 2026년 포뮬러 1 시즌을 월드 챔피언십으로 마무리할 수 있었을 것이며, 이는 여러 경쟁사들이 공유하는 견해입니다. 지난 여름, Lando Norris는 Scuderia가 더 경쟁력 있는 엔진으로 상대를 \"당황하게 만들\" 것이라고 제안하기도 했습니다.",
+      "그러나 현실은 그것보다 훨씬 더 복잡합니다. 현재 전임 팀장인 Fred Vasseur가 올바르게 지적한 바와 같습니다. Motorsport.com이 페라리가 메르세데스와 레드불에 비해 30~40마력 낮다는 해밀턴의 주장을 제기했을 때, Vasseur는 \"먼저, 나는 결코 당신에게 숫자를 알려주지 않을 것입니다. 숫자는 그의 숫자입니다.\"라고 대답했습니다.",
+      "더 중요한 것은 동력 장치의 성능을 섀시와 분리하여 볼 수 없다는 것입니다. 특히 Ferrari가 패키징 측면을 포함하여 두 가지의 개발을 통합된 전체로서 접근했기 때문입니다."
+     ],
+     "titleKo": "F1에서 페라리의 적자가 단지 파워만의 문제가 아닌 이유",
+     "descKo": "루이스 해밀턴(Lewis Hamilton)에 따르면, 페라리는 동력 장치가 더 좋았더라면 2026년 포뮬러 1 시즌을 월드 챔피언십으로 마무리할 수 있었을 것이며, 이는 몇몇 경쟁사들이 공유하는 견해입니다."
+    },
+    {
+     "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
+     "desc": "Jacques Villeneuve is not pinning Ferrari’s leadership collapse solely on Fred Vasseur. Speaking on Sky Sports News after Vasseur resigned from his role as team principal with…",
+     "link": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/0mXylA46/s6/charles-leclerc-ferrari-lewis-a10882942-b704-2.jpg",
+     "date": "2026-12-16T00:40:18+00:00",
+     "author": "",
+     "id": "8dcc3d16de",
+     "lead": [
+      "Jacques Villeneuve is not pinning Ferrari ’s leadership collapse solely on Fred Vasseur.",
+      "Speaking on Sky Sports News after Vasseur resigned from his role as team principal with immediate effect citing \"personal reasons\", the 1997 Formula 1 world champion aimed his sharpest fire straight at Maranello’s cockpit - accusing Lewis Hamilton and Charles Leclerc of turning Ferrari’s 2026 season into a costly power struggle.",
+      "While Ferrari finished runner-up in the constructors’ standings on 545 points, Villeneuve insisted the late-season unravelling did the real damage."
+     ],
+     "leadKo": [
+      "Jacques Villeneuve는 페라리의 리더십 붕괴를 Fred Vasseur에게만 국한시키지 않습니다.",
+      "Vasseur가 \"개인적인 이유\"를 이유로 즉시 팀장직을 사임한 후 Sky Sports News에서 1997년 Formula 1 세계 챔피언은 Maranello의 조종석에 그의 가장 날카로운 사격을 가했습니다. Lewis Hamilton과 Charles Leclerc가 Ferrari의 2026 시즌을 비용이 많이 드는 권력 투쟁으로 만들었다고 비난했습니다.",
+      "페라리는 545점으로 건설사 순위에서 준우승을 차지했지만 빌뇌브는 시즌 후반의 문제가 실질적인 피해를 입혔다고 주장했습니다."
+     ],
+     "titleKo": "Jacques Villeneuve: Fred Vasseur는 루이스 해밀턴과 Charles Leclerc 충돌에서 무력했습니다.",
+     "descKo": "Jacques Villeneuve는 페라리의 리더십 붕괴를 Fred Vasseur에게만 국한시키지 않습니다. Vasseur가 팀장직에서 사임한 후 Sky Sports News에서 다음과 같이 말했습니다."
+    },
+    {
+     "title": "Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit",
+     "desc": "Fred Vasseur’s sudden resignation on 14 December shook Maranello, yet Lewis Hamilton still controls how long his Ferrari chapter runs. Speaking on Sky Sports News hours after…",
+     "link": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2jEAe5g0/s6/lewis-hamilton-ferrari-a10882944-b704-2.jpg",
+     "date": "2026-12-16T00:30:16+00:00",
+     "author": "",
+     "id": "c133d38879",
+     "lead": [
+      "Fred Vasseur’s sudden resignation on 14 December shook Maranello, yet Lewis Hamilton still controls how long his Ferrari chapter runs.",
+      "Speaking on Sky Sports News hours after Vasseur stepped down citing \"personal reasons\", former Formula 1 driver and Sky pundit Martin Brundle reiterated that the 41-year-old’s Ferrari deal - currently running through 2027 - includes a unilateral driver option for 2028.",
+      "Asked whether losing Vasseur alters Hamilton’s standing at Ferrari, Brundle made clear the decision remains in the seven-time champion’s hands."
+     ],
+     "leadKo": [
+      "12월 14일 Fred Vasseur의 갑작스런 사임은 Maranello를 뒤흔들었지만 Lewis Hamilton은 여전히 ​​그의 Ferrari 지부의 운영 기간을 통제하고 있습니다.",
+      "Vasseur가 \"개인적인 이유\"를 이유로 사임한 지 몇 시간 만에 Sky Sports News에서 전 Formula 1 드라이버이자 Sky 전문가인 Martin Brundle은 현재 2027년까지 진행되는 41세의 Ferrari 계약에 2028년의 일방적인 드라이버 옵션이 포함되어 있다고 반복했습니다.",
+      "Vasseur를 잃으면 페라리에서 Hamilton의 입지가 바뀌는지 묻는 질문에 Brundle은 결정이 7회 챔피언의 손에 남아 있음을 분명히 했습니다."
+     ],
+     "titleKo": "마틴 브런들: 루이스 해밀턴은 Fred Vasseur의 퇴장에도 불구하고 일방적인 2028년 페라리 옵션을 보유하고 있습니다.",
+     "descKo": "12월 14일 Fred Vasseur의 갑작스런 사임은 Maranello를 뒤흔들었지만 Lewis Hamilton은 여전히 ​​그의 Ferrari 지부의 운영 기간을 통제하고 있습니다. 몇 시간 후 스카이스포츠 뉴스에서 연설…"
+    },
+    {
      "title": "Cadillac F1 overhaul continues as Marc Hynes and Pat Symonds leave",
-     "desc": "Cadillac F1 executives Marc Hynes and Pat Symonds have both left the US outfit as team boss Marcin Budkowski continues his overhaul of the squad. Hynes, Lewis Hamilton's former…",
+     "desc": "Cadillac Formula 1 executives Marc Hynes and Pat Symonds have both left the American outfit as team boss Marcin Budkowski continues his overhaul of the squad. Hynes, Lewis…",
      "link": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
      "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
      "date": "2026-12-15T19:46:11+00:00",
      "author": "",
      "id": "9bf82709d9",
+     "titleKo": "Marc Hynes와 Pat Symonds가 떠나면서 Cadillac F1 점검은 계속됩니다",
+     "descKo": "Cadillac F1의 임원인 Marc Hynes와 Pat Symonds는 팀 보스인 Marcin Budkowski가 팀 개편을 계속함에 따라 미국 팀을 떠났습니다. 루이스 해밀턴의 전직 하인즈…",
      "lead": [
       "Cadillac F1 executives Marc Hynes and Pat Symonds have both left the US outfit as team boss Marcin Budkowski continues his overhaul of the squad.",
       "Hynes, Lewis Hamilton's former right-hand man and a long-time business associate of founding team boss Graeme Lowdon, joined Cadillac full-time ahead of its 2026 debut campaign as chief racing officer. But as first reported by Racer and since confirmed by Motorsport.com, Hynes has now departed the team after one season.",
@@ -1842,9 +1906,7 @@
       "Cadillac F1의 임원인 Marc Hynes와 Pat Symonds는 팀 보스인 Marcin Budkowski가 팀 개편을 계속함에 따라 미국 팀을 떠났습니다.",
       "루이스 해밀턴의 전 오른팔이자 창립 팀 보스 Graeme Lowdon의 오랜 비즈니스 동료였던 Hynes는 2026년 데뷔 캠페인을 앞두고 최고 레이싱 책임자로 Cadillac에 풀타임으로 합류했습니다. 그러나 Racer가 처음 보도하고 Motorsport.com이 확인한 것처럼 Hynes는 이제 한 시즌을 마치고 팀을 떠났습니다.",
       "2025년 1월 수석 엔지니어링 컨설턴트로 합류했으며 F1의 11번째 확장 팀 구축 단계에서 Lowdon의 핵심 기술 리더 중 한 명이었던 F1 베테랑 Symonds도 자신의 역할을 떠났습니다."
-     ],
-     "titleKo": "Marc Hynes와 Pat Symonds가 떠나면서 Cadillac F1 점검은 계속됩니다",
-     "descKo": "Cadillac F1의 임원인 Marc Hynes와 Pat Symonds는 팀 보스인 Marcin Budkowski가 팀 개편을 계속함에 따라 미국 팀을 떠났습니다. 루이스 해밀턴의 전직 하인즈…"
+     ]
     },
     {
      "title": "Lewis Hamilton, Charles Leclerc react to Fred Vasseur’s Ferrari F1 exit",
@@ -1854,6 +1916,8 @@
      "date": "2026-12-15T16:57:11+00:00",
      "author": "",
      "id": "19e4acdd9f",
+     "titleKo": "Lewis Hamilton, Charles Leclerc는 Fred Vasseur의 Ferrari F1 출구에 반응합니다.",
+     "descKo": "루이스 해밀턴은 페라리의 포뮬러 1 팀장직에서 물러난 프레드 바쇠르(Fred Vasseur)에 대한 성명을 발표했습니다. 해밀턴은 Vasseur에게 감사를 표했습니다.",
      "lead": [
       "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari ’s Formula 1 team principal.",
       "Hamilton expressed gratitude towards Vasseur, who was instrumental in luring the seven-time world champion to Ferrari but also played a key role in his rise through the ranks of junior formulae. Then backed by McLaren , Hamilton won the F3 Euro Series and GP2 titles with Vasseur’s own squad, successively known as ASM F3 then ART GP.",
@@ -1863,9 +1927,7 @@
       "루이스 해밀턴은 페라리의 포뮬러 1 팀장직에서 물러난 프레드 바쇠르(Fred Vasseur)에 대한 성명을 발표했습니다.",
       "해밀턴은 7회 세계 챔피언을 페라리로 유인하는 데 중요한 역할을 했을 뿐만 아니라 주니어 포뮬러 순위를 통해 그의 상승에 핵심적인 역할을 한 바쇠르에게 감사를 표했습니다. 그런 다음 McLaren의 지원을 받아 Hamilton은 Vasseur의 자체 팀(ASM F3, ART GP로 연속적으로 알려짐)으로 F3 유로 시리즈 및 GP2 타이틀을 획득했습니다.",
       "\"20여 년 전 저는 F3에서 Fred를 위해 경주했습니다. 우리는 2005년에 F3 유로 시리즈, 2006년에 GP2에서 함께 우승했습니다. 그리고 20년 후, 그는 저를 페라리로 데려온 사람이었습니다.\"라고 영국인은 소셜 미디어에 썼습니다."
-     ],
-     "titleKo": "Lewis Hamilton, Charles Leclerc는 Fred Vasseur의 Ferrari F1 출구에 반응합니다.",
-     "descKo": "루이스 해밀턴은 페라리의 포뮬러 1 팀장직에서 물러난 프레드 바쇠르(Fred Vasseur)에 대한 성명을 발표했습니다. 해밀턴은 Vasseur에게 감사를 표했습니다."
+     ]
     },
     {
      "title": "McLaren reveals Gianpiero Lambiase’s start date",
@@ -1875,6 +1937,8 @@
      "date": "2026-12-15T16:38:48+00:00",
      "author": "",
      "id": "905ac3eec9",
+     "titleKo": "맥라렌, 지안피에로 람비아세의 출발일 공개",
+     "descKo": "Gianpiero Lambiase는 Red Bull에서 정원 가꾸기 휴가가 끝나는 2027년 7월 1일부터 McLaren Formula 1 팀의 최고 레이싱 책임자로서 새로운 역할을 시작할 예정입니다. Lambiase는 그의 결론을 내렸다…",
      "lead": [
       "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends.",
       "Lambiase concluded his final race with Red Bull at the 2026 Abu Dhabi finale, culminating in victory with Max Verstappen - whom Lambiase has engineered since the Dutchman joined the squad in 2016.",
@@ -1884,9 +1948,7 @@
       "Gianpiero Lambiase는 Red Bull에서 정원 가꾸기 휴가가 끝나는 2027년 7월 1일부터 McLaren Formula 1 팀의 최고 레이싱 책임자로서 새로운 역할을 시작할 예정입니다.",
       "Lambiase는 2026년 아부다비 피날레에서 Red Bull과의 마지막 경주를 마쳤으며, 2016년 Red Bull이 스쿼드에 합류한 이후 Lambiase가 설계한 Max Verstappen과 함께 승리를 거두며 정점에 이르렀습니다.",
       "6개월 동안 정원 가꾸기 휴가를 보낸 후 Lambiase는 자유롭게 McLaren에 합류하여 팀장인 Andrea Stella와 긴밀히 협력하고 리더십 역할 외에도 이탈리아인이 맡아온 트랙사이드 임무를 맡게 됩니다."
-     ],
-     "titleKo": "맥라렌, 지안피에로 람비아세의 출발일 공개",
-     "descKo": "Gianpiero Lambiase는 Red Bull에서 정원 가꾸기 휴가가 끝나는 2027년 7월 1일부터 McLaren Formula 1 팀의 최고 레이싱 책임자로서 새로운 역할을 시작할 예정입니다. Lambiase는 그의 결론을 내렸다…"
+     ]
     },
     {
      "title": "Williams chooses 50th anniversary for 2027 season launch date",
@@ -1896,6 +1958,8 @@
      "date": "2026-12-15T15:28:18+00:00",
      "author": "",
      "id": "162cad8bc0",
+     "titleKo": "윌리엄스는 2027년 시즌 출시일을 50주년으로 선택",
+     "descKo": "Williams는 2월 8일 런던 시즌 출시 행사에서 2027년 Formula 1 상징을 공개할 예정이며, Williams Grand Prix Engineering이 공식적으로 출범한 날을 선택합니다.",
      "lead": [
       "Williams will unveil its 2027 Formula 1 livery at a London season launch event on 8 February, selecting the day on which Williams Grand Prix Engineering was officially incorporated 50 years ago.",
       "The team will then hold a two-week \"immersive fan experience\" in Waterloo, London from 11-28 February, with a handful of display cars from the team's history, including a showcar with the 2027 livery.",
@@ -1905,9 +1969,7 @@
       "Williams는 2월 8일 런던 시즌 출시 행사에서 2027 Formula 1 상징을 공개할 예정이며, 이 날은 Williams Grand Prix Engineering이 50년 전 공식적으로 통합된 날을 선택합니다.",
       "그런 다음 팀은 2월 11일부터 28일까지 런던 워털루에서 2주간의 \"몰입형 팬 경험\"을 개최할 예정이며, 2027 상징색의 쇼카를 포함하여 팀 역사에 관한 몇 가지 전시 차량을 선보일 예정입니다.",
       "이번 시즌 출시는 2월 18일 Unipol Dome에서 열리는 밀라노 F1 라이브 쇼보다 앞서 진행됩니다. 그러나 시즌 출시 태그에는 2027년형 섀시인 FW50이 나중에 공개될 것임을 나타냅니다."
-     ],
-     "titleKo": "윌리엄스는 2027년 시즌 출시일을 50주년으로 선택",
-     "descKo": "Williams는 2월 8일 런던 시즌 출시 행사에서 2027년 Formula 1 상징을 공개할 예정이며, Williams Grand Prix Engineering이 공식적으로 출범한 날을 선택합니다."
+     ]
     },
     {
      "title": "Lando Norris reveals how F1 title eased his self-doubt: \"My lows are not as low\"",
@@ -1917,6 +1979,8 @@
      "date": "2026-12-15T15:03:33+00:00",
      "author": "",
      "id": "6c036b8201",
+     "titleKo": "Lando Norris는 F1 타이틀이 자신의 의심을 어떻게 완화했는지 밝혔습니다. \"내 최저점은 그다지 낮지 않습니다.\"",
+     "descKo": "Lando Norris는 2025년 Formula 1 월드 타이틀 이후 더 이상 같은 수준의 자기 의심을 경험하지 않는다고 밝혔습니다. \"내 최저점은 그다지 낮지 않습니다.\" 노리스는 지난해 세계대회에서 우승했다…",
      "lead": [
       "Lando Norris has revealed he no longer experiences the same levels of self-doubt following his 2025 Formula 1 world title: \"My lows are not as low.\"",
       "Norris won last year's world championship at the final round in Abu Dhabi, holding off Max Verstappen by just two points.",
@@ -1926,9 +1990,7 @@
       "Lando Norris는 2025년 Formula 1 월드 타이틀 이후 더 이상 같은 수준의 자기 의심을 경험하지 않는다고 밝혔습니다. \"내 최저점은 그다지 낮지 않습니다.\"",
       "노리스는 지난해 아부다비에서 열린 최종 라운드에서 맥스 페르스타펜(Max Verstappen)을 단 2점 차로 누르고 우승을 차지했습니다.",
       "그러나 McLaren은 새로운 규칙 시대가 시작될 때 부활한 Mercedes에 크게 휘둘리면서 Norris는 자신의 타이틀을 방어할 수 없었고 시즌을 2번의 그랑프리 우승과 4번의 폴로 마감했습니다. Norris는 이후 2026년 순위에서 새로운 세계 챔피언인 Kimi Antonelli, Verstappen, George Russell에 이어 4위를 차지했습니다."
-     ],
-     "titleKo": "Lando Norris는 F1 타이틀이 자신의 의심을 어떻게 완화했는지 밝혔습니다. \"내 최저점은 그다지 낮지 않습니다.\"",
-     "descKo": "Lando Norris는 2025년 Formula 1 월드 타이틀 이후 더 이상 같은 수준의 자기 의심을 경험하지 않는다고 밝혔습니다. \"내 최저점은 그다지 낮지 않습니다.\" 노리스는 지난해 세계대회에서 우승했다…"
+     ]
     },
     {
      "title": "Toto Wolff: F1 2027 should be \"much easier\" for George Russell now Kimi Antonelli is champion",
@@ -1938,6 +2000,8 @@
      "date": "2026-12-15T14:00:10+00:00",
      "author": "",
      "id": "c5e8c49161",
+     "titleKo": "토토 울프: F1 2027은 조지 러셀에게 \"훨씬 쉬워야\" 합니다. 이제 키미 안토넬리가 챔피언입니다",
+     "descKo": "메르세데스의 토토 울프 감독은 멍든 2026년 포뮬러 1 캠페인을 극복하기 위해 조지 러셀을 전폭적으로 지원했습니다. 이제 키미 안토넬리가 챔피언이 되면서 \"훨씬 쉬워질\" 것이라고 주장했습니다. 그만큼…",
      "lead": [
       "Mercedes boss Toto Wolff has fully backed George Russell to overcome a bruising 2026 Formula 1 campaign - claiming it’ll be “much easier” now Kimi Antonelli is champion.",
       "The 20-year-old became F1’s youngest ever world champion after a dominant 2026 by taking the crown with four rounds remaining, while third-placed Russell finished 148 points behind.",
@@ -1947,72 +2011,7 @@
       "메르세데스의 토토 울프 감독은 멍든 2026년 포뮬러 1 캠페인을 극복하기 위해 조지 러셀을 전폭적으로 지원했습니다. 이제 키미 안토넬리가 챔피언이 되면서 \"훨씬 쉬워질\" 것이라고 주장했습니다.",
       "20세의 이 선수는 4라운드를 남기고 우승을 차지하며 지배적인 2026년 이후 F1의 최연소 세계 챔피언이 되었으며, 3위인 러셀은 148점 뒤처진 경기를 마쳤습니다.",
       "Mercedes가 올해 규정 스위치를 마스터할 것으로 예상되었지만, 그 때문에 Russell은 2026년을 드라이버 타이틀의 가장 큰 우승 후보로 시작했으며 Antonelli는 여전히 원시적인 재능을 가지고 있었습니다."
-     ],
-     "titleKo": "토토 울프: F1 2027은 조지 러셀에게 \"훨씬 쉬워야\" 합니다. 이제 키미 안토넬리가 챔피언입니다",
-     "descKo": "메르세데스의 토토 울프 감독은 멍든 2026년 포뮬러 1 캠페인을 극복하기 위해 조지 러셀을 전폭적으로 지원했습니다. 이제 키미 안토넬리가 챔피언이 되면서 \"훨씬 쉬워질\" 것이라고 주장했습니다. 그만큼…"
-    },
-    {
-     "title": "Toto Wolff: 2018 is when I first believed Kimi Antonelli could win an F1 world title",
-     "desc": "Back in 2018, Kimi Antonelli was an 11-year-old karting driver, but Mercedes team principal Toto Wolff says he already believed the Italian youngster could become a Formula 1…",
-     "link": "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/2jEDrJ90/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-     "date": "2026-12-15T12:01:41+00:00",
-     "author": "",
-     "id": "d1e0bf4204",
-     "lead": [
-      "Back in 2018, Kimi Antonelli was an 11-year-old karting driver, but Mercedes team principal Toto Wolff says he already believed the Italian youngster could become a Formula 1 world champion.",
-      "After signing with the German brand then – which was made official one year later – Antonelli proved he was deserving of that support with success at every level. He won the WSK Euro Series and the CIK-FIA European championship twice each in karting and claimed single-seater titles in Italian F4, ADAC F4, and the Formula Regional Middle Eastern and European championships.",
-      "Formula 2 is the only championship where Antonelli has ever competed full-time without becoming a champion, but he was making a bold jump from Formula Regional then, unusually bypassing F3."
-     ],
-     "leadKo": [
-      "2018년 키미 안토넬리(Kimi Antonelli)는 11세의 카트 드라이버였지만, 메르세데스 팀 수석 토토 울프(Toto Wolff)는 이미 이 이탈리아 젊은이가 포뮬러 1 세계 챔피언이 될 수 있다고 믿었다고 말했습니다.",
-      "1년 후 공식적으로 공식화된 당시 독일 브랜드와 계약한 후 Antonelli는 모든 수준에서 성공을 거두며 그러한 지원을 받을 자격이 있음을 입증했습니다. 그는 카트 부문에서 WSK 유로 시리즈와 CIK-FIA 유럽 챔피언십에서 각각 두 번 우승했으며 이탈리아 F4, ADAC F4, 포뮬러 지역 중동 및 유럽 챔피언십에서 1인승 타이틀을 획득했습니다.",
-      "Formula 2는 Antonelli가 챔피언이 되지 않고 풀타임으로 경쟁한 유일한 챔피언십이지만 당시 그는 Formula Regional에서 비정상적으로 F3를 우회하여 대담하게 도약했습니다."
-     ],
-     "titleKo": "토토 울프: 2018년은 키미 안토넬리가 F1 세계 타이틀을 획득할 수 있다고 처음 믿었던 해입니다.",
-     "descKo": "2018년 키미 안토넬리(Kimi Antonelli)는 11세의 카트 드라이버였지만, 메르세데스 팀 수석 토토 울프(Toto Wolff)는 이미 이 이탈리아 젊은이가 포뮬러 1이 될 수 있다고 믿었다고 말했습니다."
-    },
-    {
-     "title": "Isack Hadjar dismisses breakthrough season pride after painful F1 Abu Dhabi GP",
-     "desc": "24 hours after delivering the finest qualifying performance of his young Formula 1 career, Isack Hadjar had zero appetite for moral victories. Speaking in the media pen after the…",
-     "link": "https://www.motorsport.com/f1/news/hadjar-not-much-pride-after-abu-dhabi-despite-his-first-pole/10882779/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/27NobEm0/s6/isack-hadjar-red-bull-racing-a10882779-b707-2.jpg",
-     "date": "2026-12-15T12:00:04+00:00",
-     "author": "",
-     "id": "cd989b7c6e",
-     "lead": [
-      "24 hours after delivering the finest qualifying performance of his young Formula 1 career, Isack Hadjar had zero appetite for moral victories.",
-      "Speaking in the media pen after the 2026 Abu Dhabi Grand Prix, the 22-year-old Red Bull driver brushed aside suggestions that he should feel proud of his breakthrough debut season with the senior team after watching his maiden pole unravel into a painful eighth-place finish.",
-      "Asked whether he took pride in what he had achieved across 2026, Hadjar was starkly candid. \"I mean, it's not really the feeling I have in mind,\" he said. \"The only thing I have is that I feel like races like today really can't show anything. I can't really show my skills, and I'm a bit of a pain for the team today. So not much pride in that. I already have my head into the next year.\""
-     ],
-     "leadKo": [
-      "어린 포뮬러 1 경력 중 최고의 성적을 거둔 지 24시간이 지난 후, Isack Hadjar는 도덕적인 승리에 대한 의욕이 전혀 없었습니다.",
-      "2026년 아부다비 그랑프리 이후 미디어 펜에서 말한 22세의 레드불 드라이버는 자신의 첫 폴이 고통스러운 8위로 마무리되는 것을 지켜본 후 시니어 팀과 함께 획기적인 데뷔 시즌을 자랑스러워해야 한다는 제안을 일축했습니다.",
-      "2026년에 자신이 성취한 것에 자부심을 갖고 있는지 묻는 질문에 Hadjar는 완전히 솔직했습니다. \"제 말은, 제가 생각하는 느낌은 실제로 그런 것이 아니라는 뜻입니다.\"라고 그는 말했습니다. \"내가 가진 유일한 것은 오늘 같은 경주에서는 정말 아무것도 보여줄 수 없다는 것입니다. 나는 내 실력을 실제로 보여줄 수 없으며 오늘 팀에 약간의 고통을 안겨줍니다. 그래서 그것에 대한 자부심이 별로 없습니다. 나는 이미 다음 해를 계획하고 있습니다.\""
-     ],
-     "titleKo": "Isack Hadjar는 고통스러운 F1 아부다비 GP 이후 획기적인 시즌 자부심을 일축했습니다.",
-     "descKo": "어린 포뮬러 1 경력 중 최고의 성적을 거둔 지 24시간이 지난 후, Isack Hadjar는 도덕적인 승리에 대한 의욕이 전혀 없었습니다. 미디어 펜으로 말한 후…"
-    },
-    {
-     "title": "Which top team lost the most laps to reliability in 2026?",
-     "desc": "On raw mileage alone, Red Bull looks like the most fragile frontrunner of Formula 1’s 2026 regulation reset. According to STATS F1, Milton Keynes logged 2,502 of a possible 2,772…",
-     "link": "https://www.motorsport.com/f1/news/which-top-team-lost-the-most-laps-to-reliability-in-2026/10882872/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/YBVjX97Y/s6/lando-norris-mclaren-oscar-pia-a10882872-b706-2.jpg",
-     "date": "2026-12-15T10:50:52+00:00",
-     "author": "",
-     "id": "c1004a7690",
-     "lead": [
-      "On raw mileage alone, Red Bull looks like the most fragile frontrunner of Formula 1’s 2026 regulation reset.",
-      "According to STATS F1 , Milton Keynes logged 2,502 of a possible 2,772 grand prix laps across the 23-round season - two fewer than McLaren ’s 2,504. Strip away driver crashes and lapped finishes, however, and McLaren comfortably lost the most laps to reliability among the top four.",
-      "Woking gave away 192 race laps - nearly 7% of its entire campaign - to five mechanical and electrical failures. The tone was set on 15 March in Shanghai, where Lando Norris and Oscar Piastri both suffered separate, terminal power-unit electrical failures before the formation lap, wiping out 112 laps before Turn 1."
-     ],
-     "leadKo": [
-      "원시 마일리지만 놓고 보면 Red Bull은 Formula 1의 2026년 규정 재설정에서 가장 취약한 선두 주자로 보입니다.",
-      "STATS F1에 따르면 Milton Keynes는 23라운드 시즌 동안 가능한 2,772개의 그랑프리 랩 중 2,502개를 기록했습니다. 이는 McLaren의 2,504개보다 2개 적은 수치입니다. 그러나 스트립 어웨이 드라이버 충돌과 랩핑 마감으로 인해 McLaren은 상위 4위 안에 드는 안정성에서 가장 많은 랩을 편안하게 잃었습니다.",
-      "Woking은 전체 캠페인의 거의 7%에 해당하는 192번의 레이스 랩을 5번의 기계 및 전기적 결함으로 인해 발생시켰습니다. 이 분위기는 3월 15일 상하이에서 설정되었으며, Lando Norris와 Oscar Piastri는 모두 포메이션 랩 전에 별도의 터미널 전원 장치 전기 고장을 겪었고, 1턴 전에 112랩을 전멸했습니다."
-     ],
-     "titleKo": "2026년에 신뢰성 측면에서 가장 많은 랩을 잃은 상위 팀은 어디입니까?",
-     "descKo": "원시 마일리지만 놓고 보면 Red Bull은 Formula 1의 2026년 규정 재설정에서 가장 취약한 선두 주자로 보입니다. STATS F1에 따르면 밀턴 케인즈는 가능한 2,772개 중 2,502개를 기록했습니다."
+     ]
     }
    ]
   },
@@ -2021,6 +2020,27 @@
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
     {
+     "title": "Every 2026 F1 driver ranked from worst to best",
+     "desc": "Here's our definitive ranking of all 25 drivers to race in F1 2026 from worst to best",
+     "link": "https://www.the-race.com/formula-1/every-2026-f1-driver-ranked-worst-best/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1434339_HiRes.jpg",
+     "date": "2026-12-16T08:46:35+00:00",
+     "author": "Edd Straw",
+     "id": "8f44a43e5d",
+     "lead": [
+      "Results alone never tell the full story in Formula 1. That's why every season at The Race our team of experts combines to rank every driver from worst to best.",
+      "We're looking purely at what happened in 2026, judging how effectively the drivers extracted the potential of the machinery, their speed, adaptation to the new regulations, number of mistakes, racecraft, what various statistical metrics reveal - basically, every factor that contributes to performance.",
+      "This ranking is a collective one, based on the judgement of The Race's team in and around F1 in 2026: Edd Straw, Scott Mitchell-Malm, Jon Noble, Josh Suttill, Ben Anderson, Mark Hughes, and Viaplay F1 commentator Nelson Valkenburg."
+     ],
+     "leadKo": [
+      "결과만으로는 Formula 1의 전체 내용을 알 수 없습니다. 이것이 바로 The Race의 매 시즌마다 우리 전문가 팀이 결합하여 모든 드라이버를 최악에서 최고까지 순위를 매기는 이유입니다.",
+      "우리는 2026년에 일어난 일을 순전히 보고 있으며, 운전자가 기계의 잠재력, 속도, 새로운 규정에 대한 적응, 실수 횟수, 경주, 다양한 통계 지표가 나타내는 것, 기본적으로 성능에 기여하는 모든 요소를 ​​얼마나 효과적으로 추출했는지 판단합니다.",
+      "이 순위는 2026년 F1과 그 주변의 The Race 팀(Edd Straw, Scott Mitchell-Malm, Jon Noble, Josh Suttill, Ben Anderson, Mark Hughes 및 Viaplay F1 해설자 Nelson Valkenburg)의 판단을 바탕으로 한 종합적인 순위입니다."
+     ],
+     "titleKo": "2026년 F1 드라이버마다 최악에서 최고 순으로 순위가 매겨졌습니다.",
+     "descKo": "F1 2026에서 경주할 25명의 드라이버 전체에 대한 최종 순위는 최악부터 최고까지입니다."
+    },
+    {
      "title": "Red Bull finally reveals Lambiase exit plans",
      "desc": "McLaren has a start date for its big signing from Red Bull, Gianpiero Lambiase",
      "link": "https://www.the-race.com/formula-1/red-bull-finally-reveals-lambiase-exit-plans/",
@@ -2028,6 +2048,8 @@
      "date": "2026-12-15T16:32:48+00:00",
      "author": "Jack Cozens",
      "id": "9711ca60fe",
+     "titleKo": "Red Bull은 마침내 Lambiase 종료 계획을 공개합니다.",
+     "descKo": "맥라렌은 레드불과 지안피에로 람비아세의 대규모 계약을 시작한다.",
      "lead": [
       "The Red Bull Formula 1 team has finally announced its handover plans to release Gianpiero Lambiase to join McLaren and the start dates for his replacements. Lambiase has been at Red Bull since 2015 and has partnered with Max Verstappen as his race engineer since the 2016 campaign, engineering him to his four world titles. He is leaving to join McLaren as its chief racing officer, though there has been uncertainty about when he would be able to…",
       "Cadillac has split with two senior figures who were among the major signings it made before starting its fledgling F1 season",
@@ -2037,9 +2059,7 @@
       "Red Bull Formula 1 팀은 마침내 Gianpiero Lambiase를 McLaren에 합류시키기 위한 인수 계획과 그의 교체 시작일을 발표했습니다. Lambiase는 2015년부터 Red Bull에 합류했으며 2016년 캠페인부터 Max Verstappen의 레이스 엔지니어로 파트너십을 맺고 4개의 월드 타이틀을 획득했습니다. 그는 최고 레이싱 책임자로 McLaren에 합류하기 위해 떠날 예정이지만, 그가 언제 합류할 수 있을지는 불확실합니다.",
       "캐딜락은 이제 막 시작된 ​​F1 시즌을 시작하기 전 주요 계약을 체결한 고위 인사 두 명과 결별했습니다.",
       "페라리의 큰 엔진 적자는 Fred Vasseur의 임기의 진정한 승리를 가리고 있습니다."
-     ],
-     "titleKo": "Red Bull은 마침내 Lambiase 종료 계획을 공개합니다.",
-     "descKo": "맥라렌은 레드불과 지안피에로 람비아세의 대규모 계약을 시작한다."
+     ]
     },
     {
      "title": "Two more key Cadillac F1 leaders depart",
@@ -2049,6 +2069,8 @@
      "date": "2026-12-15T15:55:09+00:00",
      "author": "Josh Suttill",
      "id": "392a91597c",
+     "titleKo": "캐딜락 F1의 주요 리더 두 명이 더 출발합니다.",
+     "descKo": "캐딜락은 이제 막 시작된 ​​F1 시즌을 시작하기 전 주요 계약을 체결한 고위 인사 두 명과 결별했습니다.",
      "lead": [
       "Cadillac has split with two senior figures who were among the major signings it made before starting its fledgling Formula 1 season.",
       "As first reported by Racer and since confirmed by The Race, both Marc Hynes and Pat Symonds have departed the team at the conclusion of Cadillac's debut F1 season.",
@@ -2058,9 +2080,7 @@
       "캐딜락은 이제 막 시작된 ​​포뮬러 1 시즌을 시작하기 전 주요 계약을 맺은 고위 인사 두 명과 결별했습니다.",
       "Racer가 처음 보고하고 The Race가 확인한 이후 Marc Hynes와 Pat Symonds는 Cadillac의 데뷔 F1 시즌이 끝나고 팀을 떠났습니다.",
       "루이스 해밀턴의 오랜 오른팔인 마크 하인즈(Marc Hynes)는 2026년 2월 최고 레이싱 책임자로 임명되었으며 정기적으로 그랑프리 주말에 팀 대변인으로 활동했습니다."
-     ],
-     "titleKo": "캐딜락 F1의 주요 리더 두 명이 더 출발합니다.",
-     "descKo": "캐딜락은 이제 막 시작된 ​​F1 시즌을 시작하기 전 주요 계약을 체결한 고위 인사 두 명과 결별했습니다."
+     ]
     },
     {
      "title": "Ferrari's engine weakness hid biggest Vasseur success",
@@ -2070,6 +2090,8 @@
      "date": "2026-12-15T06:56:00+00:00",
      "author": "Edd Straw",
      "id": "af1957efd8",
+     "titleKo": "페라리의 엔진 약점은 Vasseur의 가장 큰 성공을 숨겼습니다.",
+     "descKo": "페라리의 큰 엔진 적자는 Fred Vasseur의 임기의 진정한 승리를 가리고 있습니다.",
      "lead": [
       "Fred Vasseur's Ferrari tenure is over after a sudden resignation .",
       "In early November 2026, having spoken to Vasseur at length in a semi-exclusive interview in Mexico City, Edd Straw made the argument that Ferrari's 2026 power unit hid a very real Fred Vasseur victory.",
@@ -2079,9 +2101,7 @@
       "Fred Vasseur의 페라리 임기는 갑작스런 사임 이후 끝났습니다.",
       "2026년 11월 초, 멕시코 시티에서 열린 반독점 인터뷰에서 Vasseur와 길게 대화한 후 Edd Straw는 Ferrari의 2026년 동력 장치가 매우 실제적인 Fred Vasseur의 승리를 숨겼다고 주장했습니다.",
       "아래에서 원본 릴리스를 편집하지 않고 읽을 수 있습니다."
-     ],
-     "titleKo": "페라리의 엔진 약점은 Vasseur의 가장 큰 성공을 숨겼습니다.",
-     "descKo": "페라리의 큰 엔진 적자는 Fred Vasseur의 임기의 진정한 승리를 가리고 있습니다."
+     ]
     },
     {
      "title": "The options Ferrari has to replace Vasseur",
@@ -2186,27 +2206,6 @@
       "새로운 Formula 2 챔피언 Alex Dunne이 지난 몇 년 동안 롤러코스터를 타는 것만큼 Formula 1의 문을 열었다가 닫은 젊은 드라이버는 거의 없습니다.",
       "Dunne은 자동차 경주에서 눈부신 출발을 보였지만(영국 F4 챔피언, 이탈리아 F4 준우승, Kimi Antonelli에 이어) 2024년 Formula 3에서 힘든 한 해를 보내며 그의 추진력이 약화되었고 당시 후원자였던 McLaren과 거의 갈라질 뻔했습니다.",
       "대신 Dunne은 F2에 올라 즉시 비행하여 처음 3개의 주요 레이스 중 2개에서 우승하고 오스트리아에서 McLaren과 함께 FP1 데뷔를 달성했습니다."
-     ]
-    },
-    {
-     "title": "Aston Martin splits with F1 sponsor after staff boycott report",
-     "desc": "The Aston Martin Formula 1 team has split with sponsor Ondas after a report that staff had left the team to boycott the commercial partnership",
-     "link": "https://www.the-race.com/formula-1/aston-martin-splits-with-f1-sponsor-after-staff-boycott-report/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459919_HiRes.jpg",
-     "date": "2026-12-13T19:40:08+00:00",
-     "author": "Samarth Kanal",
-     "id": "4adb2f3f3a",
-     "titleKo": "애스턴 마틴, 직원 보이콧 보도 후 F1 스폰서와 결별",
-     "descKo": "애스턴 마틴 포뮬러원(F1) 팀이 스폰서인 온다스(Ondas)와의 관계를 단절했습니다. 이는 직원들이 상업적 파트너십을 보이콧하기 위해 팀을 떠났다는 보도가 나온 데 따른 조치입니다.",
-     "lead": [
-      "The Aston Martin Formula 1 team has split with sponsor Ondas after a report that staff had left the team to boycott the commercial partnership.",
-      "The Guardian reported that a “number of” Aston Martin F1 staff had left after being asked to promote Ondas, a technology company that had, in August 2026, won a multimillion-dollar contract to supply attack drones to the Israeli Ministry of Defence (IMOD).",
-      "Before the 2026 Las Vegas Grand Prix, Aston Martin announced a multi-year agreement, which was to include an “engineering and technology exchange”, with the US-based firm."
-     ],
-     "leadKo": [
-      "애스턴 마틴 포뮬러원(F1) 팀이 상업적 파트너십을 보이콧하기 위해 직원들이 팀을 떠났다는 보도에 따라 스폰서인 온다스(Ondas)와 결별했습니다.",
-      "가디언은 2026년 8월 이스라엘 국방부(IMOD)에 공격 드론을 공급하는 수백만 달러 규모의 계약을 따낸 기술 기업인 온다스(Ondas)를 홍보해 달라는 요청을 받은 후 \"다수의\" 애스턴 마틴 F1 직원이 퇴사했다고 보도했습니다.",
-      "2026년 라스베이거스 그랑프리 전에 애스턴 마틴은 미국에 본사를 둔 기업과 '엔지니어링 및 기술 교류'를 포함하는 다년 계약을 체결했다고 발표했습니다."
      ]
     }
    ]
