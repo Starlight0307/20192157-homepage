@@ -1,8 +1,7 @@
 {
- "updated": "2026-12-21T02:17:59+00:00",
+ "updated": "2026-12-21T10:49:28+00:00",
  "failed": [
-  "report",
-  "column"
+  "report"
  ],
  "tabs": {
   "report": {
@@ -1826,6 +1825,27 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Red Bull picks out the key factors to its 2026 F1 turnaround",
+     "desc": "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down to multiple…",
+     "link": "https://www.motorsport.com/f1/news/red-bull-picks-out-the-key-factors-to-its-2026-f1-turnaround-/10883805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/YpbAJvJ0/s6/max-verstappen-red-bull-racing.jpg",
+     "date": "2026-12-21T09:24:52+00:00",
+     "author": "",
+     "id": "cda7f2bbc9",
+     "lead": [
+      "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down to multiple factors, explains Pierre Wache.",
+      "The Milton Keynes-based team entered the new era of regulations knowing it would be on the backfoot having developed deep into 2025 to support Max Verstappen ’s world title battle against McLaren duo Lando Norris and Oscar Piastri , when he ultimately came up short.",
+      "Unable to fully focus on 2026 developments, Red Bull started the year without an optimised chassis, which was estimated to be 12kg overweight, as well as a brand-new engine porgramme with Red Bull Powertrains."
+     ],
+     "leadKo": [
+      "Red Bull이 개막전에서 Formula 1 미드필더를 간신히 꺾고 세계 컨스트럭터 챔피언십에서 McLaren을 3위로 꺾은 데에는 여러 가지 요인이 작용했다고 Pierre Wache는 설명합니다.",
+      "밀턴 케인즈에 기반을 둔 팀은 McLaren 듀오 Lando Norris 및 Oscar Piastri를 상대로 Max Verstappen의 월드 타이틀 전투를 지원하기 위해 2025년까지 발전하여 뒷걸음질칠 것이라는 것을 알고 새로운 규제 시대에 들어섰습니다. 그러나 그는 결국 부족했습니다.",
+      "2026년 개발에 완전히 집중할 수 없었던 Red Bull은 최적화된 섀시(12kg 초과 중량으로 추정)와 Red Bull Powertrains를 갖춘 새로운 엔진 프로그램 없이 한 해를 시작했습니다."
+     ],
+     "titleKo": "Red Bull은 2026년 F1 턴어라운드의 핵심 요소를 선택합니다.",
+     "descKo": "개막전에서 Formula 1 미드필더를 간신히 꺾고 세계 컨스트럭터 챔피언십에서 McLaren을 3위로 꺾은 Red Bull의 변신은 여러 가지로 나누어졌습니다."
+    },
+    {
      "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
      "desc": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver. Hamilton and Leclerc were…",
      "link": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1839,12 +1859,12 @@
       "Irvine, who spent four seasons alongside Michael Schumacher at Ferrari, told F1.com that the closeness of the pair is exactly what makes the decision so hard."
      ],
      "leadKo": [
-      "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver.",
-      "Hamilton and Leclerc were far more evenly matched in their second season as team-mates. The seven-time champion won in Barcelona in June and Leclerc secured a win at the British Grand Prix a month later. The Maranello duo ended the season fifth and sixth in the standings, 21 points apart.",
-      "Irvine, who spent four seasons alongside Michael Schumacher at Ferrari, told F1.com that the closeness of the pair is exactly what makes the decision so hard."
+      "전 Formula 1 드라이버인 Eddie Irvine은 Ferrari가 Lewis Hamilton이나 Charles Leclerc를 리드 드라이버로 만드는 것을 정당화하기 위해 고군분투할 것이라고 주장했습니다.",
+      "Hamilton과 Leclerc는 두 번째 시즌에 팀 동료로서 훨씬 더 공평하게 매치되었습니다. 7회 우승을 차지한 그는 6월 바르셀로나에서 우승했고 르클레르는 한 달 후 영국 그랑프리에서 우승을 차지했습니다. 마라넬로 듀오는 21점 차이로 시즌 5위와 6위를 기록했습니다.",
+      "페라리에서 마이클 슈마허와 함께 4시즌을 보낸 어바인은 F1.com과의 인터뷰에서 두 사람의 친밀감이 결정을 그토록 어렵게 만드는 이유라고 말했습니다."
      ],
-     "titleKo": "",
-     "descKo": ""
+     "titleKo": "Eddie Irvine에 따르면 Ferrari는 Lewis Hamilton이나 Charles Leclerc를 선호하는 것을 정당화할 수 없습니다.",
+     "descKo": "전 Formula 1 드라이버인 Eddie Irvine은 Ferrari가 Lewis Hamilton이나 Charles Leclerc를 리드 드라이버로 만드는 것을 정당화하기 위해 고군분투할 것이라고 주장했습니다. 해밀턴과 르클레르는…"
     },
     {
      "title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
@@ -1931,27 +1951,6 @@
      ]
     },
     {
-     "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
-     "desc": "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started. Sitting beside Max Verstappen one last time on Red Bull Racing’s Talking Bull podcast…",
-     "link": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/254NVEN0/s6/gianpiero-lambiase-race-engine-a10883587-b707-2.jpg",
-     "date": "2026-12-20T13:00:03+00:00",
-     "author": "",
-     "id": "d7d0a0aa41",
-     "titleKo": "Gianpiero Lambiase는 Max Verstappen Red Bull 파트너십이 어떻게 거의 일어나지 않았는지 밝힙니다.",
-     "descKo": "Formula 1의 가장 상징적인 현대 드라이버-엔지니어 조합은 시작하기도 전에 거의 끝났습니다. Red Bull Racing의 Talking Bull 팟캐스트에서 마지막으로 Max Verstappen 옆에 앉아...",
-     "lead": [
-      "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started.",
-      "Sitting beside Max Verstappen one last time on Red Bull Racing ’s Talking Bull podcast following their final race together in Abu Dhabi, outgoing race engineer Gianpiero Lambiase exposed a decade-old secret from May 2016 - and saved a razor-sharp callback for their goodbye.",
-      "When Red Bull promoted an 18-year-old Verstappen from Toro Rosso to replace Daniil Kvyat on 5 May 2016, Lambiase - then Kvyat’s engineer and just 16 months into his Red Bull tenure - remembered seeing the skinny teenager walk into the factory and thinking, \"Listen, I could be this kid's dad.\" Worse still, Verstappen was not initially sold on working with him."
-     ],
-     "leadKo": [
-      "Formula 1의 가장 상징적인 현대 드라이버-엔지니어 조합은 시작하기도 전에 거의 끝났습니다.",
-      "아부다비에서 함께 마지막 경주를 마친 후 Red Bull Racing의 Talking Bull 팟캐스트에서 마지막으로 Max Verstappen 옆에 앉아 퇴임하는 경주 엔지니어 Gianpiero Lambiase는 2016년 5월부터 10년 전의 비밀을 폭로했고 작별 인사를 위해 날카로운 콜백을 저장했습니다.",
-      "Red Bull이 2016년 5월 5일 Daniil Kvyat의 후임으로 Toro Rosso의 18세 Verstappen을 승격시켰을 때 Kvyat의 엔지니어이자 Red Bull 재직 16개월만인 Lambiase는 그 마른 10대 소년이 공장으로 걸어들어오는 것을 보고 \"내가 이 아이의 아빠가 될 수 있어\"라고 생각했던 것을 기억했습니다. 더 나쁜 것은 Verstappen이 처음에는 그와 함께 일할 마음이 없었다는 것입니다."
-     ]
-    },
-    {
      "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
      "desc": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the first time.…",
      "link": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1970,6 +1969,27 @@
       "이는 모터스포츠의 새로운 시즌을 여는 전통적인 행사입니다. 공식적인 2027년 포뮬러 1 프리시즌 테스트에서는 신차들이 처음으로 함께 트랙에 출전하는 모습을 볼 수 있습니다.",
       "드라이버와 팀은 제한된 테스트 시간을 활용하여 속도를 높이고 다가오는 캠페인을 위해 차량을 최대한 철저하게 준비합니다.",
       "이 개요에는 날짜와 장소부터 일일 실행 일정(제공되는 경우)까지 테스트에 대한 모든 필수 정보가 정리되어 있습니다."
+     ]
+    },
+    {
+     "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
+     "desc": "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started. Sitting beside Max Verstappen one last time on Red Bull Racing’s Talking Bull podcast…",
+     "link": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/254NVEN0/s6/gianpiero-lambiase-race-engine-a10883587-b707-2.jpg",
+     "date": "2026-12-20T13:00:03+00:00",
+     "author": "",
+     "id": "d7d0a0aa41",
+     "titleKo": "Gianpiero Lambiase는 Max Verstappen Red Bull 파트너십이 어떻게 거의 일어나지 않았는지 밝힙니다.",
+     "descKo": "Formula 1의 가장 상징적인 현대 드라이버-엔지니어 조합은 시작하기도 전에 거의 끝났습니다. Red Bull Racing의 Talking Bull 팟캐스트에서 마지막으로 Max Verstappen 옆에 앉아...",
+     "lead": [
+      "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started.",
+      "Sitting beside Max Verstappen one last time on Red Bull Racing ’s Talking Bull podcast following their final race together in Abu Dhabi, outgoing race engineer Gianpiero Lambiase exposed a decade-old secret from May 2016 - and saved a razor-sharp callback for their goodbye.",
+      "When Red Bull promoted an 18-year-old Verstappen from Toro Rosso to replace Daniil Kvyat on 5 May 2016, Lambiase - then Kvyat’s engineer and just 16 months into his Red Bull tenure - remembered seeing the skinny teenager walk into the factory and thinking, \"Listen, I could be this kid's dad.\" Worse still, Verstappen was not initially sold on working with him."
+     ],
+     "leadKo": [
+      "Formula 1의 가장 상징적인 현대 드라이버-엔지니어 조합은 시작하기도 전에 거의 끝났습니다.",
+      "아부다비에서 함께 마지막 경주를 마친 후 Red Bull Racing의 Talking Bull 팟캐스트에서 마지막으로 Max Verstappen 옆에 앉아 퇴임하는 경주 엔지니어 Gianpiero Lambiase는 2016년 5월부터 10년 전의 비밀을 폭로했고 작별 인사를 위해 날카로운 콜백을 저장했습니다.",
+      "Red Bull이 2016년 5월 5일 Daniil Kvyat의 후임으로 Toro Rosso의 18세 Verstappen을 승격시켰을 때 Kvyat의 엔지니어이자 Red Bull 재직 16개월만인 Lambiase는 그 마른 10대 소년이 공장으로 걸어들어오는 것을 보고 \"내가 이 아이의 아빠가 될 수 있어\"라고 생각했던 것을 기억했습니다. 더 나쁜 것은 Verstappen이 처음에는 그와 함께 일할 마음이 없었다는 것입니다."
      ]
     },
     {
@@ -1992,27 +2012,6 @@
       "끊임없는 테스트에 대한 Schumacher의 명성과 팀의 엔지니어 및 기계공과의 긴밀한 유대는 수년 동안 그의 지배력을 뒷받침하는 이유 중 일부가 되었습니다. 1996년부터 1999년까지 팀 동료였던 어바인은 이를 다르게 본다.",
       "Irvine은 F1.com과의 인터뷰에서 “사람들은 Michael이 Ferrari에서 더 열심히 일했다고 말했습니다. Michael은 바로 이 사람이고, Michael [그리고] 팀은… 헛소리입니다.”라고 말했습니다. \"그는 열심히 일했지만 그것은 재능, 재능, 재능입니다. 세나가 미친 재능을 가졌던 것처럼 마이클도 미친 재능을 가졌습니다.\""
      ]
-    },
-    {
-     "title": "Otmar Szafnauer sends blunt Ferrari warning on driver politics after Fred Vasseur exit",
-     "desc": "Fred Vasseur’s abrupt resignation from Ferrari put Maranello’s leadership under immediate scrutiny, yet former Formula 1 team principal Otmar Szafnauer believes the spotlight also…",
-     "link": "https://www.motorsport.com/f1/news/players-should-play-otmar-szafnauer-sends-blunt-warning-on-driver-politics-after-fred-vasseurs-exit/10883102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/0rVPdjJ0/s6/fred-vasseur-ferrari-a10883102-b704-2.jpg",
-     "date": "2026-12-20T12:00:03+00:00",
-     "author": "",
-     "id": "663f00b8be",
-     "titleKo": "Otmar Szafnauer는 Fred Vasseur가 퇴장한 후 운전자 정치에 대해 페라리에게 무뚝뚝한 경고를 보냅니다.",
-     "descKo": "Fred Vasseur의 갑작스런 페라리 사임으로 인해 Maranello의 리더십은 즉각적으로 조사를 받게 되었지만 전 Formula 1 팀장인 Otmar Szafnauer는 또한 주목을 받고 있다고 믿습니다...",
-     "lead": [
-      "Fred Vasseur’s abrupt resignation from Ferrari put Maranello’s leadership under immediate scrutiny, yet former Formula 1 team principal Otmar Szafnauer believes the spotlight also belongs inside the cockpit.",
-      "Speaking to host Jake Humphrey on an emergency episode of High Performance Racing , the ex-Aston Martin and Alpine boss warned that drivers wield far more political influence behind closed doors than they sometimes admit.",
-      "Asked whether Lewis Hamilton and Charles Leclerc need to reflect on how their 2026 on-track clashes affect colleagues beyond themselves, Szafnauer drew on his own career - while carefully avoiding accusations against Ferrari’s line-up."
-     ],
-     "leadKo": [
-      "Fred Vasseur가 페라리에서 갑작스럽게 사임하면서 Maranello의 리더십은 즉각적으로 조사를 받게 되었지만, 전 Formula 1 팀 책임자인 Otmar Szafnauer는 스포트라이트가 조종석 내부에도 있다고 믿습니다.",
-      "High Performance Racing의 긴급 에피소드에서 진행자 Jake Humphrey와 대화하면서 전 Aston Martin과 Alpine의 사장은 운전자들이 때때로 인정하는 것보다 비공개로 뒤에서 훨씬 더 많은 정치적 영향력을 행사한다고 경고했습니다.",
-      "루이스 해밀턴과 찰스 르클레르가 2026년 트랙 충돌이 동료들에게 어떤 영향을 미치는지 성찰해야 하는지 묻는 질문에 Szafnauer는 페라리 라인업에 대한 비난을 조심스럽게 피하면서 자신의 경력을 그렸습니다."
-     ]
     }
    ]
   },
@@ -2020,6 +2019,27 @@
    "source": "The Race",
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
+    {
+     "title": "Our verdict on the biggest surprise of F1 2026",
+     "desc": "F1 2026 was full of surprises. Here's our team's view on the biggest ones",
+     "link": "https://www.the-race.com/formula-1/our-verdict-biggest-surprise-of-f1-2026/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/alonso-red-bull.png",
+     "date": "2026-12-21T09:28:20+00:00",
+     "author": "The Race Team",
+     "id": "64141b4a52",
+     "lead": [
+      "Formula 1's new era in 2026 started with plenty of surprises, from power unit pecking order shocks to a sudden mid-season split.",
+      "Here's our team's view on the biggest surprise of F1 2026. They've stuck to overarching themes, with the best and worst moments still to come later this Christmas period!",
+      "Considering the low expectations for the project, and what we would have accepted as a good job, that Red Bull Powertrains delivered so much was very unexpected."
+     ],
+     "leadKo": [
+      "2026년 Formula 1의 새로운 시대는 파워 유닛 쪼개기 순서 충격부터 갑작스러운 시즌 중반 분할까지 수많은 놀라움으로 시작되었습니다.",
+      "F1 2026의 가장 큰 놀라움에 대한 우리 팀의 견해는 다음과 같습니다. 그들은 이번 크리스마스 기간 후반에 최고의 순간과 최악의 순간이 여전히 올 것이라는 점에서 중요한 주제를 고수했습니다!",
+      "프로젝트에 대한 낮은 기대치와 우리가 좋은 일이라고 받아들인 점을 고려할 때 Red Bull Powertrains가 그토록 많은 것을 제공한 것은 매우 예상치 못한 일이었습니다."
+     ],
+     "titleKo": "F1 2026의 가장 큰 놀라움에 대한 우리의 평결",
+     "descKo": "F1 2026은 놀라움으로 가득 차 있었습니다. 가장 큰 문제에 대한 우리 팀의 견해는 다음과 같습니다."
+    },
     {
      "title": "Why Colton Herta failed to crack F1",
      "desc": "Colton Herta has been through a lot in his failed pursuit of F1, but could never make it stick",
@@ -2186,27 +2206,6 @@
       "언론과 함께하는 페라리의 연례 크리스마스 오찬은 올해 포뮬러 1 팀장인 프레드 바쇠르(Fred Vasseur)가 충격적으로 사임한 지 이틀 만에 특별한 의미를 가졌습니다.",
       "뉴스가 여전히 신선하고 교체를 위한 선택 프로세스가 이제 막 진행 중인 상황에서 다음 단계와 이것이 미래에 어떤 영향을 미칠지 설명하는 책임은 페라리의 CEO인 베네데토 비냐(Benedetto Vigna)에게 주어졌습니다.",
       "Vigna는 John Elkann 회장과 함께 2027 시즌까지 팀을 이끌고 싶은 사람이 누구인지 파악하기 위해 임시 팀장의 책임을 맡았습니다."
-     ]
-    },
-    {
-     "title": "US government ends investigation into Cadillac F1 owner's firms",
-     "desc": "Cadillac Formula 1 team majority-owner Mark Walter's insurance companies are no longer the subject of investigation by the US Department of Justice",
-     "link": "https://www.the-race.com/business/us-government-ends-investigation-into-cadillac-f1-owners-firms/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1458135_HiRes.jpg",
-     "date": "2026-12-16T14:51:11+00:00",
-     "author": "Samarth Kanal",
-     "id": "1646e06c2b",
-     "titleKo": "미국 정부, 캐딜락 F1 소유자 회사에 대한 조사 종료",
-     "descKo": "캐딜락 포뮬러 1 팀 대주주인 마크 월터의 보험 회사는 더 이상 미국 법무부의 조사 대상이 아닙니다.",
-     "lead": [
-      "Cadillac Formula 1 team majority-owner Mark Walter’s insurance companies are no longer the subject of investigation by the US Department of Justice (DOJ).",
-      "Walter owns around 21% of TWG Global and serves as its CEO and co-chairman. TWG, in turn, owns a stake in Walter-founded investment vehicle Guggenheim Partners.",
-      "In 2025, the US government reportedly began an investigation into the financial dealings of life insurance companies under Guggenheim Partners. Walter offloaded his stake in the Los Angeles Lakers NBA team in June 2026 and the Chelsea Premier League football club in September 2026."
-     ],
-     "leadKo": [
-      "Cadillac Formula 1 팀의 대주주인 Mark Walter의 보험 회사는 더 이상 미국 법무부(DOJ)의 조사 대상이 아닙니다.",
-      "Walter는 TWG Global의 약 21%를 소유하고 있으며 CEO 및 공동 회장을 맡고 있습니다. TWG는 Walter가 설립한 투자 회사인 Guggenheim Partners의 지분을 소유하고 있습니다.",
-      "2025년 미국 정부는 구겐하임 파트너스 산하 생명보험사의 금융 거래에 대한 조사를 시작한 것으로 알려졌다. 월터는 2026년 6월 로스앤젤레스 레이커스 NBA 팀, 2026년 9월 첼시 프리미어 리그 축구 클럽의 지분을 매각했습니다."
      ]
     }
    ]
