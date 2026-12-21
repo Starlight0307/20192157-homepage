@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-20T18:34:33+00:00",
+ "updated": "2026-12-21T02:17:59+00:00",
  "failed": [
-  "report"
+  "report",
+  "column"
  ],
  "tabs": {
   "report": {
@@ -1825,6 +1826,27 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
+     "desc": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver. Hamilton and Leclerc were…",
+     "link": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10884111-b704-2.jpg",
+     "date": "2026-12-20T23:55:12+00:00",
+     "author": "",
+     "id": "ec36fa8f17",
+     "lead": [
+      "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver.",
+      "Hamilton and Leclerc were far more evenly matched in their second season as team-mates. The seven-time champion won in Barcelona in June and Leclerc secured a win at the British Grand Prix a month later. The Maranello duo ended the season fifth and sixth in the standings, 21 points apart.",
+      "Irvine, who spent four seasons alongside Michael Schumacher at Ferrari, told F1.com that the closeness of the pair is exactly what makes the decision so hard."
+     ],
+     "leadKo": [
+      "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver.",
+      "Hamilton and Leclerc were far more evenly matched in their second season as team-mates. The seven-time champion won in Barcelona in June and Leclerc secured a win at the British Grand Prix a month later. The Maranello duo ended the season fifth and sixth in the standings, 21 points apart.",
+      "Irvine, who spent four seasons alongside Michael Schumacher at Ferrari, told F1.com that the closeness of the pair is exactly what makes the decision so hard."
+     ],
+     "titleKo": "",
+     "descKo": ""
+    },
+    {
      "title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
      "desc": "Even amid Formula 1’s most lopsided campaign, one wild statistic still slips past most fans. Reflecting on a decade together during their farewell episode of Red Bull Racing’s…",
      "link": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1832,6 +1854,8 @@
      "date": "2026-12-20T16:00:04+00:00",
      "author": "",
      "id": "dc10196473",
+     "titleKo": "Gianpiero Lambiase는 지배적 인 2023 시즌에서 간과 된 Max Verstappen 통계를 지적합니다.",
+     "descKo": "Formula 1의 가장 일방적인 캠페인 속에서도 여전히 대부분의 팬들은 한 가지 통계를 놓치고 있습니다. Red Bull Racing의 작별 에피소드에서 함께한 10년을 되돌아보며…",
      "lead": [
       "Even amid Formula 1’s most lopsided campaign, one wild statistic still slips past most fans.",
       "Reflecting on a decade together during their farewell episode of Red Bull Racing ’s Talking Bull podcast , outgoing race engineer Gianpiero Lambiase pointed out how close Max Verstappen came to rewriting the record books even further in 2023.",
@@ -1841,9 +1865,7 @@
       "Formula 1의 가장 일방적인 캠페인 속에서도 여전히 대부분의 팬들은 한 가지 통계를 놓치고 있습니다.",
       "퇴임하는 레이스 엔지니어인 Gianpiero Lambiase는 Red Bull Racing의 Talking Bull 팟캐스트 작별 에피소드에서 함께한 10년을 되돌아보며 Max Verstappen이 2023년에 기록 책을 훨씬 더 많이 다시 쓰는 데 얼마나 가까워졌는지 지적했습니다.",
       "Lambiase는 \"사람들이 아마도 그 해에 우리가 싱가포르에서 우승했거나 Max가 그해 싱가포르에서 우승했다면 그는 20번의 레이스 연속 우승을 했을 것이라는 사실을 잘 깨닫지 못할 것입니다. 이는 실제로 이해할 수 없는 일입니다\"라고 말했습니다."
-     ],
-     "titleKo": "Gianpiero Lambiase는 지배적 인 2023 시즌에서 간과 된 Max Verstappen 통계를 지적합니다.",
-     "descKo": "Formula 1의 가장 일방적인 캠페인 속에서도 여전히 대부분의 팬들은 한 가지 통계를 놓치고 있습니다. Red Bull Racing의 작별 에피소드에서 함께한 10년을 되돌아보며…"
+     ]
     },
     {
      "title": "Guenther Steiner casts doubt on Andrea Stella leaving McLaren for Ferrari leadership role",
@@ -1853,6 +1875,8 @@
      "date": "2026-12-20T15:00:04+00:00",
      "author": "",
      "id": "ad00d3d057",
+     "titleKo": "Guenther Steiner는 Andrea Stella가 McLaren을 떠나 페라리 리더십 역할을 맡는 것에 대해 의문을 제기합니다.",
+     "descKo": "Fred Vasseur가 12월 14일 사임한 후 Ferrari가 영구 리더를 찾고 있는 가운데 McLaren 팀장 Andrea Stella는 빠르게 이탈리아의 꿈으로 떠올랐습니다.",
      "lead": [
       "With Ferrari searching for a permanent leader after Fred Vasseur’s 14 December resignation, McLaren team principal Andrea Stella quickly emerged as an obvious Italian dream target.",
       "Former Haas boss Guenther Steiner, however, poured cold water on any Maranello reunion during The Red Flags Podcast , flagging two major reasons Stella would stay in Woking.",
@@ -1862,9 +1886,7 @@
       "Fred Vasseur가 12월 14일 사임한 후 Ferrari가 영구 리더를 찾고 있는 가운데, McLaren 팀장 Andrea Stella는 곧 명백한 이탈리아 꿈의 목표로 떠올랐습니다.",
       "그러나 전 Haas 사장 Guenther Steiner는 The Red Flags Podcast에서 Maranello 재결합에 찬물을 끼얹었고 Stella가 Woking에 남을 두 가지 주요 이유를 지적했습니다.",
       "공동 진행자 브라이언 뮬러(Brian Muller)가 페라리의 차기 상사에게 필요한 자질이 무엇인지 묻는 질문에 스타이너는 \"스스로 회사를 운영할 수 있고 도움이 필요하지 않은 사람\"이며 포뮬러 1의 스포츠, 비즈니스, 정치를 통달하는 사람을 요구했습니다."
-     ],
-     "titleKo": "Guenther Steiner는 Andrea Stella가 McLaren을 떠나 페라리 리더십 역할을 맡는 것에 대해 의문을 제기합니다.",
-     "descKo": "Fred Vasseur가 12월 14일 사임한 후 Ferrari가 영구 리더를 찾고 있는 가운데 McLaren 팀장 Andrea Stella는 빠르게 이탈리아의 꿈으로 떠올랐습니다."
+     ]
     },
     {
      "title": "Oscar Piastri under \"no illusion\" McLaren's 2027 F1 car will \"magically solve all my problems\"",
@@ -1874,6 +1896,8 @@
      "date": "2026-12-20T14:30:04+00:00",
      "author": "",
      "id": "d416baf7d1",
+     "titleKo": "\"환상이 없다\"는 오스카 피아스트리의 맥라렌 2027 F1 자동차는 \"마법처럼 내 모든 문제를 해결할 것\"이다",
+     "descKo": "McLaren Formula 1 드라이버 Oscar Piastri는 어려운 2026년 시즌을 3회 연속 포디움으로 마무리한 후 2027년에 대한 기대를 누그러뜨렸습니다. 호주 운전자 주장…",
      "lead": [
       "McLaren Formula 1 driver Oscar Piastri has tempered expectations for 2027 after finishing a difficult 2026 season with three consecutive podiums.",
       "The Australian driver claimed next year's McLaren is unlikely to fix the problems that left him without a grand prix win in 2026, and said the work to close the gap is still largely his.",
@@ -1883,9 +1907,7 @@
       "McLaren Formula 1 드라이버 Oscar Piastri는 어려운 2026년 시즌을 3회 연속 포디움으로 마무리한 후 2027년에 대한 기대를 누그러뜨렸습니다.",
       "호주 출신의 이 드라이버는 내년의 맥라렌이 2026년 그랑프리 우승 없이는 자신을 떠난 문제를 고칠 가능성이 낮다고 주장했으며, 격차를 줄이기 위한 노력은 여전히 ​​그의 몫이라고 말했습니다.",
       "그는 새로운 규정에 따라 자연스럽게 그에게 오지 않는 운전 스타일을 배우는 데 한 시즌을 보낸 후 팀 동료이자 2025년 챔피언인 Lando Norris보다 84점 뒤진 200점으로 순위에서 7년을 마감했습니다."
-     ],
-     "titleKo": "\"환상이 없다\"는 오스카 피아스트리의 맥라렌 2027 F1 자동차는 \"마법처럼 내 모든 문제를 해결할 것\"이다",
-     "descKo": "McLaren Formula 1 드라이버 Oscar Piastri는 어려운 2026년 시즌을 3회 연속 포디움으로 마무리한 후 2027년에 대한 기대를 누그러뜨렸습니다. 호주 운전자 주장…"
+     ]
     },
     {
      "title": "Why Martin Brundle names Ayrton Senna as greatest F1 driver",
@@ -1895,6 +1917,8 @@
      "date": "2026-12-20T13:30:03+00:00",
      "author": "",
      "id": "70868fa925",
+     "titleKo": "Martin Brundle이 Ayrton Senna를 최고의 F1 드라이버로 선정한 이유",
+     "descKo": "전 Formula 1 드라이버이자 스카이 스포츠 전문가인 Martin Brundle은 Ayrton Senna를 역대 최고의 드라이버로 평가하는 이유와 브라질의 접근 방식이 다른 드라이버와 어떻게 다른지 설명했습니다.",
      "lead": [
       "Former Formula 1 driver and Sky Sports pundit Martin Brundle explained why he rates Ayrton Senna as the greatest driver of all time, and how the Brazilian’s approach differed from Michael Schumacher ’s.",
       "Speaking on The Chris Evans Breakfast Show on Virgin Radio, the former Benetton driver noted that Sir Jackie Stewart and Sir Stirling Moss both named Juan Manuel Fangio as the best ever, and said their view deserved respect. But his own pick came from the era he knew.",
@@ -1904,9 +1928,7 @@
       "전 Formula 1 드라이버이자 스카이 스포츠 전문가인 Martin Brundle은 Ayrton Senna를 역대 최고의 드라이버로 평가하는 이유와 브라질 선수의 접근 방식이 Michael Schumacher의 접근 방식과 어떻게 다른지 설명했습니다.",
       "버진 라디오의 크리스 에반스 브렉퍼스트 쇼에 출연한 전직 베네통 운전자는 재키 스튜어트 경과 스털링 모스 경이 모두 후안 마누엘 판지오를 역대 최고로 꼽았으며 그들의 견해는 존경받을 만하다고 말했습니다. 하지만 그가 선택한 시대는 그가 알고 있던 시대에서 나온 것이었다.",
       "Brundle은 “당신은 자신의 시대를 생각하는 경향이 있는데, 그것은 다소 이기적일 수도 있지만 그것이 당신이 가장 잘 아는 것입니다.”라고 Brundle은 설명했습니다. \"그래서 제게는 Ayrton이군요. 그는 제가 상대한 드라이버 중 가장 천부적인 재능을 갖고 있었고 저는 11년 정도 그와 경쟁했습니다.\""
-     ],
-     "titleKo": "Martin Brundle이 Ayrton Senna를 최고의 F1 드라이버로 선정한 이유",
-     "descKo": "전 Formula 1 드라이버이자 스카이 스포츠 전문가인 Martin Brundle은 Ayrton Senna를 역대 최고의 드라이버로 평가하는 이유와 브라질의 접근 방식이 다른 드라이버와 어떻게 다른지 설명했습니다."
+     ]
     },
     {
      "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
@@ -1990,27 +2012,6 @@
       "Fred Vasseur가 페라리에서 갑작스럽게 사임하면서 Maranello의 리더십은 즉각적으로 조사를 받게 되었지만, 전 Formula 1 팀 책임자인 Otmar Szafnauer는 스포트라이트가 조종석 내부에도 있다고 믿습니다.",
       "High Performance Racing의 긴급 에피소드에서 진행자 Jake Humphrey와 대화하면서 전 Aston Martin과 Alpine의 사장은 운전자들이 때때로 인정하는 것보다 비공개로 뒤에서 훨씬 더 많은 정치적 영향력을 행사한다고 경고했습니다.",
       "루이스 해밀턴과 찰스 르클레르가 2026년 트랙 충돌이 동료들에게 어떤 영향을 미치는지 성찰해야 하는지 묻는 질문에 Szafnauer는 페라리 라인업에 대한 비난을 조심스럽게 피하면서 자신의 경력을 그렸습니다."
-     ]
-    },
-    {
-     "title": "Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team",
-     "desc": "Lewis Hamilton has revealed what went on behind the scenes when he flew an F-16 fighter jet with the US Air Force’s Viper Demonstration Team ahead of October’s United States Grand…",
-     "link": "https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/YvKBayx6/s6/lewis-hamilton-ferrari-a10884028-b708-2.jpg",
-     "date": "2026-12-20T11:27:00+00:00",
-     "author": "",
-     "id": "b8bee08ba6",
-     "titleKo": "루이스 해밀턴, 미국 시범팀과 함께 전투기 비행 후 엄청난 공개 예고",
-     "descKo": "루이스 해밀턴이 10월 미국 그랜드 콘테스트를 앞두고 미 공군 바이퍼 시범단과 함께 F-16 전투기를 조종하면서 무슨 일이 일어났는지 공개했다.",
-     "lead": [
-      "Lewis Hamilton has revealed what went on behind the scenes when he flew an F-16 fighter jet with the US Air Force’s Viper Demonstration Team ahead of October’s United States Grand Prix.",
-      "The seven-time Formula 1 world champion shared photos from the day on Instagram, almost two months after the race at the Circuit of the Americas and following the end of the season, in a joint post with the team and its pilot.",
-      "“Never turn down the chance to fly a jet. I had the opportunity to pull 9+ Gs of force ahead of the race in Austin. A crazy ride, big thanks to @femahiester and the @viperdemoteam for a great day out. Stay tuned for the full video.”"
-     ],
-     "leadKo": [
-      "루이스 해밀턴이 10월 미국 그랑프리를 앞두고 미 공군 바이퍼 시범팀과 함께 F-16 전투기를 조종하면서 무슨 일이 일어났는지 공개했다.",
-      "7차례 포뮬러 1 세계 챔피언을 차지한 그는 미주 서킷 경주가 끝난 지 거의 두 달이 지나고 시즌이 끝난 후 팀 및 파일럿과 함께 공동 게시물을 통해 그날의 사진을 인스타그램에 공유했습니다.",
-      "\"제트기를 조종할 기회를 절대 거절하지 마세요. 저는 오스틴 경주에 앞서 9G 이상의 힘을 끌어낼 수 있는 기회를 얻었습니다. 멋진 하루를 보낼 수 있게 해준 @femahiester와 @viperdemoteam에게 큰 감사를 드립니다. 전체 동영상을 계속 지켜봐 주시기 바랍니다.\""
      ]
     }
    ]
