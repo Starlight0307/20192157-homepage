@@ -1,7 +1,9 @@
 {
- "updated": "2026-12-23T23:45:18+00:00",
+ "updated": "2026-12-24T06:19:30+00:00",
  "failed": [
-  "report"
+  "report",
+  "column",
+  "video"
  ],
  "tabs": {
   "report": {
@@ -1825,6 +1827,27 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Fernando Alonso pokes fun at Lando Norris losing No. 1 in F1 Secret Santa",
+     "desc": "Two-time Formula 1 champion Fernando Alonso could not resist a dig at Lando Norris’s lost world title in F1’s annual drivers’ Secret Santa. The video, filmed during the Abu Dhabi…",
+     "link": "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2y7QgaK6/s6/lando-norris-mclaren-a10884690-b708-2.jpg",
+     "date": "2026-12-23T23:53:00+00:00",
+     "author": "",
+     "id": "f428ad9dda",
+     "lead": [
+      "Two-time Formula 1 champion Fernando Alonso could not resist a dig at Lando Norris ’s lost world title in F1’s annual drivers’ Secret Santa .",
+      "The video, filmed during the Abu Dhabi season finale weekend, featured the drivers swapping gifts and trying to guess who had bought them.",
+      "Norris was handed a padel racket and immediately spotted the joke. Norris won the 2025 title and raced with No. 1 this year, but will return to No. 4 after Kimi Antonelli succeeded him as champion."
+     ],
+     "leadKo": [
+      "Two-time Formula 1 champion Fernando Alonso could not resist a dig at Lando Norris ’s lost world title in F1’s annual drivers’ Secret Santa .",
+      "The video, filmed during the Abu Dhabi season finale weekend, featured the drivers swapping gifts and trying to guess who had bought them.",
+      "Norris was handed a padel racket and immediately spotted the joke. Norris won the 2025 title and raced with No. 1 this year, but will return to No. 4 after Kimi Antonelli succeeded him as champion."
+     ],
+     "titleKo": "",
+     "descKo": ""
+    },
+    {
      "title": "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal",
      "desc": "2025 Formula 1 champion Lando Norris was left stunned after McLaren team-mate Oscar Piastri revealed what an Australian Christmas lunch looks like. In a video posted by McLaren,…",
      "link": "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1832,6 +1855,8 @@
      "date": "2026-12-23T21:00:02+00:00",
      "author": "",
      "id": "eabebfb86c",
+     "titleKo": "오스카 피아스트리의 해산물 크리스마스 식사에 놀란 랜도 노리스",
+     "descKo": "2025년 포뮬러원 챔피언 랜도 노리스는 맥라렌 팀 동료 오스카 피아스트리가 호주식 크리스마스 점심 식사가 어떤 모습인지 밝히자 놀라움을 금치 못했습니다. 맥라렌이 게시한 동영상에서...",
      "lead": [
       "2025 Formula 1 champion Lando Norris was left stunned after McLaren team-mate Oscar Piastri revealed what an Australian Christmas lunch looks like.",
       "In a video posted by McLaren , the pair were asked to build their perfect Christmas dinner plates, using cut-out pictures of food.",
@@ -1841,9 +1866,7 @@
       "2025년 포뮬러원 챔피언 랜도 노리스는 맥라렌 팀 동료 오스카 피아스트리가 호주식 크리스마스 점심 식사가 어떤 모습인지 밝히자 놀라움을 금치 못했습니다.",
       "맥라렌이 게시한 동영상에서 두 사람은 음식 사진을 오려내어 완벽한 크리스마스 저녁 식사 접시를 만들도록 요청받았습니다.",
       "노리스가 먼저 시작했습니다. 속을 버린 뒤 으깬 감자 위에 감자를 쌓고, 완두콩, 베이컨으로 감싼 소시지, 브로콜리, 당근을 곁들였습니다."
-     ],
-     "titleKo": "오스카 피아스트리의 해산물 크리스마스 식사에 놀란 랜도 노리스",
-     "descKo": "2025년 포뮬러원 챔피언 랜도 노리스는 맥라렌 팀 동료 오스카 피아스트리가 호주식 크리스마스 점심 식사가 어떤 모습인지 밝히자 놀라움을 금치 못했습니다. 맥라렌이 게시한 동영상에서..."
+     ]
     },
     {
      "title": "Eddie Irvine reveals how Michael Schumacher defied Ferrari's \"shocker of a car\" in 1996",
@@ -1853,6 +1876,8 @@
      "date": "2026-12-23T20:00:03+00:00",
      "author": "",
      "id": "3214319d30",
+     "titleKo": "에디 어바인이 1996년 미하엘 슈마허가 페라리의 '충격적인 머신'에 맞섰던 이야기를 공개했습니다.",
+     "descKo": "전 F1 드라이버인 에디 어바인이 페라리의 1996년 머신을 자신의 F1 경력 중 최악의 머신으로 꼽으며, 전 팀 동료인 미하엘 슈마허의 우승 능력은...",
      "lead": [
       "Former Formula 1 driver Eddie Irvine has named Ferrari ’s 1996 car as the worst machine of his F1 career bar one, and says his former team-mate Michael Schumacher ’s ability to win in it showed just how far ahead of his rivals he was.",
       "Irvine and Schumacher both joined Ferrari for that season. Schumacher arrived from Benetton as a two-time world champion, while Irvine came from Jordan after Ferrari bought out his contract. Their car was the F310, the first Ferrari powered by a V10 engine.",
@@ -1862,9 +1887,7 @@
       "전 F1 드라이버인 에디 어바인(Eddie Irvine)은 페라리의 1996년 머신을 자신의 F1 경력에서 한 대를 제외하고 최악의 머신으로 꼽았으며, 그의 전 팀 동료인 미하엘 슈마허(Michael Schumacher)가 이 머신으로 우승할 수 있었던 능력은 그가 라이벌들에 비해 얼마나 앞서 있었는지를 보여준다고 말했습니다.",
       "어바인과 슈마허는 모두 그 시즌에 페라리에 합류했습니다. 슈마허는 베네통에서 2회 월드 챔피언으로 이적했고, 어바인은 페라리가 그의 계약을 매입한 후 조던에서 이적했습니다. 그들의 머신은 V10 엔진을 탑재한 최초의 페라리인 F310이었습니다.",
       "F1.com과의 인터뷰에서, 4회 그랑프리 우승자는 멕라렌의 단점을 숨기지 않았습니다."
-     ],
-     "titleKo": "에디 어바인이 1996년 미하엘 슈마허가 페라리의 '충격적인 머신'에 맞섰던 이야기를 공개했습니다.",
-     "descKo": "전 F1 드라이버인 에디 어바인이 페라리의 1996년 머신을 자신의 F1 경력 중 최악의 머신으로 꼽으며, 전 팀 동료인 미하엘 슈마허의 우승 능력은..."
+     ]
     },
     {
      "title": "Arvid Lindblad and family volunteer at London homelessness charity",
@@ -1990,27 +2013,6 @@
       "Jody Scheckter는 선로 위협에 대해 인내심이 전혀 없습니다.",
       "Road To Success 팟캐스트에서 1979년 Formula 1 세계 챔피언은 Max Verstappen을 상대로 폴드를 거부한 George Russell과 Lewis Hamilton에게 박수를 보냈습니다. Red Bull 스타는 \"모든 사람을 밀어붙이고\" \"모든 사람을 차단합니다. 마치 Formula 3에서처럼 말이죠.\"",
       "Scheckter의 발언은 Verstappen과 Russell 사이의 또 다른 논쟁의 장 이후에 나왔습니다."
-     ]
-    },
-    {
-     "title": "Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner",
-     "desc": "\"I would say it's pretty clear. Look where Mercedes is and where Ferrari is.\" Guenther Steiner needed less than five seconds on The Red Flags Podcast to brand Lewis Hamilton’s…",
-     "link": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/YvKBmn16/s6/lewis-hamilton-ferrari-a10884286-b704-2.jpg",
-     "date": "2026-12-23T12:00:02+00:00",
-     "author": "",
-     "id": "d3c88fbaf0",
-     "titleKo": "루이스 해밀턴이 페라리에 합류한 것은 \"실수\"였다고 Guenther Steiner는 말했습니다.",
-     "descKo": "\"아주 분명하다고 말하고 싶습니다. 메르세데스가 어디에 있는지, 페라리가 어디에 있는지 보세요.\" Guenther Steiner는 The Red Flags Podcast에서 Lewis Hamilton의 브랜드를 브랜드화하는 데 5초도 채 걸리지 않았습니다.",
-     "lead": [
-      "\"I would say it's pretty clear. Look where Mercedes is and where Ferrari is.\" Guenther Steiner needed less than five seconds on The Red Flags Podcast to brand Lewis Hamilton ’s switch to Maranello a mistake - even after the seven-time champion turned the tables on Charles Leclerc in 2026.",
-      "Steiner’s scoreboard argument is hard to dodge. Two years after Hamilton left Brackley, Mercedes ran away with the 2026 constructors’ championship on 736 points - 191 points clear of second-place Ferrari (545).",
-      "Worse for Hamilton’s chase of a record eighth crown, his teenage replacement Kimi Antonelli clinched the drivers’ title with 442 points, while George Russell finished third (294). \"If you analyse it like this, it was a mistake for him,\" Steiner added, before smiling: \"But then we wouldn't have Kimi Antonelli. Think about that one.\""
-     ],
-     "leadKo": [
-      "\"아주 분명하다고 말하고 싶습니다. 메르세데스가 어디에 있는지, 페라리가 어디에 있는지 보세요.\" Guenther Steiner는 The Red Flags Podcast에서 Lewis Hamilton이 Maranello로 전환한 것을 실수로 낙인찍는 데 5초도 채 걸리지 않았습니다. 이는 2026년에 7회 챔피언이 Charles Leclerc를 상대로 역전된 이후에도 마찬가지였습니다.",
-      "Steiner의 점수판 주장은 피하기 어렵습니다. 해밀턴이 브래클리를 떠난 지 2년 후, 메르세데스는 736점으로 2026 컨스트럭터 챔피언십에서 2위 페라리(545점)를 191점 차로 따돌렸습니다.",
-      "해밀턴이 기록적인 8위 왕관을 노리는 상황에서 더 나쁜 것은 그의 10대 교체 선수인 키미 안토넬리(Kimi Antonelli)가 442점으로 드라이버 타이틀을 차지했고, 조지 러셀(George Russell)은 3위(294점)를 차지했습니다. \"이렇게 분석한다면 그 사람에게는 실수였습니다.\"라고 Steiner는 덧붙이며 미소를 지었습니다. \"하지만 그렇다면 키미 안토넬리는 없을 것입니다. 저 사람을 생각해 보세요.\""
      ]
     }
    ]
