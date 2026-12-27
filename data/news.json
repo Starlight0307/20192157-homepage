@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-26T20:57:29+00:00",
+ "updated": "2026-12-27T07:21:33+00:00",
  "failed": [
-  "report"
+  "report",
+  "video"
  ],
  "tabs": {
   "report": {
@@ -1832,6 +1833,8 @@
      "date": "2026-12-26T20:00:04+00:00",
      "author": "",
      "id": "347e9ea680",
+     "titleKo": "Bernie Collins는 Laurent Mekies가 Red Bull의 운명을 변화시킨 공로를 인정합니다",
+     "descKo": "토토 울프(Toto Wolff)는 메르세데스를 다시 포뮬러 1 챔피언십 더블로 이끌었지만, 스카이 스포츠 F1이 시즌 말 감독직을 내렸을 때 그의 이름은 단 한 표도 얻지 못했습니다.",
      "lead": [
       "Toto Wolff has just guided Mercedes back to a Formula 1 championship double, yet his name did not draw a single vote when Sky Sports F1 handed out its end-of-season managerial prize.",
       "Asked on the F1 Show Season Review Podcast to name her team principal of the year, former Aston Martin head of race strategy Bernie Collins went straight to Milton Keynes: \"I'm going to say Laurent Mekies.\"",
@@ -1841,9 +1844,7 @@
       "토토 울프(Toto Wolff)는 메르세데스를 다시 포뮬러 1 챔피언십 더블로 이끌었지만 스카이 스포츠 F1(Sky Sports F1)이 시즌 종료 경영 상을 수여했을 때 그의 이름은 단 한 표도 얻지 못했습니다.",
       "F1 쇼 시즌 리뷰 팟캐스트에서 올해의 팀장을 지명해 달라는 요청을 받은 전 Aston Martin 경주 전략 책임자인 Bernie Collins는 곧바로 Milton Keynes에게 이렇게 말했습니다. \"저는 Laurent Mekies라고 하겠습니다.\"",
       "콜린스의 투표는 피해 통제에 관한 것이었습니다. 2025년 7월 9일에 Racing Bulls에서 Christian Horner를 대신하여 CEO 겸 팀장으로 승진했습니다. 오랜 고문이었던 Helmut Marko가 6개월 후 퇴사하기 전인 Mekies는 추측에 휩싸인 조직에 들어섰습니다."
-     ],
-     "titleKo": "Bernie Collins는 Laurent Mekies가 Red Bull의 운명을 변화시킨 공로를 인정합니다",
-     "descKo": "토토 울프(Toto Wolff)는 메르세데스를 다시 포뮬러 1 챔피언십 더블로 이끌었지만, 스카이 스포츠 F1이 시즌 말 감독직을 내렸을 때 그의 이름은 단 한 표도 얻지 못했습니다."
+     ]
     },
     {
      "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
@@ -1853,6 +1854,8 @@
      "date": "2026-12-26T17:48:12+00:00",
      "author": "",
      "id": "90912cdd8f",
+     "titleKo": "Karun Chandhok은 Lando Norris와의 Oscar Piastri의 McLaren 타이틀 싸움이 어디서 시작되었는지 확인합니다.",
+     "descKo": "2025년 타이틀전이 끝날 무렵 오스카 피아스트리와 란도 노리스가 승점 13점으로 차이가 났습니다. 12개월 후, 그 마진은 84포인트로 폭발했고, 스카이 스포츠 F1 쇼 시즌에서는…",
      "lead": [
       "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight. Twelve months later, that margin exploded to 84 points - and on the Sky Sports F1 Show Season Review Podcast , Karun Chandhok pinpointed exactly where McLaren ’s intra-team battle broke open.",
       "\"Earlier in the year, he was a long way off on the Sundays,\" Chandhok said, reading straight from his season notebook. \"Miami - I wrote down - 24 seconds, Spain 35 seconds off Lando, Holland as well, 32 seconds. These are not small gaps in the race.\"",
@@ -1862,9 +1865,7 @@
       "2025년 타이틀전이 끝날 무렵 오스카 피아스트리와 란도 노리스가 승점 13점으로 차이가 났습니다. 12개월 후, 그 마진은 84점으로 폭발했고, Sky Sports F1 쇼 시즌 리뷰 팟캐스트에서 Karun Chandhok은 McLaren의 팀 내 전투가 시작된 지점을 정확히 지적했습니다.",
       "\"올해 초, 그는 일요일에 먼 길을 떠났습니다.\"라고 Chandok은 시즌 노트를 직접 읽으면서 말했습니다. \"마이애미 - 24초, 스페인은 란도에서 35초, 네덜란드도 32초라고 기록했습니다. 이는 경주에서 작은 격차가 아닙니다.\"",
       "공식 타이밍은 모든 숫자를 뒷받침합니다. 5월 3일 마이애미에서 Piatri는 2위인 Norris보다 23.828초 뒤진 3위를 차지했습니다. 6주 후 바르셀로나-카탈루냐 경기에서 그는 3위 노리스를 34.942초 앞지르며 5위를 기록했습니다."
-     ],
-     "titleKo": "Karun Chandhok은 Lando Norris와의 Oscar Piastri의 McLaren 타이틀 싸움이 어디서 시작되었는지 확인합니다.",
-     "descKo": "2025년 타이틀전이 끝날 무렵 오스카 피아스트리와 란도 노리스가 승점 13점으로 차이가 났습니다. 12개월 후, 그 마진은 84포인트로 폭발했고, 스카이 스포츠 F1 쇼 시즌에서는…"
+     ]
     },
     {
      "title": "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings",
