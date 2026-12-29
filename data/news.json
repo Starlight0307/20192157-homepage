@@ -1,9 +1,7 @@
 {
- "updated": "2026-12-29T03:46:01+00:00",
+ "updated": "2026-12-29T12:44:58+00:00",
  "failed": [
-  "report",
-  "column",
-  "video"
+  "report"
  ],
  "tabs": {
   "report": {
@@ -1827,6 +1825,132 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Sepang denies talks over hosting F1’s 2027 season opener",
+     "desc": "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain. Reports from…",
+     "link": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/0qgKpWBY/s6/lewis-hamilton-ferrari-a10885434-b708-2.jpg",
+     "date": "2026-12-29T12:39:40+00:00",
+     "author": "",
+     "id": "5e5ece3f68",
+     "lead": [
+      "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain.",
+      "Reports from European outlets in recent days had suggested that Liberty Media had asked Sepang’s organisers to remain on standby due to the questions over whether Bahrain will be able to stage its events at the start of the year.",
+      "But in a statement issued on Tuesday, the circuit said there were no plans in place."
+     ],
+     "leadKo": [
+      "세팡 인터내셔널 서킷(Sepang International Circuit)은 2027년 포뮬러 1 시즌 개막전을 주최하거나 바레인으로부터 프리시즌 테스트를 인수하기 위한 협상이 진행 중이라는 사실을 부인했습니다.",
+      "최근 유럽 언론의 보도에 따르면 리버티 미디어는 바레인이 연초에 행사를 개최할 수 있을지에 대한 의문으로 인해 세팡의 주최측에 대기 상태를 유지하도록 요청한 것으로 나타났습니다.",
+      "그러나 화요일에 발표된 성명에서 순회회는 아무런 계획도 없다고 밝혔다."
+     ],
+     "titleKo": "세팡, F1의 2027년 시즌 개막전 개최 논의 거부",
+     "descKo": "세팡 인터내셔널 서킷(Sepang International Circuit)은 2027년 포뮬러 1 시즌 개막전을 주최하거나 바레인으로부터 프리시즌 테스트를 인수하기 위한 협상이 진행 중이라는 사실을 부인했습니다. 보고서는…"
+    },
+    {
+     "title": "Bruno Senna on missing out on Brawn’s title-winning F1 seat: “You have to take the gambles”",
+     "desc": "Former Formula 1 driver Bruno Senna has recalled how he came close to a seat with the team that went on to win the 2009 world championship. After finishing as runner-up in GP2 in…",
+     "link": "https://www.motorsport.com/f1/news/bruno-senna-on-missing-out-on-brawns-title-winning-f1-seat-you-have-to-take-the-gambles/10885425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/6D1wQR90/s6/1-rebellion-racing-rebellion-r-a10885425-b708-2.jpg",
+     "date": "2026-12-29T12:08:31+00:00",
+     "author": "",
+     "id": "d3e867735c",
+     "lead": [
+      "Former Formula 1 driver Bruno Senna has recalled how he came close to a seat with the team that went on to win the 2009 world championship.",
+      "After finishing as runner-up in GP2 in 2008, the Brazilian tested for Honda at Barcelona at the end of that year, and was in the running for a race seat alongside Jenson Button for 2009.",
+      "Speaking to Jodie Kidd on her Kidd in a Sweet Shop YouTube channel, Senna said getting the test had been a struggle in itself, as he was not managed by an established F1 figure."
+     ],
+     "leadKo": [
+      "전 포뮬러 1 드라이버 브루노 세나는 2009년 월드 챔피언십 우승팀에 합류하게 된 과정을 회상했습니다.",
+      "2008년 GP2에서 준우승을 차지한 브라질 선수는 그해 말 바르셀로나에서 Honda 테스트를 거쳤고 2009년에는 Jenson Button과 함께 레이스 시트를 놓고 경쟁했습니다.",
+      "Senna는 자신의 Kidd in a Sweet Shop YouTube 채널에서 Jodie Kidd와 대화하면서 자신이 확립된 F1 인물의 관리를 받지 않았기 때문에 테스트를 받는 것 자체가 힘든 일이었다고 말했습니다."
+     ],
+     "titleKo": "Brawn의 타이틀 우승 F1 자리를 놓친 Bruno Senna: “도박을 해야 합니다”",
+     "descKo": "전 포뮬러 1 드라이버 브루노 세나는 2009년 월드 챔피언십 우승팀에 합류하게 된 과정을 회상했습니다. GP2 준우승 후…"
+    },
+    {
+     "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
+     "desc": "The 2027 season marks the 50th anniversary of one of F1's oldest teams. Williams turns 50 on 8 February, a moment it will mark with a fan event in London dubbed W50 Live. Williams…",
+     "link": "https://www.motorsport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885390/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
+     "date": "2026-12-29T11:54:39+00:00",
+     "author": "",
+     "id": "02a1341a1e",
+     "lead": [
+      "The 2027 season marks the 50th anniversary of one of F1's oldest teams.",
+      "Williams turns 50 on 8 February, a moment it will mark with a fan event in London dubbed W50 Live.",
+      "Williams is celebrating its half-century milestone with mixed emotions. The team Sir Frank Williams and Patrick Head built from humble beginnings became one of the most successful outfits in F1. Williams collected nine constructors' titles, seven drivers' championships and 114 race wins so far."
+     ],
+     "leadKo": [
+      "2027년 시즌은 F1의 가장 오래된 팀 중 하나가 탄생한 지 50주년이 되는 해입니다.",
+      "윌리엄스는 2월 8일에 50세가 되는데, 이 순간은 런던에서 W50 Live라는 팬 이벤트로 기념될 예정입니다.",
+      "윌리엄스는 반세기의 이정표를 복잡한 감정으로 축하하고 있습니다. 프랭크 윌리엄스 경(Sir Frank Williams)과 패트릭 헤드(Patrick Head)가 소박하게 시작하여 만든 팀은 F1에서 가장 성공적인 팀 중 하나가 되었습니다. Williams는 지금까지 9개의 컨스트럭터 타이틀, 7개의 드라이버 챔피언십, 114개의 레이스 우승을 획득했습니다."
+     ],
+     "titleKo": "윌리엄스의 50번째 축하 행사가 자부심과 죄책감의 이상한 혼합이 될 이유",
+     "descKo": "2027년 시즌은 F1의 가장 오래된 팀 중 하나가 탄생한 지 50주년이 되는 해입니다. 윌리엄스는 2월 8일에 50세가 되는데, 이 순간은 런던에서 W50 Live라는 팬 이벤트로 기념될 예정입니다. 윌리엄스…"
+    },
+    {
+     "title": "Zak Brown puts McLaren Speedtail production prototype up for sale",
+     "desc": "McLaren Racing CEO Zak Brown is selling his McLaren Speedtail, which he turned heads in when he pulled up to the Silverstone paddock for the 2025 British Grand Prix weekend. The…",
+     "link": "https://www.motorsport.com/f1/news/zak-brown-puts-mclaren-speedtail-production-prototype-up-for-sale/10885415/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/6l9rEnN0/s6/zak-brown-mclaren-a10885415-b708-2.jpg",
+     "date": "2026-12-29T11:50:05+00:00",
+     "author": "",
+     "id": "3880ad17d8",
+     "lead": [
+      "McLaren Racing CEO Zak Brown is selling his McLaren Speedtail, which he turned heads in when he pulled up to the Silverstone paddock for the 2025 British Grand Prix weekend.",
+      "The car is chassis 990009, better known as Production Prototype 1, or PP1. It has been listed by Tom Hartley Jnr , which says it is selling the car directly on Brown’s behalf. No price is given, with the 2019 car listed as price on application.",
+      "“Production Prototype 1 [PP1] is a particularly significant example of the McLaren Speedtail, having played an important role in the development of the fastest road car McLaren has ever produced. Further enhancing its provenance, it has had just one private owner, Zak Brown, CEO of McLaren Racing, from whom we are delighted to be offering the car directly,” the listing states."
+     ],
+     "leadKo": [
+      "McLaren Racing CEO Zak Brown이 2025 영국 그랑프리 주말을 위해 Silverstone 목장에 차를 세웠을 때 그의 McLaren Speedtail을 판매합니다.",
+      "자동차는 섀시 990009이며 생산 프로토타입 1 또는 PP1로 더 잘 알려져 있습니다. Tom Hartley Jnr이 이 차량을 등록했는데, 그는 Brown을 대신하여 직접 자동차를 판매하고 있다고 말합니다. 가격은 제공되지 않으며 2019년 차량이 신청 시 가격으로 기재되어 있습니다.",
+      "\"생산 프로토타입 1(PP1)은 McLaren Speedtail의 특히 중요한 예로서 McLaren이 지금까지 생산한 가장 빠른 도로용 자동차의 개발에 중요한 역할을 했습니다. 그 출처를 더욱 강화하면서 개인 소유주인 McLaren Racing의 CEO인 Zak Brown이 있었으며 그로부터 직접 자동차를 제공하게 된 것을 기쁘게 생각합니다.\"라고 목록에 명시되어 있습니다."
+     ],
+     "titleKo": "Zak Brown, McLaren Speedtail 생산 프로토타입 판매",
+     "descKo": "McLaren Racing CEO Zak Brown이 2025 영국 그랑프리 주말을 위해 Silverstone 목장에 차를 세웠을 때 그의 McLaren Speedtail을 판매합니다. 그만큼…"
+    },
+    {
+     "title": "Ferrari considers Christian Horner for team chief role despite CEO opposition - Report",
+     "desc": "Ferrari has approached former Red Bull Racing CEO and team principal Christian Horner about its vacant team chief role, but the Briton faces opposition from chief executive…",
+     "link": "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/6l9rvQ10/s6/christian-horner-red-bull-raci-a10885409-b704-2.jpg",
+     "date": "2026-12-29T11:16:50+00:00",
+     "author": "",
+     "id": "7fefe9eb71",
+     "lead": [
+      "Ferrari has approached former Red Bull Racing CEO and team principal Christian Horner about its vacant team chief role, but the Briton faces opposition from chief executive Benedetto Vigna, according to a report.",
+      "BBC Sport reports that Horner is being seriously considered by chairman John Elkann and has the support of vice-chairman Piero Ferrari, son of company founder Enzo Ferrari.",
+      "The Maranello outfit has been without a team principal since Fred Vasseur resigned on 14 December, due to personal circumstances. Vigna is currently in charge on an interim basis."
+     ],
+     "leadKo": [
+      "페라리는 팀의 공석인 최고 직책에 대해 전 레드불 레이싱 CEO이자 팀장인 크리스티안 호너에게 접근했지만, 보고서에 따르면 영국인은 최고 경영자 베네데토 비냐의 반대에 직면했다고 합니다.",
+      "BBC Sport는 John Elkann 회장이 Horner를 심각하게 고려하고 있으며 회사 창립자 Enzo Ferrari의 아들인 Piero Ferrari 부회장의 지원을 받고 있다고 보도했습니다.",
+      "Maranello 팀은 개인 사정으로 인해 Fred Vasseur가 12월 14일 사임한 이후 팀장 없이 지내왔습니다. 현재는 비냐(Vigna)가 임시직을 맡고 있다."
+     ],
+     "titleKo": "페라리, CEO 반대에도 불구하고 크리스티안 호너를 팀 최고 역할로 고려 - 보고서",
+     "descKo": "페라리는 공석인 팀장 역할에 관해 전 레드불 레이싱 CEO이자 팀장인 크리스티안 호너에게 접근했지만, 영국인은 최고경영자의 반대에 부딪혔습니다…"
+    },
+    {
+     "title": "F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel",
+     "desc": "\"It's 'ni'. That means no, it means yes, means in the middle.\" Flavio Briatore perhaps summed up Alpine's season the best when speaking at the Las Vegas Grand Prix weekend. The…",
+     "link": "https://www.motorsport.com/f1/news/f1-2026-recap-alpine-overcomes-controversy-and-turmoil-to-find-light-at-the-end-of-the-tunnel/10884478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/6AlvLDDY/s6/pierre-gasly-alpine.jpg",
+     "date": "2026-12-29T09:04:15+00:00",
+     "author": "",
+     "id": "cb9abe34f2",
+     "lead": [
+      "\"It's 'ni'. That means no, it means yes, means in the middle.\"",
+      "Flavio Briatore perhaps summed up Alpine's season the best when speaking at the Las Vegas Grand Prix weekend.",
+      "The Enstone-based French outfit finished sixth in 2026, 27 points behind fifth-placed Racing Bulls in a year that saw controversy dent Alpine's hopes for a top-five finish, though the points Pierre Gasly lost in the drawn-out aftermath of the contentious Monaco Grand Prix ultimately wouldn't have changed the final outlook."
+     ],
+     "leadKo": [
+      "\"'니'예요. 그건 아니오라는 뜻이고, 그렇다는 뜻이고, 중간에 있다는 뜻이에요.\"",
+      "Flavio Briatore는 라스베거스 그랑프리 주말 연설에서 아마도 알파인 시즌을 최고로 요약했을 것입니다.",
+      "Enstone에 본사를 둔 프랑스 팀은 2026년에 6위를 차지했으며, 1년 만에 5위 Racing Bulls보다 27점 뒤쳐져 논란이 일면서 상위 5위 안에 들겠다는 Alpine의 희망이 무너졌습니다. 하지만 Pierre Gasly가 논란의 여지가 있는 모나코 그랑프리의 여파로 인해 패배한 점수는 궁극적으로 최종 전망을 바꾸지 않았을 것입니다."
+     ],
+     "titleKo": "F1 2026 요약: 알파인은 논란과 혼란을 극복하고 터널 끝에서 빛을 찾았습니다.",
+     "descKo": "\"'니'예요. 그건 아니오라는 뜻이고, 그렇다는 뜻이고, 중간에 있다는 뜻이에요.\" Flavio Briatore는 라스베거스 그랑프리 주말 연설에서 아마도 알파인 시즌을 최고로 요약했을 것입니다. 그만큼…"
+    },
+    {
      "title": "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies",
      "desc": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies…",
      "link": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1834,6 +1958,8 @@
      "date": "2026-12-28T20:25:41+00:00",
      "author": "",
      "id": "00dfeac9f1",
+     "titleKo": "Red Bull은 Max Verstappen과 Laurent Mekies에 이어 두 명의 주요 F1 인물을 추가로 묶었습니다.",
+     "descKo": "레드불은 2026년 안정성을 최우선으로 생각했다. 막스 베르스타펜(Max Verstappen)은 잔드보르트(Zandvoort)에서의 마지막 홈 레이스를 앞두고 2030년말까지 계약 연장을 발표했고, 로랑 메키스(Laurent Mekies)는…",
      "lead": [
       "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed his new deal in October, the team principal is under contract at Red Bull until the end of 2031.",
       "Following the conclusion of the 2026 Formula 1 season, Red Bull has announced contract extensions for two more of its key figures: technical director Pierre Wache and Ben Hodgkinson, who heads up Red Bull Ford Powertrains.",
@@ -1843,9 +1969,7 @@
       "Red Bull은 2026년의 안정성을 최우선으로 생각했습니다. Max Verstappen은 Zandvoort에서의 마지막 홈 레이스를 앞두고 2030년 말까지 계약 연장을 발표했고, Laurent Mekies는 두 달 후에 그 뒤를 따랐습니다. 지난 10월 재계약을 체결한 팀장은 2031년 말까지 레드불과 계약을 맺고 있다.",
       "2026년 포뮬러 1 시즌이 끝난 후, Red Bull은 핵심 인물 두 명(기술 이사 Pierre Wache와 Red Bull Ford Powertrains를 이끄는 Ben Hodgkinson)에 대한 계약 연장을 발표했습니다.",
       "공식적으로 계약 기간이 발표되지는 않았지만 Motorsport.com은 이 거래가 적어도 새로운 10년이 시작될 때까지 서비스를 보장해야 한다는 것을 이해하고 있습니다. 즉, 새로운 계약이 Mekies 및 Verstappen의 계약과 일치한다는 의미입니다."
-     ],
-     "titleKo": "Red Bull은 Max Verstappen과 Laurent Mekies에 이어 두 명의 주요 F1 인물을 추가로 묶었습니다.",
-     "descKo": "레드불은 2026년 안정성을 최우선으로 생각했다. 막스 베르스타펜(Max Verstappen)은 잔드보르트(Zandvoort)에서의 마지막 홈 레이스를 앞두고 2030년말까지 계약 연장을 발표했고, 로랑 메키스(Laurent Mekies)는…"
+     ]
     },
     {
      "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
@@ -1855,6 +1979,8 @@
      "date": "2026-12-28T19:00:04+00:00",
      "author": "",
      "id": "36ad47a9d8",
+     "titleKo": "루이스 해밀턴과 Mission 44는 F1에 다양성 노력을 평가할 데이터가 부족하다고 말합니다.",
+     "descKo": "7회 포뮬러 1 챔피언 루이스 해밀턴은 자신의 미션 44 자선 단체가 챔피언십 시작을 요청하면서 시리즈를 더욱 다양하게 만들기 위해 \"아직 해야 할 일이 많다\"고 말했습니다.",
      "lead": [
       "Seven-time Formula 1 champion Lewis Hamilton has said there is \"much still to do\" to make the series more diverse, as his Mission 44 charity called on the championship to start measuring whether its efforts are working.",
       "The charity published a report to mark five years since it was launched by the Ferrari driver in 2021. The report noted the steps that have already been taken, but said the championship did not have the data to show the difference those changes had made.",
@@ -1864,9 +1990,7 @@
       "7회 포뮬러 1 챔피언 루이스 해밀턴은 자신의 미션 44 자선 단체가 챔피언십에 노력이 효과가 있는지 측정을 시작할 것을 요청하면서 시리즈를 더욱 다양하게 만들기 위해 \"아직 해야 할 일이 많다\"고 말했습니다.",
       "자선단체는 2021년 페라리 드라이버가 출시한 지 5주년을 기념하는 보고서를 발표했다. 보고서는 이미 취해진 조치를 언급했지만 챔피언십은 그러한 변화가 가져온 차이를 보여줄 데이터가 없다고 말했다.",
       "임무 44는 F1이 누가 합류하고, 누가 승진하고, 누가 남는지 측정하고 모범 사례를 인식하기를 원합니다. 또한 F1 비용 한도에서 사람에 대한 투자를 제외하고 인재 파이프라인에 자금을 집중적으로 투자하고 매년 제공되는 유료 장소가 공개되도록 요구합니다."
-     ],
-     "titleKo": "루이스 해밀턴과 Mission 44는 F1에 다양성 노력을 평가할 데이터가 부족하다고 말합니다.",
-     "descKo": "7회 포뮬러 1 챔피언 루이스 해밀턴은 자신의 미션 44 자선 단체가 챔피언십 시작을 요청하면서 시리즈를 더욱 다양하게 만들기 위해 \"아직 해야 할 일이 많다\"고 말했습니다."
+     ]
     },
     {
      "title": "Laurent Mekies credited with bringing calm and harmony to Red Bull",
@@ -1876,6 +2000,8 @@
      "date": "2026-12-28T18:00:03+00:00",
      "author": "",
      "id": "53cf686568",
+     "titleKo": "Laurent Mekies는 Red Bull에 차분함과 조화를 가져온 공로를 인정받았습니다.",
+     "descKo": "Sky Sports에 따르면 Red Bull 팀장 Laurent Mekies는 그의 첫 번째 풀 시즌에서 Milton Keynes 팀에 차분함과 \"조화\"를 가져온 공로를 인정받았습니다.",
      "lead": [
       "Red Bull team principal Laurent Mekies has been credited with bringing calm and “harmony” to the Milton Keynes outfit in his first full season in charge, according to Sky Sports F1 lead commentator David Croft.",
       "Mekies replaced Christian Horner in July 2025, and his first full campaign coincided with Red Bull’s debut as an engine manufacturer, in partnership with Ford.",
@@ -1885,135 +2011,7 @@
       "Sky Sports F1 수석 해설자 David Croft에 따르면 Red Bull 팀장 Laurent Mekies는 첫 번째 풀 시즌 담당 Milton Keynes 팀에 차분함과 \"조화\"를 가져온 공로를 인정받았습니다.",
       "Mekies는 2025년 7월 Christian Horner를 대체했으며, 그의 첫 번째 전체 캠페인은 Red Bull이 Ford와 협력하여 엔진 제조업체로 데뷔하는 것과 동시에 이루어졌습니다.",
       "많은 사람들이 어려운 한 해를 예상했지만, 4회 챔피언인 Max Verstappen은 시리즈 역사상 최연소 챔피언이 된 Mercedes의 Kimi Antonelli에 이어 드라이버 챔피언십에서 2위를 차지했습니다. Mercedes가 브라질에서 우승을 차지하면서 Red Bull은 McLaren을 생성자 순위에서 단 한 점 차이로 3위로 앞섰습니다."
-     ],
-     "titleKo": "Laurent Mekies는 Red Bull에 차분함과 조화를 가져온 공로를 인정받았습니다.",
-     "descKo": "Sky Sports에 따르면 Red Bull 팀장 Laurent Mekies는 그의 첫 번째 풀 시즌에서 Milton Keynes 팀에 차분함과 \"조화\"를 가져온 공로를 인정받았습니다."
-    },
-    {
-     "title": "F1 2026 recap: Haas making steps forward despite turmoil",
-     "desc": "Depending on which way you want to analyse Haas' 2026 Formula 1 season, you could say that the team enjoyed a positive run or rather disappointed with its performances. On a…",
-     "link": "https://www.motorsport.com/f1/news/f1-2026-recap-haas-making-steps-forward-despite-turmoil/10884366/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/0R7wmkZ2/s6/oliver-bearman-haas-f1-team-es.jpg",
-     "date": "2026-12-28T17:55:04+00:00",
-     "author": "",
-     "id": "194f4b2c29",
-     "lead": [
-      "Depending on which way you want to analyse Haas' 2026 Formula 1 season, you could say that the team enjoyed a positive run or rather disappointed with its performances.",
-      "On a positive note, the American-owned outfit made its now-typical fast start out of the blocks, proving its ability to manufacture a strong package at the beginning of the season. This was evidenced by Oliver Bearman's impressive fifth at the Chinese Grand Prix.",
-      "And while results like that helped to establish Haas in the F1 midfield for a third consecutive year, which when taken in context of its backmarker status in the early 2020s has to be seen in a good light."
-     ],
-     "leadKo": [
-      "Haas의 2026 Formula 1 시즌을 어떤 방식으로 분석하느냐에 따라 팀이 긍정적인 성적을 거두었다고 말할 수도 있고 오히려 실망스러웠다고 말할 수도 있습니다.",
-      "긍정적인 점은 미국 소유의 회사가 현재 전형적인 빠른 출발을 보여 시즌 초반에 강력한 패키지를 제조할 수 있는 능력을 입증했다는 것입니다. 이는 중국 그랑프리에서 Oliver Bearman의 인상적인 5번째 득점으로 입증되었습니다.",
-      "그리고 그러한 결과는 Haas가 3년 연속 F1 미드필더로 자리매김하는 데 도움이 되었지만, 이는 2020년대 초반의 백마커 지위라는 맥락에서 볼 때 좋은 시각으로 보아야 합니다."
-     ],
-     "titleKo": "F1 2026 요약: 혼란에도 불구하고 전진하는 Haas",
-     "descKo": "Haas의 2026 Formula 1 시즌을 어떤 방식으로 분석하느냐에 따라 팀이 긍정적인 성적을 거두었다고 말할 수도 있고 오히려 실망스러웠다고 말할 수도 있습니다. 에…"
-    },
-    {
-     "title": "Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time",
-     "desc": "Red Bull Formula 1 driver Isack Hadjar was left delighted after his team-mate and four-time champion Max Verstappen remembered the lap time that earned him his first F1 pole…",
-     "link": "https://www.motorsport.com/f1/news/isack-hadjar-delighted-as-max-verstappen-recalls-his-first-f1-pole-lap-time/10885330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/YWKAW1VY/s6/isack-hadjar-red-bull-racing-a10885330-b707-2.jpg",
-     "date": "2026-12-28T17:00:05+00:00",
-     "author": "",
-     "id": "0ab14725ac",
-     "lead": [
-      "Red Bull Formula 1 driver Isack Hadjar was left delighted after his team-mate and four-time champion Max Verstappen remembered the lap time that earned him his first F1 pole position.",
-      "In a video posted by Red Bull , the pair looked back on their 2026 season together, taking turns to give one-word clues or drawings for moments from the year while the other tried to guess them.",
-      "One fan-submitted prompt asked Verstappen to describe Hadjar’s first pole, which came at the season finale in Abu Dhabi. Rather than draw it, Verstappen simply wrote down Hadjar’s lap time from qualifying."
-     ],
-     "leadKo": [
-      "Red Bull Formula 1 드라이버 Isack Hadjar는 팀 동료이자 4회 챔피언인 Max Verstappen이 자신의 첫 F1 폴 포지션을 획득한 랩 타임을 기억하고 나서 매우 기뻐했습니다.",
-      "레드불(Red Bull)이 게시한 영상에서 두 사람은 함께 2026년 시즌을 되돌아보며 한 해 동안의 순간에 대한 한 단어의 단서나 그림을 교대로 제공하고 다른 한 사람은 그것을 추측하려고 했습니다.",
-      "팬이 제출한 메시지 중 하나는 Verstappen에게 아부다비에서 열린 시즌 피날레에 등장한 Hadjar의 첫 번째 극에 대해 설명해 달라고 요청했습니다. Verstappen은 그림을 그리는 대신 예선에서 Hadjar의 랩 타임을 간단히 기록했습니다."
-     ],
-     "titleKo": "Isack Hadjar는 Max Verstappen이 자신의 첫 F1 폴 랩 기록을 회상하면서 기뻐했습니다.",
-     "descKo": "Red Bull Formula 1 드라이버 Isack Hadjar는 팀 동료이자 4회 챔피언인 Max Verstappen이 자신에게 첫 번째 F1 폴을 안겨준 랩 타임을 기억하고 나서 매우 기뻐했습니다."
-    },
-    {
-     "title": "Bruno Senna: “No reason” a woman can’t be F1 champion",
-     "desc": "Former Formula 1 driver Bruno Senna has spoken about the possibility of a future female F1 champion. No woman has started a grand prix since Lella Lombardi in 1976. F1 Academy…",
-     "link": "https://www.motorsport.com/f1/news/bruno-senna-no-reason-a-woman-cant-be-f1-champion/10885324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/0k7JKAj0/s6/1-rebellion-racing-rebellion-r-a10885324-b708-2.jpg",
-     "date": "2026-12-28T16:22:06+00:00",
-     "author": "",
-     "id": "42de37ded5",
-     "lead": [
-      "Former Formula 1 driver Bruno Senna has spoken about the possibility of a future female F1 champion.",
-      "No woman has started a grand prix since Lella Lombardi in 1976. F1 Academy managing director Susie Wolff was the last female driver to take part in an F1 race weekend when she drove for Williams during a practice session at the 2015 British Grand Prix.",
-      "Speaking to Jodie Kidd on her Kidd in a Sweet Shop YouTube channel, Senna was asked whether he expects to see a woman race a full season in F1."
-     ],
-     "leadKo": [
-      "전 F1 드라이버 브루노 세나는 미래의 여성 F1 챔피언의 가능성에 대해 말했습니다.",
-      "1976년 Lella Lombardi 이후 어떤 여성도 그랑프리에 출전하지 않았습니다. F1 아카데미 상무이사인 Susie Wolff는 2015년 영국 그랑프리에서 연습 세션 동안 Williams를 위해 운전했을 때 F1 경주 주말에 참가한 마지막 여성 드라이버였습니다.",
-      "Senna는 Kidd in a Sweet Shop YouTube 채널에서 Jodie Kidd와 대화하면서 F1에서 전체 시즌 동안 여성 경주를 볼 수 있을지에 대한 질문을 받았습니다."
-     ],
-     "titleKo": "브루노 세나: 여자가 F1 챔피언이 될 수 없는 이유는 없다",
-     "descKo": "전 F1 드라이버 브루노 세나는 미래의 여성 F1 챔피언의 가능성에 대해 말했습니다. 1976년 렐라 롬바르디 이후 그랑프리를 시작한 여성은 없다. F1 아카데미…"
-    },
-    {
-     "title": "Ex-Ferrari academy boss clears up rumours Maranello “missed” Kimi Antonelli",
-     "desc": "Watching Bologna-born Kimi Antonelli deliver Italy’s first Formula 1 drivers’ championship since Alberto Ascari in 1953 - wearing Mercedes silver instead of Ferrari red - has left…",
-     "link": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6lmAx440/s6/andrea-kimi-antonelli-mercedes-a10885246-b704-2.jpg",
-     "date": "2026-12-28T15:00:03+00:00",
-     "author": "",
-     "id": "100e97f3ba",
-     "lead": [
-      "Watching Bologna-born Kimi Antonelli deliver Italy’s first Formula 1 drivers’ championship since Alberto Ascari in 1953 - wearing Mercedes silver instead of Ferrari red - has left plenty of fans asking how Maranello let a generational local talent slip through its fingers.",
-      "On the Il Fienile podcast , former Ferrari Driver Academy director Massimo Rivola tackled that narrative head-on.",
-      "Asked by host Luca Zaia whether Ferrari’s junior programme simply failed to recognise Antonelli - or lacked the structure to develop him - Rivola, who ran the academy from 2016 to 2018 before becoming Aprilia Racing’s MotoGP CEO, pointed straight at the calendar."
-     ],
-     "leadKo": [
-      "볼로냐 태생의 키미 안토넬리(Kimi Antonelli)가 1953년 알베르토 아스카리(Alberto Ascari) 이후 이탈리아 최초의 포뮬러 1 드라이버 챔피언십을 선보이면서 페라리 레드 대신 메르세데스 실버를 착용하는 모습을 지켜보는 많은 팬들은 마라넬로가 어떻게 한 세대의 현지 재능이 빠져나가도록 했는지 궁금해했습니다.",
-      "Il Fienile 팟캐스트에서 전 Ferrari Driver Academy 이사인 Massimo Rivola가 이 이야기를 정면으로 다루었습니다.",
-      "진행자 Luca Zaia가 페라리의 주니어 프로그램이 단지 안토넬리를 인식하지 못한 것인지, 아니면 그를 발전시킬 수 있는 구조가 부족한 것인지 묻는 질문에, Aprilia Racing의 MotoGP CEO가 되기 전 2016년부터 2018년까지 아카데미를 운영했던 Rivola는 달력을 똑바로 지적했습니다."
-     ],
-     "titleKo": "전 페라리 아카데미 사장은 마라넬로가 키미 안토넬리를 '놓쳤다'는 소문을 일축했다",
-     "descKo": "볼로냐 태생의 키미 안토넬리(Kimi Antonelli)가 1953년 알베르토 아스카리(Alberto Ascari) 이후 페라리 레드 대신 메르세데스 실버를 입고 이탈리아 최초의 포뮬러 1 드라이버 챔피언십을 달성하는 모습을 지켜보는 것은…"
-    },
-    {
-     "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac",
-     "desc": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some regard…",
-     "link": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/01QNodQ0/s6/sergio-perez-cadillac-racing.jpg",
-     "date": "2026-12-28T15:00:03+00:00",
-     "author": "",
-     "id": "8be9c4667b",
-     "lead": [
-      "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some regard and found their teams unsympathetic.",
-      "Sergio Perez won five grands prix with Red Bull but was dropped at the end of 2024 after a season wrestling with the recalcitrant RB20 yielded just one GP podium finish.",
-      "Speaking to select media including Motorsport.com, Perez expanded on several comments he’s made throughout this season about how his return to F1 with Cadillac has enabled him to show what he believes is his true potential."
-     ],
-     "leadKo": [
-      "조지 워싱턴이 널리 인용한 “나쁜 동료와 함께 있는 것보다 혼자 있는 것이 낫다”는 말은 어떤 면에서 어려움을 겪고 팀이 동정심이 없다고 생각하는 모든 포뮬러 1 드라이버들에게 교훈이 되어야 합니다.",
-      "Sergio Perez는 Red Bull과 함께 5번의 그랑프리를 획득했지만 완강한 RB20과의 시즌 레슬링에서 GP 포디엄을 단 한 번만 마친 후 2024년 말에 탈락했습니다.",
-      "Motorsport.com을 포함한 일부 미디어와의 인터뷰에서 Perez는 이번 시즌 내내 Cadillac과 함께 F1으로 복귀하여 자신이 믿는 진정한 잠재력을 보여줄 수 있었던 방법에 대해 몇 가지 논평을 확장했습니다."
-     ],
-     "titleKo": "Sergio Perez가 Cadillac에서 배울 것이라고 기대하지 않았던 중요한 교훈",
-     "descKo": "조지 워싱턴이 널리 인용한 “나쁜 동료와 함께 있는 것보다 혼자 있는 것이 낫다”는 말은 어떤 면에서 어려움을 겪고 있는 모든 포뮬러 1 드라이버들에게 교훈이 되어야 합니다."
-    },
-    {
-     "title": "Stefano Domenicali says F1 movie sequel is already being made with different projects following",
-     "desc": "A year after the Formula 1 CEO asked for patience, Stefano Domenicali has put a date on the follow-up to the F1 movie. The Italian has confirmed that a sequel to the Hollywood hit…",
-     "link": "https://www.motorsport.com/f1/news/domenicali-says-f1-movie-sequel-is-already-being-made-with-different-projects-following/10885291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6l9roDK0/s6/silvia-colombo-and-stefano-dom-a10885291-b708-2.jpg",
-     "date": "2026-12-28T14:05:02+00:00",
-     "author": "",
-     "id": "771d1cf0d3",
-     "lead": [
-      "A year after the Formula 1 CEO asked for patience, Stefano Domenicali has put a date on the follow-up to the F1 movie.",
-      "The Italian has confirmed that a sequel to the Hollywood hit starring Brad Pitt and Damson Idris is currently being put together. Talking to Myrta Merlino on Myrta Confidential , he said the following on the project, translated from Italian.",
-      "“It’s a film that was a huge success last year and that allowed us to enter a new dimension,” Domenicali said."
-     ],
-     "leadKo": [
-      "Formula 1 CEO가 인내심을 요청한 지 1년 후, Stefano Domenicali는 F1 영화의 후속작 날짜를 정했습니다.",
-      "이탈리아인은 브래드 피트와 댐슨 이드리스가 주연을 맡은 할리우드 히트작의 속편이 현재 제작 중임을 확인했습니다. Myrta Confidential에서 Myrta Merlino와 대화하면서 그는 프로젝트에 대해 이탈리아어로 번역된 다음과 같은 말을 했습니다.",
-      "도메니칼리는 “지난해 큰 성공을 거둔 영화로 우리가 새로운 차원으로 진입할 수 있게 해줬다”고 말했다."
-     ],
-     "titleKo": "Stefano Domenicali는 F1 영화 속편이 이미 다음과 같은 다른 프로젝트로 제작되고 있다고 말했습니다.",
-     "descKo": "Formula 1 CEO가 인내심을 요청한 지 1년 후, Stefano Domenicali는 F1 영화의 후속작 날짜를 정했습니다. 이탈리아인이 헐리우드 히트작의 속편을 제작한다고 확인했습니다."
+     ]
     }
    ]
   },
@@ -2022,6 +2020,27 @@
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
     {
+     "title": "Our verdict on the worst moment of F1 2026",
+     "desc": "What's the worst moment of F1 2026? We asked our team, here's what they said",
+     "link": "https://www.the-race.com/formula-1/our-verdict-on-the-worst-moment-of-f1-2026/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1399513_HiRes.jpg",
+     "date": "2026-12-29T10:19:07+00:00",
+     "author": "The Race Team",
+     "id": "b25e7ffa03",
+     "lead": [
+      "After they shared their best moment of F1 2026 , we asked our team for their worst moment of the year.",
+      "Pre-season testing, Bahrain, and watching the onboard of Lando Norris setting the fastest lap of the first day of the first official test of 2026.",
+      "I was horrified when I saw that car go through the high-speed turns and heard the engine powering down while he was on full throttle..."
+     ],
+     "leadKo": [
+      "그들이 F1 2026의 최고의 순간을 공유한 후, 우리는 우리 팀에게 올해 최악의 순간을 물었습니다.",
+      "프리시즌 테스트, 바레인, 그리고 2026년 첫 번째 공식 테스트 첫날 가장 빠른 랩을 설정하는 Lando Norris의 탑승 모습을 지켜봅니다.",
+      "그 차가 고속 회전을 하는 것을 보고, 그가 풀 스로틀을 하고 있는 동안 엔진이 꺼지는 소리를 들었을 때 나는 겁에 질렸습니다..."
+     ],
+     "titleKo": "F1 2026의 최악의 순간에 대한 우리의 평가",
+     "descKo": "F1 2026의 최악의 순간은 언제인가요? 우리 팀에 물었고 그들이 말한 내용은 다음과 같습니다."
+    },
+    {
      "title": "Bidding wars and mid-season exits: The true cost of an F2 seat",
      "desc": "As Lando Norris's team prepares to join F2, driver selection is among its most pressing priorities. But how does a team pick a driver - and what are the costs?",
      "link": "https://www.the-race.com/business/bidding-wars-mid-season-exits-true-cost-f2-seat/",
@@ -2029,6 +2048,8 @@
      "date": "2026-12-28T09:55:31+00:00",
      "author": "Samarth Kanal",
      "id": "8a15deb651",
+     "titleKo": "입찰 전쟁과 시즌 중반 종료: F2 좌석의 실제 비용",
+     "descKo": "Lando Norris의 팀이 F2 합류를 준비하면서 가장 시급한 우선순위 중 하나는 드라이버 선택입니다. 하지만 팀은 드라이버를 어떻게 선택하며 비용은 얼마입니까?",
      "lead": [
       "As Lando Norris's LN4 Fusion team prepares for its 2027 Formula 2 debut, driver selection is among its most pressing priorities - but how does an F2 team choose a driver?",
       "Budget plays a key role, while late-season Formula 1 call-ups and junior-programme affiliations complicate the picture.",
@@ -2038,9 +2059,7 @@
       "Lando Norris의 LN4 Fusion 팀이 2027년 Formula 2 데뷔를 준비하는 동안 드라이버 선택은 가장 시급한 우선순위 중 하나입니다. 그런데 F2 팀이 드라이버를 어떻게 선택합니까?",
       "예산이 중요한 역할을 하는 반면, 시즌 후반의 Formula 1 소집 및 주니어 프로그램 제휴로 인해 상황이 복잡해집니다.",
       "Norris의 팀이 전 Red Bull 주니어인 Oliver Goethe를 첫 번째 F2 드라이버로 발표한 후, 해당 카테고리의 세 번째 전체 캠페인을 앞두고 우리는 베테랑 팀 상사의 통찰력을 바탕으로 F2 재정의 세계를 탐구했습니다."
-     ],
-     "titleKo": "입찰 전쟁과 시즌 중반 종료: F2 좌석의 실제 비용",
-     "descKo": "Lando Norris의 팀이 F2 합류를 준비하면서 가장 시급한 우선순위 중 하나는 드라이버 선택입니다. 하지만 팀은 드라이버를 어떻게 선택하며 비용은 얼마입니까?"
+     ]
     },
     {
      "title": "Untangling a bizarre first Red Bull season",
@@ -2187,27 +2206,6 @@
       "오스카 피아스트리는 2026년에 '발각'되지 않았습니다. 네, 그는 포뮬러원 데뷔 첫 3년 동안 세운 기준에 한참 못 미쳤지만, 규정이 바뀌고 드라이빙 기술 측면에서 목표가 변경될 때 어려움을 겪는 유일한 드라이버는 아닙니다. 그럴 때 중요한 것은 어떻게 대응하느냐입니다.",
       "이 25세 선수가 시즌이 끝날 무렵 적응 과정을 마쳤다고 주장하는 것은 과장하는 것입니다. 그러나 그가 내년 초에 자신의 최고의 기량을 되찾을 수 있을 것이라고 현실적으로 기대할 수 있을 만큼 효과적인 진전을 이뤘다는 것은 분명했습니다. 즉, 마지막 3번의 레이스에서 유망한 페이스를 보여준 후 한 단계 더 나아간다는 전제 하에 말입니다.",
       "피아스트리는 자신의 커리어 전반에 걸쳐 유용했던 드라이빙 스타일이 2026년에 갑자기 통하지 않게 되었다고 자주 이야기했습니다. 저는 시즌 후반에 그와 만나 그가 어떻게 문제를 파악하고, 이를 해결하기 위한 계획을 세우고, 운전석에서의 접근 방식을 바꿨는지 알아보았습니다."
-     ]
-    },
-    {
-     "title": "Gary Anderson's team-by-team F1 2026 review",
-     "desc": "Gary Anderson runs the numbers to see whether F1 teams' end results matched their pure performance potential - and gives his verdict on what he's seen in 2026",
-     "link": "https://www.the-race.com/formula-1/gary-andersons-team-by-team-f1-2026-review/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1455791_HiRes.jpg",
-     "date": "2026-12-22T08:24:00+00:00",
-     "author": "Gary Anderson",
-     "id": "9e7374beba",
-     "titleKo": "게리 앤더슨의 팀별 F1 2026 리뷰",
-     "descKo": "Gary Anderson은 F1 팀의 최종 결과가 순수한 성능 잠재력과 일치하는지 확인하기 위해 숫자를 실행하고 2026년에 그가 본 것에 대한 평결을 제공합니다.",
-     "lead": [
-      "The 2026 Formula 1 season was one of surprises, confusion, team-mate battles and, some of the time, entertainment. There's a lot to unravel when it comes to understanding what we really saw across the year.",
-      "The new-for-2026 hybrid power unit started the season with a whimper. The teams had previously used the MGU-H to spin up the turbo to get boost pressure from a standing start. With that gone, getting off the start line or away from a pitstop was a bit like an old granny going for her weekly shopping.",
-      "On top of that, the harvesting wasn't anywhere near sufficient for the advertised 50/50 split between internal combustion and electrical power. Initially, that led to some interesting overtakes - or should we call them fly-bys? One driver had no battery power left, and another did, only for the roles to be reversed later in the lap, if not more or less immediately."
-     ],
-     "leadKo": [
-      "2026년 포뮬러 1 시즌은 놀라움, 혼란, 팀 동료 전투, 때로는 오락으로 가득했습니다. 우리가 한 해 동안 실제로 본 것을 이해하려면 풀어야 할 것이 많습니다.",
-      "2026년형 신형 하이브리드 동력 장치는 훌쩍훌쩍 시즌을 시작했습니다. 팀은 이전에 MGU-H를 사용하여 터보를 회전시켜 정지 출발에서 부스트 압력을 얻었습니다. 그런 것들이 사라지고 출발선에서 벗어나거나 피트스톱에서 멀어지는 것은 마치 매주 쇼핑을 하러 가는 늙은 할머니와 조금 비슷했습니다.",
-      "게다가, 수확은 내연기관과 전력을 50/50으로 나누는 데 충분하지 않았습니다. 처음에는 이로 인해 몇 가지 흥미로운 추월이 발생했습니다. 아니면 이를 플라이바이라고 불러야 할까요? 한 운전자는 배터리 전원이 남아 있지 않았고 다른 운전자는 즉시는 아니더라도 나중에 랩에서 역할이 바뀌기 위해서만 남았습니다."
      ]
     }
    ]
@@ -2420,7 +2418,7 @@
      "author": "FORMULA 1",
      "videoId": "AEdL5zvVRm8",
      "id": "041fc510ef",
-     "titleKo": "",
+     "titleKo": "상위 100개 온보드 | 2026 시즌 | 카타르항공",
      "descKo": ""
     },
     {
@@ -2432,7 +2430,7 @@
      "author": "FORMULA 1",
      "videoId": "vnwEspcRmQg",
      "id": "9644db9630",
-     "titleKo": "",
+     "titleKo": "피에르가 몬차에서 극을 얻었을 때! 😀",
      "descKo": ""
     },
     {
