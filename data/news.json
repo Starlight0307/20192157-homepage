@@ -1,7 +1,9 @@
 {
- "updated": "2026-12-28T20:53:23+00:00",
+ "updated": "2026-12-29T03:46:01+00:00",
  "failed": [
-  "report"
+  "report",
+  "column",
+  "video"
  ],
  "tabs": {
   "report": {
@@ -1838,12 +1840,12 @@
       "Although no contract lengths have officially been announced, Motorsport.com understands that the deals should secure their services until at least the start of the new decade – meaning their new contracts are in line with those of Mekies and Verstappen."
      ],
      "leadKo": [
-      "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed his new deal in October, the team principal is under contract at Red Bull until the end of 2031.",
-      "Following the conclusion of the 2026 Formula 1 season, Red Bull has announced contract extensions for two more of its key figures: technical director Pierre Wache and Ben Hodgkinson, who heads up Red Bull Ford Powertrains.",
-      "Although no contract lengths have officially been announced, Motorsport.com understands that the deals should secure their services until at least the start of the new decade – meaning their new contracts are in line with those of Mekies and Verstappen."
+      "Red Bull은 2026년의 안정성을 최우선으로 생각했습니다. Max Verstappen은 Zandvoort에서의 마지막 홈 레이스를 앞두고 2030년 말까지 계약 연장을 발표했고, Laurent Mekies는 두 달 후에 그 뒤를 따랐습니다. 지난 10월 재계약을 체결한 팀장은 2031년 말까지 레드불과 계약을 맺고 있다.",
+      "2026년 포뮬러 1 시즌이 끝난 후, Red Bull은 핵심 인물 두 명(기술 이사 Pierre Wache와 Red Bull Ford Powertrains를 이끄는 Ben Hodgkinson)에 대한 계약 연장을 발표했습니다.",
+      "공식적으로 계약 기간이 발표되지는 않았지만 Motorsport.com은 이 거래가 적어도 새로운 10년이 시작될 때까지 서비스를 보장해야 한다는 것을 이해하고 있습니다. 즉, 새로운 계약이 Mekies 및 Verstappen의 계약과 일치한다는 의미입니다."
      ],
-     "titleKo": "",
-     "descKo": ""
+     "titleKo": "Red Bull은 Max Verstappen과 Laurent Mekies에 이어 두 명의 주요 F1 인물을 추가로 묶었습니다.",
+     "descKo": "레드불은 2026년 안정성을 최우선으로 생각했다. 막스 베르스타펜(Max Verstappen)은 잔드보르트(Zandvoort)에서의 마지막 홈 레이스를 앞두고 2030년말까지 계약 연장을 발표했고, 로랑 메키스(Laurent Mekies)는…"
     },
     {
      "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
@@ -1859,12 +1861,12 @@
       "Mission 44 wants F1 to measure who joins, who is promoted and who stays, and to recognise best practice. It also calls for investment in people to be taken out of the F1 cost cap, with money put behind the talent pipeline collectively, and for the paid places offered each year to be published."
      ],
      "leadKo": [
-      "Seven-time Formula 1 champion Lewis Hamilton has said there is \"much still to do\" to make the series more diverse, as his Mission 44 charity called on the championship to start measuring whether its efforts are working.",
-      "The charity published a report to mark five years since it was launched by the Ferrari driver in 2021. The report noted the steps that have already been taken, but said the championship did not have the data to show the difference those changes had made.",
-      "Mission 44 wants F1 to measure who joins, who is promoted and who stays, and to recognise best practice. It also calls for investment in people to be taken out of the F1 cost cap, with money put behind the talent pipeline collectively, and for the paid places offered each year to be published."
+      "7회 포뮬러 1 챔피언 루이스 해밀턴은 자신의 미션 44 자선 단체가 챔피언십에 노력이 효과가 있는지 측정을 시작할 것을 요청하면서 시리즈를 더욱 다양하게 만들기 위해 \"아직 해야 할 일이 많다\"고 말했습니다.",
+      "자선단체는 2021년 페라리 드라이버가 출시한 지 5주년을 기념하는 보고서를 발표했다. 보고서는 이미 취해진 조치를 언급했지만 챔피언십은 그러한 변화가 가져온 차이를 보여줄 데이터가 없다고 말했다.",
+      "임무 44는 F1이 누가 합류하고, 누가 승진하고, 누가 남는지 측정하고 모범 사례를 인식하기를 원합니다. 또한 F1 비용 한도에서 사람에 대한 투자를 제외하고 인재 파이프라인에 자금을 집중적으로 투자하고 매년 제공되는 유료 장소가 공개되도록 요구합니다."
      ],
-     "titleKo": "",
-     "descKo": ""
+     "titleKo": "루이스 해밀턴과 Mission 44는 F1에 다양성 노력을 평가할 데이터가 부족하다고 말합니다.",
+     "descKo": "7회 포뮬러 1 챔피언 루이스 해밀턴은 자신의 미션 44 자선 단체가 챔피언십 시작을 요청하면서 시리즈를 더욱 다양하게 만들기 위해 \"아직 해야 할 일이 많다\"고 말했습니다."
     },
     {
      "title": "Laurent Mekies credited with bringing calm and harmony to Red Bull",
@@ -1880,12 +1882,12 @@
       "Many expected a difficult year, but four-time champion Max Verstappen finished second in the drivers’ championship behind Mercedes' Kimi Antonelli, who became the youngest champion in the history of the series. Red Bull edged McLaren to third in the constructors’ standings by a single point as Mercedes claimed the title in Brazil."
      ],
      "leadKo": [
-      "Red Bull team principal Laurent Mekies has been credited with bringing calm and “harmony” to the Milton Keynes outfit in his first full season in charge, according to Sky Sports F1 lead commentator David Croft.",
-      "Mekies replaced Christian Horner in July 2025, and his first full campaign coincided with Red Bull’s debut as an engine manufacturer, in partnership with Ford.",
-      "Many expected a difficult year, but four-time champion Max Verstappen finished second in the drivers’ championship behind Mercedes' Kimi Antonelli, who became the youngest champion in the history of the series. Red Bull edged McLaren to third in the constructors’ standings by a single point as Mercedes claimed the title in Brazil."
+      "Sky Sports F1 수석 해설자 David Croft에 따르면 Red Bull 팀장 Laurent Mekies는 첫 번째 풀 시즌 담당 Milton Keynes 팀에 차분함과 \"조화\"를 가져온 공로를 인정받았습니다.",
+      "Mekies는 2025년 7월 Christian Horner를 대체했으며, 그의 첫 번째 전체 캠페인은 Red Bull이 Ford와 협력하여 엔진 제조업체로 데뷔하는 것과 동시에 이루어졌습니다.",
+      "많은 사람들이 어려운 한 해를 예상했지만, 4회 챔피언인 Max Verstappen은 시리즈 역사상 최연소 챔피언이 된 Mercedes의 Kimi Antonelli에 이어 드라이버 챔피언십에서 2위를 차지했습니다. Mercedes가 브라질에서 우승을 차지하면서 Red Bull은 McLaren을 생성자 순위에서 단 한 점 차이로 3위로 앞섰습니다."
      ],
-     "titleKo": "",
-     "descKo": ""
+     "titleKo": "Laurent Mekies는 Red Bull에 차분함과 조화를 가져온 공로를 인정받았습니다.",
+     "descKo": "Sky Sports에 따르면 Red Bull 팀장 Laurent Mekies는 그의 첫 번째 풀 시즌에서 Milton Keynes 팀에 차분함과 \"조화\"를 가져온 공로를 인정받았습니다."
     },
     {
      "title": "F1 2026 recap: Haas making steps forward despite turmoil",
@@ -1901,12 +1903,12 @@
       "And while results like that helped to establish Haas in the F1 midfield for a third consecutive year, which when taken in context of its backmarker status in the early 2020s has to be seen in a good light."
      ],
      "leadKo": [
-      "Depending on which way you want to analyse Haas' 2026 Formula 1 season, you could say that the team enjoyed a positive run or rather disappointed with its performances.",
-      "On a positive note, the American-owned outfit made its now-typical fast start out of the blocks, proving its ability to manufacture a strong package at the beginning of the season. This was evidenced by Oliver Bearman's impressive fifth at the Chinese Grand Prix.",
-      "And while results like that helped to establish Haas in the F1 midfield for a third consecutive year, which when taken in context of its backmarker status in the early 2020s has to be seen in a good light."
+      "Haas의 2026 Formula 1 시즌을 어떤 방식으로 분석하느냐에 따라 팀이 긍정적인 성적을 거두었다고 말할 수도 있고 오히려 실망스러웠다고 말할 수도 있습니다.",
+      "긍정적인 점은 미국 소유의 회사가 현재 전형적인 빠른 출발을 보여 시즌 초반에 강력한 패키지를 제조할 수 있는 능력을 입증했다는 것입니다. 이는 중국 그랑프리에서 Oliver Bearman의 인상적인 5번째 득점으로 입증되었습니다.",
+      "그리고 그러한 결과는 Haas가 3년 연속 F1 미드필더로 자리매김하는 데 도움이 되었지만, 이는 2020년대 초반의 백마커 지위라는 맥락에서 볼 때 좋은 시각으로 보아야 합니다."
      ],
-     "titleKo": "",
-     "descKo": ""
+     "titleKo": "F1 2026 요약: 혼란에도 불구하고 전진하는 Haas",
+     "descKo": "Haas의 2026 Formula 1 시즌을 어떤 방식으로 분석하느냐에 따라 팀이 긍정적인 성적을 거두었다고 말할 수도 있고 오히려 실망스러웠다고 말할 수도 있습니다. 에…"
     },
     {
      "title": "Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time",
@@ -1922,12 +1924,12 @@
       "One fan-submitted prompt asked Verstappen to describe Hadjar’s first pole, which came at the season finale in Abu Dhabi. Rather than draw it, Verstappen simply wrote down Hadjar’s lap time from qualifying."
      ],
      "leadKo": [
-      "Red Bull Formula 1 driver Isack Hadjar was left delighted after his team-mate and four-time champion Max Verstappen remembered the lap time that earned him his first F1 pole position.",
-      "In a video posted by Red Bull , the pair looked back on their 2026 season together, taking turns to give one-word clues or drawings for moments from the year while the other tried to guess them.",
-      "One fan-submitted prompt asked Verstappen to describe Hadjar’s first pole, which came at the season finale in Abu Dhabi. Rather than draw it, Verstappen simply wrote down Hadjar’s lap time from qualifying."
+      "Red Bull Formula 1 드라이버 Isack Hadjar는 팀 동료이자 4회 챔피언인 Max Verstappen이 자신의 첫 F1 폴 포지션을 획득한 랩 타임을 기억하고 나서 매우 기뻐했습니다.",
+      "레드불(Red Bull)이 게시한 영상에서 두 사람은 함께 2026년 시즌을 되돌아보며 한 해 동안의 순간에 대한 한 단어의 단서나 그림을 교대로 제공하고 다른 한 사람은 그것을 추측하려고 했습니다.",
+      "팬이 제출한 메시지 중 하나는 Verstappen에게 아부다비에서 열린 시즌 피날레에 등장한 Hadjar의 첫 번째 극에 대해 설명해 달라고 요청했습니다. Verstappen은 그림을 그리는 대신 예선에서 Hadjar의 랩 타임을 간단히 기록했습니다."
      ],
-     "titleKo": "",
-     "descKo": ""
+     "titleKo": "Isack Hadjar는 Max Verstappen이 자신의 첫 F1 폴 랩 기록을 회상하면서 기뻐했습니다.",
+     "descKo": "Red Bull Formula 1 드라이버 Isack Hadjar는 팀 동료이자 4회 챔피언인 Max Verstappen이 자신에게 첫 번째 F1 폴을 안겨준 랩 타임을 기억하고 나서 매우 기뻐했습니다."
     },
     {
      "title": "Bruno Senna: “No reason” a woman can’t be F1 champion",
@@ -1943,12 +1945,12 @@
       "Speaking to Jodie Kidd on her Kidd in a Sweet Shop YouTube channel, Senna was asked whether he expects to see a woman race a full season in F1."
      ],
      "leadKo": [
-      "Former Formula 1 driver Bruno Senna has spoken about the possibility of a future female F1 champion.",
-      "No woman has started a grand prix since Lella Lombardi in 1976. F1 Academy managing director Susie Wolff was the last female driver to take part in an F1 race weekend when she drove for Williams during a practice session at the 2015 British Grand Prix.",
-      "Speaking to Jodie Kidd on her Kidd in a Sweet Shop YouTube channel, Senna was asked whether he expects to see a woman race a full season in F1."
+      "전 F1 드라이버 브루노 세나는 미래의 여성 F1 챔피언의 가능성에 대해 말했습니다.",
+      "1976년 Lella Lombardi 이후 어떤 여성도 그랑프리에 출전하지 않았습니다. F1 아카데미 상무이사인 Susie Wolff는 2015년 영국 그랑프리에서 연습 세션 동안 Williams를 위해 운전했을 때 F1 경주 주말에 참가한 마지막 여성 드라이버였습니다.",
+      "Senna는 Kidd in a Sweet Shop YouTube 채널에서 Jodie Kidd와 대화하면서 F1에서 전체 시즌 동안 여성 경주를 볼 수 있을지에 대한 질문을 받았습니다."
      ],
-     "titleKo": "",
-     "descKo": ""
+     "titleKo": "브루노 세나: 여자가 F1 챔피언이 될 수 없는 이유는 없다",
+     "descKo": "전 F1 드라이버 브루노 세나는 미래의 여성 F1 챔피언의 가능성에 대해 말했습니다. 1976년 렐라 롬바르디 이후 그랑프리를 시작한 여성은 없다. F1 아카데미…"
     },
     {
      "title": "Ex-Ferrari academy boss clears up rumours Maranello “missed” Kimi Antonelli",
@@ -1964,12 +1966,12 @@
       "Asked by host Luca Zaia whether Ferrari’s junior programme simply failed to recognise Antonelli - or lacked the structure to develop him - Rivola, who ran the academy from 2016 to 2018 before becoming Aprilia Racing’s MotoGP CEO, pointed straight at the calendar."
      ],
      "leadKo": [
-      "Watching Bologna-born Kimi Antonelli deliver Italy’s first Formula 1 drivers’ championship since Alberto Ascari in 1953 - wearing Mercedes silver instead of Ferrari red - has left plenty of fans asking how Maranello let a generational local talent slip through its fingers.",
-      "On the Il Fienile podcast , former Ferrari Driver Academy director Massimo Rivola tackled that narrative head-on.",
-      "Asked by host Luca Zaia whether Ferrari’s junior programme simply failed to recognise Antonelli - or lacked the structure to develop him - Rivola, who ran the academy from 2016 to 2018 before becoming Aprilia Racing’s MotoGP CEO, pointed straight at the calendar."
+      "볼로냐 태생의 키미 안토넬리(Kimi Antonelli)가 1953년 알베르토 아스카리(Alberto Ascari) 이후 이탈리아 최초의 포뮬러 1 드라이버 챔피언십을 선보이면서 페라리 레드 대신 메르세데스 실버를 착용하는 모습을 지켜보는 많은 팬들은 마라넬로가 어떻게 한 세대의 현지 재능이 빠져나가도록 했는지 궁금해했습니다.",
+      "Il Fienile 팟캐스트에서 전 Ferrari Driver Academy 이사인 Massimo Rivola가 이 이야기를 정면으로 다루었습니다.",
+      "진행자 Luca Zaia가 페라리의 주니어 프로그램이 단지 안토넬리를 인식하지 못한 것인지, 아니면 그를 발전시킬 수 있는 구조가 부족한 것인지 묻는 질문에, Aprilia Racing의 MotoGP CEO가 되기 전 2016년부터 2018년까지 아카데미를 운영했던 Rivola는 달력을 똑바로 지적했습니다."
      ],
-     "titleKo": "",
-     "descKo": ""
+     "titleKo": "전 페라리 아카데미 사장은 마라넬로가 키미 안토넬리를 '놓쳤다'는 소문을 일축했다",
+     "descKo": "볼로냐 태생의 키미 안토넬리(Kimi Antonelli)가 1953년 알베르토 아스카리(Alberto Ascari) 이후 페라리 레드 대신 메르세데스 실버를 입고 이탈리아 최초의 포뮬러 1 드라이버 챔피언십을 달성하는 모습을 지켜보는 것은…"
     },
     {
      "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac",
@@ -1985,12 +1987,12 @@
       "Speaking to select media including Motorsport.com, Perez expanded on several comments he’s made throughout this season about how his return to F1 with Cadillac has enabled him to show what he believes is his true potential."
      ],
      "leadKo": [
-      "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some regard and found their teams unsympathetic.",
-      "Sergio Perez won five grands prix with Red Bull but was dropped at the end of 2024 after a season wrestling with the recalcitrant RB20 yielded just one GP podium finish.",
-      "Speaking to select media including Motorsport.com, Perez expanded on several comments he’s made throughout this season about how his return to F1 with Cadillac has enabled him to show what he believes is his true potential."
+      "조지 워싱턴이 널리 인용한 “나쁜 동료와 함께 있는 것보다 혼자 있는 것이 낫다”는 말은 어떤 면에서 어려움을 겪고 팀이 동정심이 없다고 생각하는 모든 포뮬러 1 드라이버들에게 교훈이 되어야 합니다.",
+      "Sergio Perez는 Red Bull과 함께 5번의 그랑프리를 획득했지만 완강한 RB20과의 시즌 레슬링에서 GP 포디엄을 단 한 번만 마친 후 2024년 말에 탈락했습니다.",
+      "Motorsport.com을 포함한 일부 미디어와의 인터뷰에서 Perez는 이번 시즌 내내 Cadillac과 함께 F1으로 복귀하여 자신이 믿는 진정한 잠재력을 보여줄 수 있었던 방법에 대해 몇 가지 논평을 확장했습니다."
      ],
-     "titleKo": "",
-     "descKo": ""
+     "titleKo": "Sergio Perez가 Cadillac에서 배울 것이라고 기대하지 않았던 중요한 교훈",
+     "descKo": "조지 워싱턴이 널리 인용한 “나쁜 동료와 함께 있는 것보다 혼자 있는 것이 낫다”는 말은 어떤 면에서 어려움을 겪고 있는 모든 포뮬러 1 드라이버들에게 교훈이 되어야 합니다."
     },
     {
      "title": "Stefano Domenicali says F1 movie sequel is already being made with different projects following",
@@ -2006,12 +2008,12 @@
       "“It’s a film that was a huge success last year and that allowed us to enter a new dimension,” Domenicali said."
      ],
      "leadKo": [
-      "A year after the Formula 1 CEO asked for patience, Stefano Domenicali has put a date on the follow-up to the F1 movie.",
-      "The Italian has confirmed that a sequel to the Hollywood hit starring Brad Pitt and Damson Idris is currently being put together. Talking to Myrta Merlino on Myrta Confidential , he said the following on the project, translated from Italian.",
-      "“It’s a film that was a huge success last year and that allowed us to enter a new dimension,” Domenicali said."
+      "Formula 1 CEO가 인내심을 요청한 지 1년 후, Stefano Domenicali는 F1 영화의 후속작 날짜를 정했습니다.",
+      "이탈리아인은 브래드 피트와 댐슨 이드리스가 주연을 맡은 할리우드 히트작의 속편이 현재 제작 중임을 확인했습니다. Myrta Confidential에서 Myrta Merlino와 대화하면서 그는 프로젝트에 대해 이탈리아어로 번역된 다음과 같은 말을 했습니다.",
+      "도메니칼리는 “지난해 큰 성공을 거둔 영화로 우리가 새로운 차원으로 진입할 수 있게 해줬다”고 말했다."
      ],
-     "titleKo": "",
-     "descKo": ""
+     "titleKo": "Stefano Domenicali는 F1 영화 속편이 이미 다음과 같은 다른 프로젝트로 제작되고 있다고 말했습니다.",
+     "descKo": "Formula 1 CEO가 인내심을 요청한 지 1년 후, Stefano Domenicali는 F1 영화의 후속작 날짜를 정했습니다. 이탈리아인이 헐리우드 히트작의 속편을 제작한다고 확인했습니다."
     }
    ]
   },
@@ -2033,12 +2035,12 @@
       "After Norris's team announced ex-Red Bull junior Oliver Goethe as its first F2 driver, ahead of what will be his third full campaign in the category, we explored the world of F2 finances with insight from veteran team bosses."
      ],
      "leadKo": [
-      "As Lando Norris's LN4 Fusion team prepares for its 2027 Formula 2 debut, driver selection is among its most pressing priorities - but how does an F2 team choose a driver?",
-      "Budget plays a key role, while late-season Formula 1 call-ups and junior-programme affiliations complicate the picture.",
-      "After Norris's team announced ex-Red Bull junior Oliver Goethe as its first F2 driver, ahead of what will be his third full campaign in the category, we explored the world of F2 finances with insight from veteran team bosses."
+      "Lando Norris의 LN4 Fusion 팀이 2027년 Formula 2 데뷔를 준비하는 동안 드라이버 선택은 가장 시급한 우선순위 중 하나입니다. 그런데 F2 팀이 드라이버를 어떻게 선택합니까?",
+      "예산이 중요한 역할을 하는 반면, 시즌 후반의 Formula 1 소집 및 주니어 프로그램 제휴로 인해 상황이 복잡해집니다.",
+      "Norris의 팀이 전 Red Bull 주니어인 Oliver Goethe를 첫 번째 F2 드라이버로 발표한 후, 해당 카테고리의 세 번째 전체 캠페인을 앞두고 우리는 베테랑 팀 상사의 통찰력을 바탕으로 F2 재정의 세계를 탐구했습니다."
      ],
-     "titleKo": "",
-     "descKo": ""
+     "titleKo": "입찰 전쟁과 시즌 중반 종료: F2 좌석의 실제 비용",
+     "descKo": "Lando Norris의 팀이 F2 합류를 준비하면서 가장 시급한 우선순위 중 하나는 드라이버 선택입니다. 하지만 팀은 드라이버를 어떻게 선택하며 비용은 얼마입니까?"
     },
     {
      "title": "Untangling a bizarre first Red Bull season",
