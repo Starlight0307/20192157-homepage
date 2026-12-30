@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:54:47+00:00",
+ "updated": "2026-12-30T09:29:27+00:00",
  "failed": [
   "report"
  ],
@@ -1825,6 +1825,27 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Red Bull explains what was behind Max Verstappen's mysterious issue in 2026",
+     "desc": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke…",
+     "link": "https://www.motorsport.com/f1/news/red-bull-explains-what-was-behind-max-verstappens-mysterious-issue-in-2026/10885524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2y7Qzyg6/s6/max-verstappen-red-bull-racing.jpg",
+     "date": "2026-12-30T09:09:04+00:00",
+     "author": "",
+     "id": "fdaf520ce6",
+     "lead": [
+      "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke about it openly after qualifying at Monza, for example.",
+      "The Dutchman explained that the performance of his RB22 would sometimes deteriorate over the course of a session or race, particularly at the rear of the car. He could not say much more about it at the time, although it proved to be a persistent issue.",
+      "The problem was mentioned less frequently towards the end of the year, but when Motorsport.com asked Pierre Wache during an exclusive end-of-season interview whether that meant the issue had been resolved, the technical director replied: \"No, it's not gone. It's not gone, he's just not complaining about it.\""
+     ],
+     "leadKo": [
+      "많이 논의된 Formula 1 규정과 관련된 어려움 외에도 2026년 Red Bull에서는 자동차 성능 저하라는 주제가 반복적으로 등장했습니다. 예를 들어 Max Verstappen은 Monza에서 예선을 통과한 후 이에 대해 공개적으로 말했습니다.",
+      "더치맨은 자신의 RB22의 성능이 세션이나 경주 중에 특히 차량 뒤쪽에서 저하되는 경우가 있다고 설명했습니다. 그는 그 당시에 그것에 대해 더 이상 말할 수 없었지만 그것이 지속적인 문제임이 입증되었습니다.",
+      "이 문제는 연말로 갈수록 자주 언급되지 않았지만, Motorsport.com이 시즌 종료 독점 인터뷰에서 Pierre Wache에게 이것이 문제가 해결되었음을 의미하는지 물었을 때 기술 이사는 \"아니요, 사라진 것이 아닙니다. 사라진 것이 아닙니다. 그는 단지 그것에 대해 불평하지 않는 것뿐입니다.\"라고 대답했습니다."
+     ],
+     "titleKo": "Red Bull은 2026년 Max Verstappen의 신비한 문제 뒤에 무엇이 있었는지 설명합니다.",
+     "descKo": "많이 논의된 Formula 1 규정과 관련된 어려움 외에도 2026년 Red Bull에서는 자동차 성능 저하라는 주제가 반복적으로 등장했습니다. Max Verstappen은 다음과 같이 말했습니다."
+    },
+    {
      "title": "How Formula 1's drivers spent Christmas during the winter shutdown",
      "desc": "With Formula 1’s factories locked down under the FIA’s mandatory 24 December–1 January winter shutdown before work resumes 2 January, ahead of Bahrain pre-season testing, the grid…",
      "link": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1832,6 +1853,8 @@
      "date": "2026-12-29T23:18:22+00:00",
      "author": "",
      "id": "c60d30c5a4",
+     "titleKo": "포뮬러 1 드라이버들이 겨울 셧다운 기간 동안 크리스마스를 보낸 방법",
+     "descKo": "바레인 프리시즌 테스트를 앞두고 1월 2일 작업이 재개되기 전 FIA의 의무적인 12월 24일부터 1월 1일까지 겨울 폐쇄 조치에 따라 Formula 1의 공장이 폐쇄되면서 그리드는…",
      "lead": [
       "With Formula 1’s factories locked down under the FIA’s mandatory 24 December–1 January winter shutdown before work resumes 2 January, ahead of Bahrain pre-season testing, the grid made the most of its quietest week of the year.",
       "Here is how F1’s stars spent Christmas 2026.",
@@ -1841,9 +1864,7 @@
       "FIA의 의무적인 12월 24일부터 1월 1일까지의 겨울 폐쇄 조치에 따라 Formula 1의 공장이 폐쇄되면서 바레인 프리시즌 테스트를 앞두고 작업이 재개되는 1월 2일에 그리드는 연중 가장 조용한 한 주를 최대한 활용했습니다.",
       "F1 스타들이 2026년 크리스마스를 보낸 방법은 다음과 같습니다.",
       "키미 안토넬리(메르세데스): 12월 21일 로마에서 교황 레오 14세와 로마에서 이탈리아 총리 조르지아 멜로니를 만나 폭풍처럼 몰아치는 12월을 보낸 후, 20세의 F1 챔피언은 아버지 마르코와 여동생 매기와 함께 집에서 \"모두 즐거운 크리스마스 보내세요. 사랑하는 사람들과 함께 멋진 하루 보내세요\"라는 글을 올리며 메르세데스에게 이상적인 휴가는 파스타와 잠뿐이라고 말했습니다."
-     ],
-     "titleKo": "포뮬러 1 드라이버들이 겨울 셧다운 기간 동안 크리스마스를 보낸 방법",
-     "descKo": "바레인 프리시즌 테스트를 앞두고 1월 2일 작업이 재개되기 전 FIA의 의무적인 12월 24일부터 1월 1일까지 겨울 폐쇄 조치에 따라 Formula 1의 공장이 폐쇄되면서 그리드는…"
+     ]
     },
     {
      "title": "Simone Resta on the choices, doubts and strategies behind Mercedes' title win",
@@ -1991,27 +2012,6 @@
       "윌리엄스는 2월 8일에 50세가 되는데, 이 순간은 런던에서 W50 Live라는 팬 이벤트로 기념될 예정입니다.",
       "윌리엄스는 반세기의 이정표를 복잡한 감정으로 축하하고 있습니다. 프랭크 윌리엄스 경(Sir Frank Williams)과 패트릭 헤드(Patrick Head)가 소박하게 시작하여 만든 팀은 F1에서 가장 성공적인 팀 중 하나가 되었습니다. Williams는 지금까지 9개의 컨스트럭터 타이틀, 7개의 드라이버 챔피언십, 114개의 레이스 우승을 획득했습니다."
      ]
-    },
-    {
-     "title": "Zak Brown puts McLaren Speedtail production prototype up for sale",
-     "desc": "McLaren Racing CEO Zak Brown is selling his McLaren Speedtail, which he turned heads in when he pulled up to the Silverstone paddock for the 2025 British Grand Prix weekend. The…",
-     "link": "https://www.motorsport.com/f1/news/zak-brown-puts-mclaren-speedtail-production-prototype-up-for-sale/10885415/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6l9rEnN0/s6/zak-brown-mclaren-a10885415-b708-2.jpg",
-     "date": "2026-12-29T11:50:05+00:00",
-     "author": "",
-     "id": "3880ad17d8",
-     "titleKo": "Zak Brown, McLaren Speedtail 생산 프로토타입 판매",
-     "descKo": "McLaren Racing CEO Zak Brown이 2025 영국 그랑프리 주말을 위해 Silverstone 목장에 차를 세웠을 때 그의 McLaren Speedtail을 판매합니다. 그만큼…",
-     "lead": [
-      "McLaren Racing CEO Zak Brown is selling his McLaren Speedtail, which he turned heads in when he pulled up to the Silverstone paddock for the 2025 British Grand Prix weekend.",
-      "The car is chassis 990009, better known as Production Prototype 1, or PP1. It has been listed by Tom Hartley Jnr , which says it is selling the car directly on Brown’s behalf. No price is given, with the 2019 car listed as price on application.",
-      "“Production Prototype 1 [PP1] is a particularly significant example of the McLaren Speedtail, having played an important role in the development of the fastest road car McLaren has ever produced. Further enhancing its provenance, it has had just one private owner, Zak Brown, CEO of McLaren Racing, from whom we are delighted to be offering the car directly,” the listing states."
-     ],
-     "leadKo": [
-      "McLaren Racing CEO Zak Brown이 2025 영국 그랑프리 주말을 위해 Silverstone 목장에 차를 세웠을 때 그의 McLaren Speedtail을 판매합니다.",
-      "자동차는 섀시 990009이며 생산 프로토타입 1 또는 PP1로 더 잘 알려져 있습니다. Tom Hartley Jnr이 이 차량을 등록했는데, 그는 Brown을 대신하여 직접 자동차를 판매하고 있다고 말합니다. 가격은 제공되지 않으며 2019년 차량이 신청 시 가격으로 기재되어 있습니다.",
-      "\"생산 프로토타입 1(PP1)은 McLaren Speedtail의 특히 중요한 예로서 McLaren이 지금까지 생산한 가장 빠른 도로용 자동차의 개발에 중요한 역할을 했습니다. 그 출처를 더욱 강화하면서 개인 소유주인 McLaren Racing의 CEO인 Zak Brown이 있었으며 그로부터 직접 자동차를 제공하게 된 것을 기쁘게 생각합니다.\"라고 목록에 명시되어 있습니다."
-     ]
     }
    ]
   },
@@ -2019,6 +2019,27 @@
    "source": "The Race",
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
+    {
+     "title": "F1 driver salary 'allowance'? Ben Sulayem's next targets",
+     "desc": "FIA president addresses costs in F1, a 12th team and a reduced calendar",
+     "link": "https://www.the-race.com/formula-1/f1-driver-salary-allowance-ben-sulayems-next-targets/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1447916_HiRes.jpg",
+     "date": "2026-12-30T09:02:53+00:00",
+     "author": "Scott Mitchell-Malm",
+     "id": "721bb313ce",
+     "lead": [
+      "FIA president Mohammed Ben Sulayem has outlined the next changes he wants to make to Formula 1.",
+      "The president of the governing body made comments regarding the cost of F1, the chances of a 12th team joining the grid, and the 24-race F1 calendar, at the World Sports Summit in Dubai.",
+      "Ben Sulayem said that after F1, its teams, and the FIA have agreed a move to V8 engines for 2030, cutting costs is the next priority."
+     ],
+     "leadKo": [
+      "FIA 회장 모하메드 벤 술라엠(Mohammed Ben Sulayem)은 Formula 1에 적용하고 싶은 다음 변경 사항을 설명했습니다.",
+      "운영 기관의 회장은 두바이에서 열린 세계 스포츠 서밋에서 F1 비용, 12번째 팀이 그리드에 합류할 가능성, 24개 경주의 F1 일정에 대해 언급했습니다.",
+      "Ben Sulayem은 F1과 팀, FIA가 2030년에 V8 엔진으로 전환하기로 합의한 이후 비용 절감이 다음 우선순위라고 말했습니다."
+     ],
+     "titleKo": "F1 드라이버 연봉 '수당'? Ben Sulayem의 다음 목표",
+     "descKo": "FIA 회장은 F1, 12번째 팀의 비용 및 축소된 일정에 대해 설명합니다."
+    },
     {
      "title": "Fans finally repaid from $3million pool over F1's 2023 Las Vegas practice debacle",
      "desc": "2023 ticket holders get payout from $3m pool after loose manhole cover caused FP1 to be cancelled and led fans to miss FP2",
@@ -2185,27 +2206,6 @@
       "Racing Bulls는 2026년 역사상 가장 성공적인 Formula 1 시즌을 즐겼으며 컨스트럭터 챔피언십에서 5위를 차지했습니다. 그리고 팀장인 Alan Permane은 역사적으로 저성취자였던 것이 잠재력을 발휘하도록 만드는 데 핵심적인 역할을 했습니다.",
       "Red Bull의 두 번째 팀은 현재 이름을 사용하든 Toro Rosso 또는 AlphaTauri라는 이전 이름을 사용하든 달성해야 할 결과를 얻지 못한 경우가 너무 많습니다. 확실히 미드필더 팀이기 때문에 챔피언십에서 우승해야 한다는 말은 아니지만, 챔피언십 위치가 자동차 속도에 맞지 않는 경우가 너무 많았습니다.",
       "각 팀의 주말 중 가장 빠른 단일 랩을 전체 최고 속도의 백분율로 취한 후 시즌 전체의 평균을 구하는 슈퍼타임 지표에서는 Racing Bulls가 2026년 다섯 번째로 빠른 자동차로 선정되었습니다. 그 결과는 이번 시즌과 일치했을 뿐만 아니라, 가느다란 평균 속도 차이가 시사하는 것보다 6위인 Alpine에 비해 더 큰 차이를 보였습니다."
-     ]
-    },
-    {
-     "title": "Every GP2/F2 champion ranked from worst to best",
-     "desc": "F2 has its latest champion in Alex Dunne but where does he rank among the 22 in GP2/F2's 22-year history?",
-     "link": "https://www.the-race.com/formula-1/every-gp2-f2-champion-ranked/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460336_HiRes.jpg",
-     "date": "2026-12-24T10:17:00+00:00",
-     "author": "The Race Team",
-     "id": "94a854b39e",
-     "titleKo": "모든 GP2/F2 챔피언은 최악에서 최고까지 순위가 매겨졌습니다.",
-     "descKo": "F2의 최신 챔피언은 Alex Dunne입니다. 하지만 그는 GP2/F2의 22년 역사에서 22위 안에 들까요?",
-     "lead": [
-      "Five years ago, we debuted a feature ranking every champion of F1’s main feeder series, F2/GP2, to coincide with the title success of Alpine junior Oscar Piastri.",
-      "Now another Alpine junior, Alex Dunne, has won the F2 crown, we've once again revisited and updated our ranking of every F2/GP2 champion since the championship began in 2005, based on their title-winning season, their prior experience and the competition they faced. While it might be discussed, what they did after winning the title isn't factored in.",
-      "Davide Valsecchi isn’t the only driver on this list who became a beloved commentator and pundit not long after their GP2 title, nor the only one whose international motorsport career seemed to fizzle out very shortly after the title-winning season."
-     ],
-     "leadKo": [
-      "5년 전, 우리는 알파인 주니어 Oscar Piastri의 타이틀 성공에 맞춰 F1 메인 피더 시리즈인 F2/GP2의 모든 챔피언 순위를 매기는 특집을 선보였습니다.",
-      "이제 또 다른 알파인 주니어인 Alex Dunne이 F2 왕관을 획득했습니다. 우리는 2005년 챔피언십이 시작된 이후 모든 F2/GP2 챔피언의 타이틀 우승 시즌, 이전 경험 및 직면한 경쟁을 기반으로 다시 한 번 모든 F2/GP2 챔피언의 순위를 재검토하고 업데이트했습니다. 논의될 수도 있지만, 타이틀을 획득한 후 그들이 한 일은 고려되지 않습니다.",
-      "다비데 발세키(Davide Valsecchi)는 GP2 타이틀을 획득한 지 얼마 되지 않아 사랑받는 해설가이자 전문가가 된 유일한 드라이버가 아니며, 타이틀 획득 시즌 직후에 국제 모터스포츠 경력이 흐지부지되는 것처럼 보였던 유일한 드라이버도 아닙니다."
      ]
     }
    ]
