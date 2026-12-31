@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T23:44:06+00:00",
+ "updated": "2026-12-31T06:43:29+00:00",
  "failed": [
   "report",
-  "column"
+  "video"
  ],
  "tabs": {
   "report": {
@@ -1833,6 +1833,8 @@
      "date": "2026-12-30T20:00:04+00:00",
      "author": "",
      "id": "f6d3169af5",
+     "titleKo": "Eddie Irvine: Ferrari의 Lewis Hamilton-Charles Leclerc 행은 '방에서 똑바로 진행했어야 했습니다.'",
+     "descKo": "전 포뮬러 1 드라이버인 Eddie Irvine은 페라리가 올해 Charles Leclerc와 Lewis Hamilton 사이의 긴장감을 너무 공개적으로 드러냈다고 믿습니다. 페라리 동료들…",
      "lead": [
       "Former Formula 1 driver Eddie Irvine believes Ferrari allowed the tension between Charles Leclerc and Lewis Hamilton to play out far too publicly this year.",
       "The Ferrari team-mates had several on-track flashpoints during 2026, the most damaging of them in Mexico City, where Hamilton, starting from pole, felt their first-lap clash had cost the Maranello outfit victory and said the team needed “serious talks“.",
@@ -1842,9 +1844,7 @@
       "전 포뮬러 1 드라이버인 Eddie Irvine은 페라리가 올해 Charles Leclerc와 Lewis Hamilton 사이의 긴장감을 너무 공개적으로 드러냈다고 믿습니다.",
       "페라리 팀 동료들은 2026년 트랙에서 몇 차례 인화점을 겪었는데, 그중 가장 피해가 컸던 곳은 멕시코 시티였습니다. 폴에서 출발한 해밀턴은 그들의 첫 번째 랩 충돌로 인해 마라넬로 팀의 승리가 손실되었다고 느꼈고 팀은 \"진지한 대화\"가 필요하다고 말했습니다.",
       "Irvine은 1993년 중반부터 2007년 말까지 팀을 이끌었던 Todt의 지휘 하에 Ferrari에서 4시즌을 보냈습니다. 그는 F1.com에 프랑스인이 문제를 공개적으로보다는 팀 내부에서 처리하도록 했다고 말했습니다."
-     ],
-     "titleKo": "Eddie Irvine: Ferrari의 Lewis Hamilton-Charles Leclerc 행은 '방에서 똑바로 진행했어야 했습니다.'",
-     "descKo": "전 포뮬러 1 드라이버인 Eddie Irvine은 페라리가 올해 Charles Leclerc와 Lewis Hamilton 사이의 긴장감을 너무 공개적으로 드러냈다고 믿습니다. 페라리 동료들…"
+     ]
     },
     {
      "title": "Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna",
@@ -1854,6 +1854,8 @@
      "date": "2026-12-30T18:00:02+00:00",
      "author": "",
      "id": "d3cf36822f",
+     "titleKo": "조카 Bruno Senna가 설명하는 Ayrton Senna의 모나코 예선 랩 \"흐름\"",
+     "descKo": "전 Formula 1 드라이버 Bruno Senna는 3회 챔피언이자 F1의 전설인 그의 삼촌인 Ayrton Senna가 최고의 선수 중 하나를 생산할 수 있었던 정신 상태에 대해 밝혔습니다.",
      "lead": [
       "Former Formula 1 driver Bruno Senna has opened up on the mental state that allowed his uncle, three-time champion and F1 legend Ayrton Senna, to produce one of the greatest qualifying laps in the history of the series.",
       "At Monaco in 1988, Ayrton put his McLaren on pole by almost a second and a half from team-mate Alain Prost, and later described the lap as an almost out-of-body experience.",
@@ -1863,9 +1865,7 @@
       "전 Formula 1 드라이버 Bruno Senna는 3회 챔피언이자 F1의 전설인 그의 삼촌인 Ayrton Senna가 시리즈 역사상 가장 훌륭한 예선 랩 중 하나를 기록할 수 있었던 정신 상태에 대해 밝혔습니다.",
       "1988년 모나코에서 Ayrton은 자신의 McLaren을 팀 동료인 Alain Prost보다 거의 1.5초 정도 차이로 극에 올렸고 나중에 그 랩을 거의 유체이탈 경험에 가깝다고 설명했습니다.",
       "Bruno는 McLaren Senna를 타고 Monte Carlo 거리를 운전하면서 그녀의 Kidd in a Sweet Shop YouTube 채널에서 Jodie Kidd와 대화하면서 Ayrton이 그에게 유명한 예선 랩을 설명했다고 말했습니다."
-     ],
-     "titleKo": "조카 Bruno Senna가 설명하는 Ayrton Senna의 모나코 예선 랩 \"흐름\"",
-     "descKo": "전 Formula 1 드라이버 Bruno Senna는 3회 챔피언이자 F1의 전설인 그의 삼촌인 Ayrton Senna가 최고의 선수 중 하나를 생산할 수 있었던 정신 상태에 대해 밝혔습니다."
+     ]
     },
     {
      "title": "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season",
